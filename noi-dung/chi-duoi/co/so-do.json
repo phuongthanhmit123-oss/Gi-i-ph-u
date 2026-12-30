@@ -1,0 +1,1616 @@
+[
+ {
+  "id": "c1",
+  "t": "Da, mạc và ba ngăn đùi",
+  "s": "Từ ngoài vào trong: mỗi lớp có một việc",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Cảm giác và máu nông"
+   },
+   {
+    "q": "Lớp da cần được cung cấp hai thứ gì?",
+    "a": "Da cần <b>thần kinh bì</b>, máu nông cần <b>đường về</b>"
+   },
+   {
+    "q": "Kể các thần kinh bì ở đùi và tĩnh mạch nông ở mặt trong đùi.",
+    "a": "<button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button>, <button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button>, nhánh bì trước của <button class=\"lk\" data-the=\"dui\">TK đùi</button>, nhánh bì của <button class=\"lk\" data-the=\"bit\">TK bịt</button>. <b>Tĩnh mạch hiển lớn</b>: mặt trong đùi"
+   },
+   {
+    "q": "Ép TK bì đùi ngoài ở dây chằng bẹn thì tê ở đâu?",
+    "a": "Tê <b>mặt ngoài đùi</b>"
+   },
+   {
+    "v": "2. Bọc chặt khối cơ"
+   },
+   {
+    "q": "Vì sao vỏ bọc cơ không được giãn?",
+    "a": "Vỏ không giãn thì cơ co mới <b>ép được máu tĩnh mạch về</b> (†)"
+   },
+   {
+    "q": "Lớp vỏ đó tên gì?",
+    "a": "<b>Mạc đùi</b>, bao quanh đùi như một ống tất"
+   },
+   {
+    "q": "Cơ phồng lên trong vỏ kín thì sao?",
+    "a": "Áp lực tăng, <b>chèn mạch</b> (†)"
+   },
+   {
+    "v": "3. Chừa cửa cho tĩnh mạch"
+   },
+   {
+    "q": "Vì sao mạc đùi phải có lỗ?",
+    "a": "Tĩnh mạch nông phải <b>đổ vào tĩnh mạch sâu</b>"
+   },
+   {
+    "q": "Lỗ đó tên gì, cách củ mu bao nhiêu?",
+    "a": "<b>Lỗ tĩnh mạch hiển</b>: <b>4 cm</b> dưới ngoài củ mu"
+   },
+   {
+    "q": "Van chỗ nối bị suy thì sao?",
+    "a": "<b>Giãn tĩnh mạch hiển</b>"
+   },
+   {
+    "v": "4. Khóa gối phía ngoài"
+   },
+   {
+    "q": "Đứng lâu mà cơ không mỏi thì cần gì thay cho cơ?",
+    "a": "Cần một <b>dây căng</b>"
+   },
+   {
+    "q": "Dây đó tên gì, đi từ đâu tới đâu, nhận những cơ nào?",
+    "a": "<b>Dải chậu - chày</b>: củ mào chậu tới lồi cầu ngoài xương chày. Nhận <button class=\"lk\" data-the=\"c0a\">cơ mông lớn</button>, bọc <button class=\"lk\" data-the=\"c1a\">cơ căng mạc đùi</button>"
+   },
+   {
+    "q": "Không có dải này thì sao?",
+    "a": "<b>Giữ gối duỗi khó hơn</b> (suy luận)"
+   },
+   {
+    "v": "5. Chia ngăn theo việc"
+   },
+   {
+    "q": "Các ngăn đùi được chia bằng gì?",
+    "a": "<b>Ba vách</b> từ mạc đùi vào đường ráp"
+   },
+   {
+    "q": "Ba ngăn làm việc gì, do dây nào?",
+    "a": "Trước: <b>duỗi gối, TK ĐÙI</b>. Trong: <b>khép đùi, TK BỊT</b>. Sau: <b>gấp gối, TK NGỒI</b>"
+   },
+   {
+    "q": "Hỏng một thần kinh thì mất thế nào?",
+    "a": "<b>Mất gần trọn một việc</b>"
+   }
+  ],
+  "meo": [
+   "Nhớ theo cặp: trước - đùi, trong - bịt, sau - ngồi. (!!) Ngoại lệ: cơ lược do TK đùi; cơ khép lớn có thêm TK ngồi."
+  ]
+ },
+ {
+  "id": "c2",
+  "t": "Vùng mông",
+  "s": "Cơ to ở nông để đẩy, cơ vừa ở giữa để giữ, cơ nhỏ ở sâu để xoay",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đẩy người lên"
+   },
+   {
+    "q": "Muốn đẩy người lên thì cơ phải thế nào, nằm ở đâu?",
+    "a": "Cơ <b>khỏe</b>, nằm <b>sau khớp hông</b>"
+   },
+   {
+    "q": "Cơ nào? Nguyên ủy, bám tận, động tác, thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"c0a\">cơ mông lớn</button>: cánh chậu, xương cùng cụt, dây chằng cùng - củ → dải chậu - chày, lồi củ cơ mông. <b>Duỗi đùi</b>, TK mông dưới"
+   },
+   {
+    "q": "Yếu cơ này thì khó làm gì?",
+    "a": "<b>Khó đứng dậy, khó lên cầu thang</b> (†)"
+   },
+   {
+    "v": "2. Căng dải bên ngoài"
+   },
+   {
+    "q": "Vì sao cần cơ kéo dải chậu - chày?",
+    "a": "Kéo dải <b>ra trước</b>, giữ gối duỗi"
+   },
+   {
+    "q": "Cơ nào? Bám từ đâu tới đâu, động tác, thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"c1a\">cơ căng mạc đùi</button>: gai chậu trước trên → dải chậu - chày. <b>Giạng, gấp đùi</b>, TK mông trên"
+   },
+   {
+    "q": "Mất cơ này thì mất gì?",
+    "a": "Mất phần <b>căng dải ở phía trước</b> (suy luận)"
+   },
+   {
+    "v": "3. Giữ chậu khi đứng một chân"
+   },
+   {
+    "q": "Cơ giữ chậu phải kéo từ phía nào?",
+    "a": "Từ <b>phía bên</b> của khớp hông"
+   },
+   {
+    "q": "Hai cơ nào, bám vào đâu của mấu chuyển lớn, thần kinh nào?",
+    "a": "<button class=\"lk\" data-the=\"c2a\">cơ mông nhỡ</button> → mặt ngoài mấu chuyển lớn. <button class=\"lk\" data-the=\"c3a\">cơ mông bé</button> → bờ trước mấu chuyển lớn. <b>Giạng, xoay trong</b>, TK mông trên"
+   },
+   {
+    "q": "Hai cơ này yếu thì có dấu gì?",
+    "a": "<b>Dấu Trendelenburg</b>: sụp hông bên chân nhấc (†)"
+   },
+   {
+    "v": "4. Chỉnh hướng, giữ chỏm"
+   },
+   {
+    "q": "Cơ giữ chỏm có hình dạng và hướng thế nào?",
+    "a": "Cơ <b>ngắn, chạy ngang</b> sau khớp hông"
+   },
+   {
+    "q": "Kể nhóm cơ sâu từ trên xuống. Động tác chung?",
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>; sâu hơn là <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>. <b>Xoay ngoài đùi</b>"
+   },
+   {
+    "q": "Nhóm này yếu thì sao?",
+    "a": "Xoay ngoài yếu, chỏm kém vững (suy luận)"
+   },
+   {
+    "v": "5. Lối ra cho mạch và thần kinh"
+   },
+   {
+    "q": "Cơ nào chia lỗ ngồi lớn thành hai cửa?",
+    "a": "<b>Cơ hình quả lê</b>"
+   },
+   {
+    "q": "Thần kinh nào ra ở trên, thần kinh nào ra ở dưới cơ này?",
+    "a": "Trên: <button class=\"lk\" data-the=\"mtr\">TK mông trên</button>. Dưới: <button class=\"lk\" data-the=\"md\">TK mông dưới</button>, <button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>, <button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button>"
+   },
+   {
+    "q": "Tiêm mông vào góc dưới trong thì trúng gì?",
+    "a": "Trúng <b>thần kinh ngồi</b>"
+   }
+  ],
+  "meo": [
+   "Bốn chỗ bám của nhóm sâu: quả lê ở bờ trên; hai sinh đôi và bịt trong ở mặt trong; bịt ngoài ở hố mấu chuyển; vuông đùi ở củ cơ vuông đùi. Tiêm mông ở góc trên ngoài, vào cơ mông nhỡ."
+  ]
+ },
+ {
+  "id": "c3",
+  "t": "Vùng đùi trước",
+  "s": "Trước khớp hông thì gấp đùi, trước khớp gối thì duỗi cẳng chân",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Nhấc đùi lên"
+   },
+   {
+    "q": "Cơ nhấc đùi phải đi qua phía nào của khớp hông?",
+    "a": "Đi <b>trước khớp hông</b>"
+   },
+   {
+    "q": "Hai cơ nào, nguyên ủy ở đâu, cùng bám vào đâu?",
+    "a": "<button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: N XII - TL IV. <button class=\"lk\" data-the=\"c10a\">cơ chậu</button>: hố chậu, mào chậu, cánh xương cùng. Cùng tới <b>mấu chuyển nhỏ</b>, <b>gấp đùi</b>"
+   },
+   {
+    "q": "Yếu nhóm này thì khó làm gì?",
+    "a": "<b>Không nhấc được đùi</b> khi bước lên bậc"
+   },
+   {
+    "v": "2. Gập cả hông lẫn gối"
+   },
+   {
+    "q": "Một cơ muốn gập cả hai khớp thì phải đi thế nào?",
+    "a": "<b>Dài, bắt chéo</b> qua hai khớp"
+   },
+   {
+    "q": "Cơ nào, đi từ đâu tới đâu, động tác?",
+    "a": "<button class=\"lk\" data-the=\"c11a\">cơ may</button>: gai chậu trước trên → phần trên mặt trong xương chày. <b>Gấp đùi, gấp cẳng chân</b>, giúp giạng và xoay ngoài"
+   },
+   {
+    "q": "Mất cơ này có nặng không?",
+    "a": "<b>Yếu nhẹ</b> vì có cơ khác bù (suy luận)"
+   },
+   {
+    "v": "3. Duỗi thẳng gối"
+   },
+   {
+    "q": "Bốn đầu cơ dồn lực vào gối bằng cách nào?",
+    "a": "Dồn về <b>một gân</b>, qua <b>bánh chè</b> làm ròng rọc"
+   },
+   {
+    "q": "Kể bốn đầu của cơ tứ đầu và nguyên ủy từng đầu.",
+    "a": "<button class=\"lk\" data-the=\"c13a\">cơ thẳng đùi</button>: gai chậu trước dưới, bờ ổ cối. <button class=\"lk\" data-the=\"c14a\">cơ rộng ngoài</button>: mấu chuyển lớn, mép ngoài. <button class=\"lk\" data-the=\"c15a\">cơ rộng trong</button>: đường gian mấu, mép trong. <button class=\"lk\" data-the=\"c16a\">cơ rộng giữa</button>: mặt trước, mặt ngoài thân xương. → bánh chè → <b>lồi củ chày</b>"
+   },
+   {
+    "q": "Teo cơ tứ đầu thì đi lại ra sao?",
+    "a": "Chân <b>khuỵu khi đi</b>"
+   },
+   {
+    "v": "4. Một dây thần kinh cho cả ngăn"
+   },
+   {
+    "q": "Vì sao cả ngăn chung một dây?",
+    "a": "<b>Cùng việc, cùng ngăn</b> thì cùng nguồn"
+   },
+   {
+    "q": "Dây nào, rễ nào? Cơ nào là ngoại lệ?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (TL 2-4). Riêng <button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: nhánh của đám rối thắt lưng"
+   },
+   {
+    "q": "Tổn thương TK đùi thì dấu nổi bật là gì?",
+    "a": "<b>Yếu duỗi gối</b>"
+   }
+  ],
+  "meo": [
+   "Chỉ một trong bốn đầu tứ đầu qua khớp hông: cơ thẳng đùi, nên chỉ nó gấp đùi. Cơ may và cơ căng mạc đùi cùng gốc ở gai chậu trước trên: may đi vào trong, căng mạc đi ra ngoài."
+  ]
+ },
+ {
+  "id": "c4",
+  "t": "Vùng đùi trong",
+  "s": "Năm cơ, xếp ba lớp, bám dọc bờ sau xương đùi từ trên xuống",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Kéo đùi về giữa"
+   },
+   {
+    "q": "Gốc của nhóm khép phải ở đâu?",
+    "a": "Ở <b>xương mu</b>, phía trong khớp hông"
+   },
+   {
+    "q": "Hai cơ lớp trước và một cơ lớp giữa, bám tận ở đâu?",
+    "a": "<b>CƠ LƯỢC</b> → đường lược. <button class=\"lk\" data-the=\"c18a\">cơ khép dài</button> → 1/3 giữa đường ráp. <button class=\"lk\" data-the=\"c19a\">cơ khép ngắn</button> → đường lược, 1/3 trên đường ráp"
+   },
+   {
+    "q": "Yếu nhóm khép thì bước đi thế nào?",
+    "a": "Chân <b>văng ra ngoài</b> khi bước (suy luận)"
+   },
+   {
+    "v": "2. Vừa khép vừa duỗi"
+   },
+   {
+    "q": "Vì sao một cơ khép lại duỗi được đùi?",
+    "a": "Phần từ <b>ụ ngồi</b> nằm <b>sau khớp hông</b>"
+   },
+   {
+    "q": "Cơ nào? Nguyên ủy, bám tận?",
+    "a": "<button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button>: ngành ngồi mu, ụ ngồi → lồi củ cơ mông, đường ráp, đường trên lồi cầu trong, củ cơ khép. <b>Khép, duỗi đùi</b>"
+   },
+   {
+    "q": "Mất cơ này thì mất gì?",
+    "a": "Mất một phần <b>lực khép và duỗi</b>"
+   },
+   {
+    "v": "3. Khép thêm khớp gối"
+   },
+   {
+    "q": "Cơ khép nào đi quá gối?",
+    "a": "Một <b>cơ mảnh</b> đi quá gối"
+   },
+   {
+    "q": "Tên, nguyên ủy, bám tận, động tác?",
+    "a": "<button class=\"lk\" data-the=\"c21a\">cơ thon</button>: thân, ngành dưới xương mu → phần trên mặt trong xương chày. <b>Khép đùi, gấp cẳng chân</b>"
+   },
+   {
+    "q": "Vì sao hay lấy gân cơ này để ghép?",
+    "a": "Vì mất nó <b>ảnh hưởng ít</b> (†)"
+   },
+   {
+    "v": "4. Lối cho thần kinh bịt"
+   },
+   {
+    "q": "Cơ nào kẹp giữa hai nhánh của thần kinh bịt?",
+    "a": "<b>Cơ khép ngắn</b>"
+   },
+   {
+    "q": "Nhánh trước và nhánh sau đi ở đâu, cho cơ nào?",
+    "a": "Nhánh <b>trước</b>: trước khép ngắn, cho khép dài, thon, khép ngắn. Nhánh <b>sau</b>: sau khép ngắn, cho khép lớn (<button class=\"lk\" data-the=\"bit\">TK bịt</button>)"
+   },
+   {
+    "q": "Nạo hạch chậu làm đứt TK bịt thì sao?",
+    "a": "<b>Yếu khép đùi</b>"
+   },
+   {
+    "v": "5. Lối cho mạch ra sau"
+   },
+   {
+    "q": "Vì sao cơ khép lớn phải có lỗ?",
+    "a": "Vì nó là một <b>vách ngăn</b>"
+   },
+   {
+    "q": "Mạch nào qua lỗ gân cơ khép, mạch nào qua các lỗ nhỏ?",
+    "a": "<b>Lỗ gân cơ khép</b>: ĐM đùi thành <b>ĐM khoeo</b>. Lỗ nhỏ sát đường ráp: nhánh xuyên của <b>ĐM đùi sâu</b>"
+   },
+   {
+    "q": "Khi nắn gối, bờ lỗ có thể làm hại gì?",
+    "a": "Có thể <b>cứa động mạch</b>"
+   }
+  ],
+  "meo": [
+   "Khép ngắn bám cao, khép dài bám giữa, khép lớn bám suốt dọc, cơ thon bám quá gối. (!!) Ngoại lệ: cơ lược do TK đùi; phần ụ ngồi của khép lớn do TK ngồi."
+  ]
+ },
+ {
+  "id": "c5",
+  "t": "Vùng đùi sau",
+  "s": "Ba cơ, chung một gốc ụ ngồi, đi qua hai khớp",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Duỗi đùi, gấp gối"
+   },
+   {
+    "q": "Cơ phải đi phía nào của hai khớp?",
+    "a": "<b>Sau khớp hông</b> và <b>sau khớp gối</b>"
+   },
+   {
+    "q": "Gốc chung và thần kinh chung là gì?",
+    "a": "Gốc chung: <button class=\"lk\" data-the=\"x37\">ụ ngồi</button>. Thần kinh: <button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>"
+   },
+   {
+    "q": "Yếu nhóm này thì sao?",
+    "a": "Bước hụt, khó <b>hãm cẳng chân</b> khi chạy (suy luận)"
+   },
+   {
+    "v": "2. Xoay cẳng chân vào trong"
+   },
+   {
+    "q": "Muốn xoay vào trong thì phải bám phía nào?",
+    "a": "Bám <b>phía trong</b> xương chày"
+   },
+   {
+    "q": "Hai cơ nào, bám tận ở đâu?",
+    "a": "<b>CƠ BÁN GÂN</b> → mặt trong đầu gần xương chày. <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button> → mặt sau lồi cầu trong xương chày"
+   },
+   {
+    "q": "Mất hai cơ này thì gối ra sao?",
+    "a": "Kém vững <b>phía sau trong</b> (suy luận)"
+   },
+   {
+    "v": "3. Xoay cẳng chân ra ngoài"
+   },
+   {
+    "q": "Muốn xoay ra ngoài thì phải bám ở đâu?",
+    "a": "Bám <b>phía ngoài</b>, vào xương mác"
+   },
+   {
+    "q": "Cơ nào? Hai đầu từ đâu, bám tận ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button> → <b>chỏm xương mác</b>. Đầu dài: ụ ngồi. Đầu ngắn: đường ráp, đường trên lồi cầu ngoài"
+   },
+   {
+    "q": "Hỏng cơ này thì mất gì?",
+    "a": "Mất <b>xoay ngoài cẳng chân</b>"
+   },
+   {
+    "v": "4. Chỉ đầu nào qua hông mới duỗi đùi"
+   },
+   {
+    "q": "Đầu ngắn cơ nhị đầu gốc ở đâu?",
+    "a": "Gốc ở <b>xương đùi</b>"
+   },
+   {
+    "q": "⚠ Đầu dài làm gì, đầu ngắn làm gì? Slide sai chỗ nào?",
+    "a": "Đầu dài: <b>duỗi đùi</b> (slide ghi gấp đùi, trái với sách). Đầu ngắn: chỉ <b>gấp và xoay ngoài cẳng chân</b>"
+   },
+   {
+    "q": "Nhớ sai chỗ này thì sao?",
+    "a": "Sai cả câu <b>MCQ</b>"
+   },
+   {
+    "v": "5. Đường đi của TK ngồi"
+   },
+   {
+    "q": "Vì sao dây ngồi ít bị thương ở đùi?",
+    "a": "Nằm <b>giữa khối cơ</b> nên được che chở"
+   },
+   {
+    "q": "Kể đường đi từ mông xuống khoeo.",
+    "a": "Giữa ụ ngồi và mấu chuyển lớn → sau cơ khép lớn → <b>đầu dài nhị đầu bắt chéo phía sau</b> → đỉnh hố khoeo chia hai (<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>)"
+   },
+   {
+    "q": "Đau dọc theo đường này gọi là gì?",
+    "a": "<b>Đau thần kinh tọa</b>"
+   }
+  ],
+  "meo": [
+   "Hai bán ở trong, nhị đầu ở ngoài: hai mép trên của hố khoeo. Chân ngỗng (†): may, thon, bán gân. Ba ngăn góp ba cơ, ba thần kinh đùi, bịt, ngồi."
+  ]
+ },
+ {
+  "id": "c6",
+  "t": "Tam giác đùi và ống cơ khép",
+  "s": "Con đường của bó mạch đùi từ bẹn xuống khoeo",
+  "cot": [
+   "Chặng đường",
+   "Vì sao phải có",
+   "Cấu trúc cần nhớ",
+   "Lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Cửa vào: dưới dây chằng bẹn"
+   },
+   {
+    "q": "Vì sao phải có cửa ở đây?",
+    "a": "Mạch và thần kinh phải từ <b>bụng ra chân</b>"
+   },
+   {
+    "q": "Thứ tự từ ngoài vào trong? Bao đùi bọc gì, không bọc gì?",
+    "a": "<b>Thần kinh, động mạch, tĩnh mạch, ống đùi</b> (hạch). Bao đùi bọc mạch, <b>KHÔNG bọc thần kinh</b>"
+   },
+   {
+    "q": "Hai điều lâm sàng ở cửa này?",
+    "a": "<b>Ép ĐM đùi cầm máu</b>; <b>thoát vị đùi</b> qua ống đùi"
+   },
+   {
+    "v": "2. TAM GIÁC ĐÙI"
+   },
+   {
+    "q": "Tam giác này là khe giữa những cơ gì?",
+    "a": "Khe giữa <b>cơ đi chéo</b> và <b>cơ khép</b>"
+   },
+   {
+    "q": "Ba cạnh, thành trước và sàn?",
+    "a": "Trên: dây chằng bẹn. Ngoài: <button class=\"lk\" data-the=\"c11a\">cơ may</button>. Trong: bờ trong <button class=\"lk\" data-the=\"c18a\">cơ khép dài</button>. Trước: da, mạc đùi. Sàn: thắt lưng - chậu, lược, khép dài"
+   },
+   {
+    "q": "Vì sao chỗ này quan trọng?",
+    "a": "Mạch <b>nông</b>: dễ bắt mạch, dễ bị thương"
+   },
+   {
+    "v": "3. Đỉnh tam giác"
+   },
+   {
+    "q": "Vì sao khe khép lại ở đỉnh?",
+    "a": "<b>Cơ may gặp cơ khép dài</b>"
+   },
+   {
+    "q": "Tới đỉnh, tĩnh mạch nằm phía nào của động mạch? Mở vào đâu?",
+    "a": "Tĩnh mạch đã vòng ra <b>sau</b> động mạch. Mở thẳng vào <b>ống cơ khép</b>"
+   },
+   {
+    "q": "Đỉnh tam giác là mốc để tìm gì?",
+    "a": "Tìm <b>đầu trên ống cơ khép</b>"
+   },
+   {
+    "v": "4. ỐNG CƠ KHÉP"
+   },
+   {
+    "q": "Vì sao mạch cần ống này?",
+    "a": "Mạch <b>lặn sâu</b> để qua 1/3 giữa đùi an toàn"
+   },
+   {
+    "q": "Ba thành và đồ chứa bên trong?",
+    "a": "Sau: <button class=\"lk\" data-the=\"c18a\">cơ khép dài</button> (trên), <button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button> (dưới). Ngoài: <button class=\"lk\" data-the=\"c15a\">cơ rộng trong</button>. Trước trong: <button class=\"lk\" data-the=\"c11a\">cơ may</button>, mạc rộng khép. Có: ĐM đùi, TM đùi, <button class=\"lk\" data-the=\"hien\">TK hiển</button>, TK tới cơ rộng trong"
+   },
+   {
+    "q": "Phong bế TK hiển trong ống thì được gì?",
+    "a": "<b>Tê mà ít yếu cơ</b> (†)"
+   },
+   {
+    "v": "5. Cửa ra: lỗ gân cơ khép"
+   },
+   {
+    "q": "Vì sao mạch phải ra sau gối?",
+    "a": "Nơi <b>ít bị kéo căng</b> khi gấp (suy luận)"
+   },
+   {
+    "q": "Lỗ nằm ở đâu, động mạch đổi tên thành gì, dây nào KHÔNG qua lỗ?",
+    "a": "Giữa phần bám đường ráp và gân tới <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>. ĐM đùi thành <b>ĐM khoeo</b>. <b>TK hiển KHÔNG qua lỗ này</b>"
+   },
+   {
+    "q": "Kéo nắn gối thì mạch dễ bị gì?",
+    "a": "Bị <b>cứa ở bờ lỗ</b>"
+   }
+  ],
+  "meo": [
+   "Từ ngoài vào trong ở bẹn: Thần - Động - Tĩnh. Sờ thấy mạch đập thì thần kinh ở ngoài, tĩnh mạch ở trong. Chỗ nối 1/3 giữa và 1/3 dưới đùi là nơi động mạch đùi thành động mạch khoeo."
+  ]
+ },
+ {
+  "id": "c7",
+  "t": "Cẳng chân trước và ngoài",
+  "s": "Trước cổ chân thì gấp mu chân, vòng sau mắt cá ngoài thì gấp gan chân",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Nhấc mũi bàn chân"
+   },
+   {
+    "q": "Vì sao phải nhấc mũi chân, cơ đi phía nào của cổ chân?",
+    "a": "Mũi chân quệt đất thì vấp. Cơ đi <b>TRƯỚC khớp cổ chân</b>"
+   },
+   {
+    "q": "Ngăn nào, mấy cơ, thần kinh nào, việc chung?",
+    "a": "<b>Ngăn trước, 4 cơ, TK MÁC SÂU</b>. Gấp mu chân, duỗi các ngón"
+   },
+   {
+    "q": "Liệt nhóm này gọi là gì?",
+    "a": "<b>Bàn chân rơi</b>"
+   },
+   {
+    "v": "2. Vừa nhấc vừa giữ bờ trong"
+   },
+   {
+    "q": "Muốn nghiêng trong thì gân bám bờ nào?",
+    "a": "Bám <b>bờ trong</b> bàn chân"
+   },
+   {
+    "q": "Cơ nào? Nguyên ủy, bám tận, động tác?",
+    "a": "<button class=\"lk\" data-the=\"c25a\">cơ chày trước</button>: lồi cầu ngoài, nửa trên mặt ngoài xương chày → xương chêm trong, nền xương đốt bàn I. <b>Gấp mu chân, nghiêng trong</b>"
+   },
+   {
+    "q": "Yếu cơ này thấy rõ nhất ở động tác nào?",
+    "a": "<b>Gấp mu chân</b>"
+   },
+   {
+    "v": "3. Kéo ngón lên"
+   },
+   {
+    "q": "Gân duỗi ngón phải đi tới đâu?",
+    "a": "Đi hết mặt mu tới <b>đốt ngón xa</b>"
+   },
+   {
+    "q": "Hai cơ duỗi ngón dài, từ đâu tới đâu?",
+    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>: 1/3 giữa mặt trong xương mác → đốt xa ngón cái. <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>: lồi cầu ngoài xương chày, 3/4 trên mặt trong xương mác → đốt ngón giữa, đốt xa 4 ngón ngoài"
+   },
+   {
+    "q": "Hỏng thì mất gì?",
+    "a": "<b>Không vểnh được ngón</b>"
+   },
+   {
+    "v": "4. Nhấc thêm bờ ngoài"
+   },
+   {
+    "q": "Cơ này bám bờ nào, đi phía nào của cổ chân?",
+    "a": "Bám <b>bờ ngoài</b>, vẫn đi <b>trước</b> cổ chân"
+   },
+   {
+    "q": "Cơ nào, bám đâu, thần kinh nào?",
+    "a": "<button class=\"lk\" data-the=\"c28a\">cơ mác ba</button>: 1/3 dưới mặt trong xương mác → mặt mu nền xương đốt bàn V. <b>Gấp mu chân, nghiêng ngoài</b>, TK mác <b>SÂU</b>"
+   },
+   {
+    "q": "Mất cơ này nặng không?",
+    "a": "<b>Yếu ít</b> (suy luận)"
+   },
+   {
+    "v": "5. Chống lật bàn chân vào trong"
+   },
+   {
+    "q": "Vì sao hai cơ này gấp gan chân chứ không gấp mu?",
+    "a": "Gân vòng <b>SAU mắt cá ngoài</b>"
+   },
+   {
+    "q": "Ngăn nào, thần kinh nào, hai cơ bám đâu?",
+    "a": "Ngăn ngoài, <button class=\"lk\" data-the=\"mn\">TK mác nông</button>. <b>CƠ MÁC DÀI</b>: chỏm, 2/3 trên xương mác → chéo gan chân → nền xương đốt bàn I, chêm trong. <button class=\"lk\" data-the=\"c30a\">cơ mác ngắn</button>: 2/3 dưới xương mác → lồi củ xương đốt bàn V"
+   },
+   {
+    "q": "Yếu hai cơ này thì cổ chân dễ bị gì?",
+    "a": "<b>Lật vào trong</b> (suy luận)"
+   },
+   {
+    "v": "6. Dây thần kinh vòng cổ xương mác"
+   },
+   {
+    "q": "Vì sao dây phải vòng qua cổ xương mác?",
+    "a": "Phải từ <b>khoeo ở sau ra trước và ngoài</b>"
+   },
+   {
+    "q": "Dây nào, chia thành gì?",
+    "a": "<button class=\"lk\" data-the=\"mc\">TK mác chung</button> → mác nông (ngăn ngoài) + mác sâu (ngăn trước, mu chân)"
+   },
+   {
+    "q": "Bó bột chặt hoặc gãy cổ xương mác gây gì?",
+    "a": "<b>Bàn chân rơi</b>"
+   }
+  ],
+  "meo": [
+   "(!!) Mác ba ở ngăn TRƯỚC, TK mác SÂU, gấp MU chân. Mác dài, mác ngắn ở ngăn NGOÀI, TK mác NÔNG, gấp GAN chân. Cả ba nghiêng ngoài. Mặt TRONG xương mác cho ba cơ ngăn trước, mặt NGOÀI cho hai cơ mác."
+  ]
+ },
+ {
+  "id": "c8",
+  "t": "Cẳng chân sau",
+  "s": "Tất cả đi sau cổ chân nên cùng gấp gan chân, một thần kinh: TK chày",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đẩy cả thân người lên"
+   },
+   {
+    "q": "Nhấc gót là nhấc cái gì, nên cơ và tay đòn phải thế nào?",
+    "a": "Nhấc <b>toàn bộ trọng lượng</b>, cần cơ to nhất và tay đòn dài là <b>xương gót</b>"
+   },
+   {
+    "q": "Hai cơ lớp nông, nguyên ủy, động tác? Cơ nào gấp được gối?",
+    "a": "Lớp nông → <b>gân gót</b> → mặt sau xương gót. <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>: hai lồi cầu xương đùi, gấp gan chân <b>VÀ gấp gối</b>. <b>CƠ DÉP</b>: chỏm, 1/4 trên xương mác, đường cơ dép, <b>chỉ gấp gan chân</b>"
+   },
+   {
+    "q": "Hỏng thì mất động tác gì?",
+    "a": "<b>Không kiễng chân được</b>"
+   },
+   {
+    "v": "2. Phụ giúp lớp nông"
+   },
+   {
+    "q": "Cơ này có hình dạng gì?",
+    "a": "Còn lại từ cơ cũ, <b>bụng nhỏ gân dài</b>"
+   },
+   {
+    "q": "Cơ nào, từ đâu tới đâu?",
+    "a": "<button class=\"lk\" data-the=\"c33a\">cơ gan chân</button>: đường trên lồi cầu ngoài, dây chằng khoeo chéo → gân gót"
+   },
+   {
+    "q": "Mất cơ này thì sao?",
+    "a": "Gần như không mất gì, hay <b>lấy gân để ghép</b> (†)"
+   },
+   {
+    "v": "3. Mở khóa gối"
+   },
+   {
+    "q": "Vì sao gối cần được mở khóa?",
+    "a": "Gối duỗi hết thì bị khóa, muốn gấp phải <b>xoay một chút</b> (†)"
+   },
+   {
+    "q": "Cơ lớp sâu duy nhất không xuống cổ chân là cơ nào? Bám đâu, làm gì?",
+    "a": "<button class=\"lk\" data-the=\"c34a\">cơ khoeo</button>: lồi cầu ngoài xương đùi, sụn chêm ngoài → mặt sau xương chày trên đường cơ dép. <b>Gấp, xoay trong cẳng chân</b>"
+   },
+   {
+    "q": "Hỏng thì khó làm gì?",
+    "a": "Khó <b>bắt đầu gấp gối</b> (suy luận)"
+   },
+   {
+    "v": "4. Bấm ngón chân xuống đất"
+   },
+   {
+    "q": "Gân gấp ngón dài phải tới đâu?",
+    "a": "Tới tận <b>đốt ngón xa</b>"
+   },
+   {
+    "q": "Hai cơ gấp ngón dài, cơ nào ở xương chày, cơ nào ở xương mác?",
+    "a": "<button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button>: mặt sau xương <b>chày</b> → đốt xa 4 ngón ngoài. <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>: mặt sau xương <b>MÁC</b> → đốt xa ngón cái"
+   },
+   {
+    "q": "Hỏng thì yếu lúc nào của bước đi?",
+    "a": "Đẩy ngón yếu ở <b>cuối bước</b>"
+   },
+   {
+    "v": "5. Kéo vòm chân lên"
+   },
+   {
+    "q": "Muốn kéo vòm thì gân bám ở đâu?",
+    "a": "Bám rộng <b>dưới vòm trong</b>"
+   },
+   {
+    "q": "Cơ nào, từ đâu tới đâu, động tác?",
+    "a": "<button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>: màng gian cốt, xương chày, xương mác → củ xương thuyền, 3 chêm, xương đốt bàn II - IV. <b>Gấp gan chân, nghiêng trong</b>"
+   },
+   {
+    "q": "Hỏng gân này thì bàn chân ra sao?",
+    "a": "<b>Vòm sụp</b>, bàn chân bẹt mắc phải (†)"
+   },
+   {
+    "v": "6. Đường vào gan chân"
+   },
+   {
+    "q": "Gân, mạch, thần kinh phải vòng qua đâu?",
+    "a": "Vòng <b>sau mắt cá trong</b>"
+   },
+   {
+    "q": "Dưới hãm gân gấp, thứ tự từ trước ra sau?",
+    "a": "Chày sau, gấp các ngón dài, <b>ĐM chày sau</b>, <button class=\"lk\" data-the=\"chay-mach\">TK chày</button>, gấp ngón cái dài (†)"
+   },
+   {
+    "q": "Chèn TK chày ở đây gây gì?",
+    "a": "Tê, đau gan chân, <b>hội chứng ống cổ chân</b> (†)"
+   }
+  ],
+  "meo": [
+   "(!!) Hai gân gấp ngón bắt chéo: cơ gấp ngón CÁI ở phía NGOÀI (xương mác), cơ gấp các ngón NGOÀI ở phía TRONG (xương chày). Mạc ngang sâu chia lớp nông với lớp sâu. Gốc trên xương đùi thì gấp được gối: bụng chân, gan chân, khoeo."
+  ]
+ },
+ {
+  "id": "c9",
+  "t": "Hố khoeo (hố khoeo)",
+  "s": "Khoang mềm sau gối để mạch và thần kinh đi qua mà không bị bẻ gập",
+  "cot": [
+   "Chỗ nào",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Bốn bờ là bốn khối cơ"
+   },
+   {
+    "q": "Vì sao khoang này có hình trám?",
+    "a": "Hai nhóm cơ đùi sau <b>tách ra</b>, hai đầu cơ bụng chân <b>chụm lại</b>"
+   },
+   {
+    "q": "Kể bốn bờ.",
+    "a": "Trên trong: <b>CƠ BÁN GÂN</b> (nông), <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button> (sâu). Trên ngoài: <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button>. Dưới trong: đầu trong <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>. Dưới ngoài: đầu ngoài cơ bụng chân"
+   },
+   {
+    "q": "Khám hố khoeo thì để gối thế nào?",
+    "a": "<b>Gập gối</b> cho cơ chùng, khoang mềm ra"
+   },
+   {
+    "v": "2. Sàn và trần"
+   },
+   {
+    "q": "Sàn và trần khác nhau thế nào?",
+    "a": "Sàn là <b>gối</b>, trần phải <b>mềm</b> để gấp được"
+   },
+   {
+    "q": "Sàn gồm gì, trần gồm gì?",
+    "a": "Sàn: mặt sau khớp gối, dây chằng, <button class=\"lk\" data-the=\"c34a\">cơ khoeo</button>. Trần: da, dưới da, mạc"
+   },
+   {
+    "q": "Khối căng ở khoeo thì nghĩ tới gì?",
+    "a": "<b>Kén khoeo</b> (†), <b>phình ĐM khoeo</b> (†)"
+   },
+   {
+    "v": "3. Thứ tự mạch, thần kinh"
+   },
+   {
+    "q": "Mạch và thần kinh vào khoeo từ phía nào?",
+    "a": "ĐM vào từ <b>phía trong</b> (lỗ gân cơ khép), TK vào từ <b>phía sau ngoài</b>"
+   },
+   {
+    "q": "Kể thứ tự từ trong ra ngoài, từ sâu ra nông.",
+    "a": "<b>ĐM khoeo → TM khoeo → TK CHÀY → TK MÁC CHUNG</b>"
+   },
+   {
+    "q": "Vì sao gãy đầu xa xương đùi, trật gối dễ rách động mạch?",
+    "a": "Vì ĐM nằm <b>sát xương</b> (†)"
+   },
+   {
+    "v": "4. TK mác chung tách riêng"
+   },
+   {
+    "q": "Vì sao dây này tách ra?",
+    "a": "Phải ra <b>trước</b> và ra <b>ngoài</b>"
+   },
+   {
+    "q": "Nó đi dọc theo gì, vòng ở đâu?",
+    "a": "Dọc bờ trong gân nhị đầu, tới <b>cổ xương mác</b> thì vòng ra trước (<button class=\"lk\" data-the=\"mc\">TK mác chung</button>)"
+   },
+   {
+    "q": "Tổn thương ở cổ xương mác gây gì?",
+    "a": "<b>Bàn chân rơi</b>"
+   },
+   {
+    "v": "5. Lối ra ở dưới"
+   },
+   {
+    "q": "Cái gì chắn ngang lối ra?",
+    "a": "<b>Cơ dép</b>, phải chui dưới cung gân"
+   },
+   {
+    "q": "ĐM khoeo chia ở đâu, thành gì? Tĩnh mạch nào đổ vào TM khoeo?",
+    "a": "Ngang bờ dưới cơ khoeo, dưới cung cơ dép: chia <b>chày trước</b> và <b>chày sau</b>. <b>TM hiển bé</b> đổ vào TM khoeo"
+   },
+   {
+    "q": "Nắn gối thì mạch dễ bị hại ở đâu?",
+    "a": "Ở bờ <b>cung cơ dép</b>"
+   }
+  ],
+  "meo": [
+   "(!!) Từ sâu ra nông, từ trong ra ngoài: ĐỘNG - TĨNH - THẦN. Ở bẹn từ ngoài vào trong là Thần - Động - Tĩnh; ở khoeo từ ngoài vào trong là Thần - Tĩnh - Động."
+  ]
+ },
+ {
+  "id": "c10",
+  "t": "Cổ chân, hãm gân và mu chân",
+  "s": "Gân đổi hướng 90 độ ở cổ chân nên phải có dây giữ",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Giữ gân phía trước"
+   },
+   {
+    "q": "Khi gấp mu chân, gân duỗi muốn làm gì?",
+    "a": "Muốn <b>bật thẳng như dây cung</b>"
+   },
+   {
+    "q": "Hai hãm gân nào giữ, hình dạng ra sao?",
+    "a": "<b>Hãm gân duỗi trên</b>: dải ngang trên cổ chân. <b>Hãm gân duỗi dưới</b>: hình <b>chữ Y</b>, cuống ở xương gót"
+   },
+   {
+    "q": "Không có hãm gân thì sao?",
+    "a": "Gân <b>bật lên dưới da</b> (suy luận)"
+   },
+   {
+    "v": "2. Thứ tự gân ở mu chân"
+   },
+   {
+    "q": "Quy tắc nào quyết định thứ tự gân?",
+    "a": "<b>Bám đâu thì đi phía đó</b>"
+   },
+   {
+    "q": "Kể từ trong ra ngoài. Mạch và thần kinh nằm giữa hai gân nào?",
+    "a": "<button class=\"lk\" data-the=\"c25a\">cơ chày trước</button> → <button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button> → (ĐM mu chân, TK mác sâu) → <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button> → <button class=\"lk\" data-the=\"c28a\">cơ mác ba</button>"
+   },
+   {
+    "q": "Không nhớ thứ tự này thì mất mốc gì?",
+    "a": "Mốc <b>bắt mạch mu chân</b>"
+   },
+   {
+    "v": "3. Giữ gân phía trong"
+   },
+   {
+    "q": "Gân nào cần giữ ở phía trong?",
+    "a": "Gân <b>lớp sâu</b> vòng sau mắt cá trong"
+   },
+   {
+    "q": "Hãm gân nào, từ đâu tới đâu?",
+    "a": "<b>Hãm gân gấp</b>: mắt cá trong → mặt trong xương gót"
+   },
+   {
+    "q": "Ống này chật thì chèn dây nào?",
+    "a": "Chèn <button class=\"lk\" data-the=\"chay-mach\">TK chày</button> (†)"
+   },
+   {
+    "v": "4. Giữ gân phía ngoài"
+   },
+   {
+    "q": "Gân nào vòng sau mắt cá ngoài?",
+    "a": "<b>Hai gân mác</b>"
+   },
+   {
+    "q": "Hai hãm gân nào, bám đâu?",
+    "a": "<b>Hãm gân cơ mác trên</b>: mắt cá ngoài → mặt ngoài xương gót. <b>Hãm gân cơ mác dưới</b>: củ mác, xương gót"
+   },
+   {
+    "q": "Hỏng thì gân mác bị gì?",
+    "a": "<b>Trật ra trước</b> mắt cá ngoài (†)"
+   },
+   {
+    "v": "5. Cơ duy nhất ở mu chân"
+   },
+   {
+    "q": "Vì sao mu chân chỉ có một cơ?",
+    "a": "Các <b>gân dài</b> đã lo gần hết việc"
+   },
+   {
+    "q": "Cơ nào? Nguyên ủy, bám tận, thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"c38a\">cơ duỗi các ngón chân ngắn</button>: mặt trên ngoài phần trước xương gót → đốt gần ngón cái, gân duỗi ngón II - IV. TK mác <b>SÂU</b>"
+   },
+   {
+    "q": "Ngón nào không có bó ngắn?",
+    "a": "<b>Ngón V</b>"
+   }
+  ],
+  "meo": [
+   "(!!) Mỗi phía cổ chân có một bộ hãm: trước giữ gân DUỖI, trong giữ gân GẤP, ngoài giữ gân MÁC. Slide gọi hãm gân là mạc giữ gân. Bắt mạch mu chân: ngay NGOÀI gân cơ duỗi ngón cái dài."
+  ]
+ },
+ {
+  "id": "c11",
+  "t": "Gan chân: cân và bốn lớp cơ",
+  "s": "Các cơ này giữ vòm và đứng vững là chính, không khéo như cơ bàn tay",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "0. Dây căng dưới vòm"
+   },
+   {
+    "q": "Vì sao cần một dây căng dưới vòm?",
+    "a": "Vòm chân muốn <b>sụp khi đứng</b>, cần dây nối hai chân vòm"
+   },
+   {
+    "q": "Dây đó là gì? Phần nào dày? Hai vách chia mấy ô?",
+    "a": "<b>Cân gan chân</b>: <b>phần giữa dày</b>, đỉnh ở ụ gót, 5 trẽ tới ngón. Phần trong, phần ngoài mỏng. Ba ô: mô cái, giữa, mô út"
+   },
+   {
+    "q": "Đau gót ở bước đầu buổi sáng là bệnh gì?",
+    "a": "<b>Viêm cân gan chân</b> (†)"
+   },
+   {
+    "v": "1. Lớp nông: ba dây dọc"
+   },
+   {
+    "q": "Ba cơ này chạy thế nào?",
+    "a": "Chạy <b>hết chiều dài</b> bàn chân, như dây cung thứ hai"
+   },
+   {
+    "q": "Kể ba cơ từ trong ra ngoài và thần kinh.",
+    "a": "<button class=\"lk\" data-the=\"c39a\">cơ giạng ngón cái</button>, <button class=\"lk\" data-the=\"c40a\">cơ gấp các ngón chân ngắn</button> (→ đốt giữa): TK gan chân <b>trong</b>. <button class=\"lk\" data-the=\"c41a\">cơ giạng ngón út</button>: TK gan chân <b>ngoài</b>"
+   },
+   {
+    "q": "Lớp này yếu thì vòm ra sao?",
+    "a": "<b>Kém vững</b> (suy luận)"
+   },
+   {
+    "v": "2. Lớp giữa: chỉnh gân dài"
+   },
+   {
+    "q": "Vì sao gân gấp dài cần được chỉnh?",
+    "a": "Vì tới từ phía trong nên <b>kéo chéo</b>"
+   },
+   {
+    "q": "Hai nhóm cơ nào, làm gì?",
+    "a": "<button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>: xương gót → gân gấp các ngón dài, <b>chỉnh hướng kéo</b>. <button class=\"lk\" data-the=\"c43a\">các cơ giun</button> (4): <b>gấp đốt ngón gần, duỗi đốt ngón giữa và xa</b>"
+   },
+   {
+    "q": "Hỏng thì ngón chân thế nào?",
+    "a": "<b>Quắp lại</b> (ngón vuốt †)"
+   },
+   {
+    "v": "3. Lớp sâu: ngón cái và ngón út"
+   },
+   {
+    "q": "Vì sao ngón cái và ngón út có cơ riêng?",
+    "a": "Hai <b>đầu mút</b> của bàn chân cần cơ riêng"
+   },
+   {
+    "q": "Kể bốn cơ lớp sâu.",
+    "a": "<button class=\"lk\" data-the=\"c44a\">cơ gấp ngón cái ngắn</button> (TK gan chân TRONG), <button class=\"lk\" data-the=\"c45a\">cơ khép ngón cái</button> (đầu chéo, đầu ngang), <button class=\"lk\" data-the=\"c46a\">cơ gấp ngón út ngắn</button>, <button class=\"lk\" data-the=\"c47a\">cơ đối chiếu ngón út</button>"
+   },
+   {
+    "q": "Đầu ngang cơ khép ngón cái yếu thì sao?",
+    "a": "<b>Vòm ngang xòe ra</b> (suy luận)"
+   },
+   {
+    "v": "4. Lớp gian cốt: khe giữa xương"
+   },
+   {
+    "q": "Trục bàn chân đi qua ngón nào?",
+    "a": "<b>Ngón II</b>"
+   },
+   {
+    "q": "Hai nhóm gian cốt, bao nhiêu cơ, làm gì?",
+    "a": "<button class=\"lk\" data-the=\"c48a\">các cơ gian cốt mu chân</button> (4): <b>giạng</b>. <button class=\"lk\" data-the=\"c49a\">các cơ gian cốt gan chân</button> (3): <b>khép</b> ngón III, IV, V"
+   },
+   {
+    "q": "Hỏng thì mất gì?",
+    "a": "<b>Không xòe, không chụm</b> được ngón"
+   },
+   {
+    "v": "5. Chia thần kinh"
+   },
+   {
+    "q": "TK chày chia hai ở đâu?",
+    "a": "<b>Sau mắt cá trong</b>"
+   },
+   {
+    "q": "TK gan chân trong cho 4 cơ nào? Còn lại do dây nào?",
+    "a": "<button class=\"lk\" data-the=\"gct\">TK gan chân trong</button>: giạng ngón cái, gấp các ngón ngắn, gấp ngón cái ngắn, giun I. <button class=\"lk\" data-the=\"gcn\">TK gan chân ngoài</button>: <b>tất cả còn lại</b>"
+   },
+   {
+    "q": "Hỏng TK gan chân ngoài thì thấy gì?",
+    "a": "<b>Teo cơ gian cốt, tê nửa ngoài gan chân</b> (suy luận)"
+   }
+  ],
+  "meo": [
+   "(!!) Số cơ theo lớp: 3 - 2 - 4 - 2 (tính giun và gian cốt theo nhóm). Gấp ngón: gân NGẮN dừng ở đốt ngón giữa, gân DÀI đi tới đốt ngón xa."
+  ]
+ },
+ {
+  "id": "c12",
+  "t": "Động tác ở hông và gối",
+  "s": "Đi từ động tác ra cơ và thần kinh. Bên trái là vị trí so với khớp",
+  "cot": [
+   "Nằm ở đâu so với khớp",
+   "Động tác",
+   "Cơ làm việc đó",
+   "Thần kinh",
+   "Nếu hỏng"
+  ],
+  "o": [
+   {
+    "q": "Cơ gấp đùi nằm ở đâu?",
+    "a": "<b>Trước</b> khớp hông"
+   },
+   {
+    "v": "GẤP ĐÙI"
+   },
+   {
+    "q": "Cơ chính, cơ phụ?",
+    "a": "<button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button> và <button class=\"lk\" data-the=\"c10a\">cơ chậu</button> (chính), <button class=\"lk\" data-the=\"c13a\">cơ thẳng đùi</button>, <button class=\"lk\" data-the=\"c11a\">cơ may</button>. Phụ: căng mạc đùi, lược, khép dài, khép ngắn"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button>, đám rối thắt lưng"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Khó <b>nhấc chân lên bậc</b>"
+   },
+   {
+    "q": "Cơ duỗi đùi nằm ở đâu?",
+    "a": "<b>Sau</b> khớp hông, sợi <b>dọc</b>"
+   },
+   {
+    "v": "DUỖI ĐÙI"
+   },
+   {
+    "q": "Kể các cơ.",
+    "a": "<button class=\"lk\" data-the=\"c0a\">cơ mông lớn</button>, <b>CƠ BÁN GÂN</b>, <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button>, <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button> (đầu dài), <button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button> (phần ụ ngồi)"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button>, <button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Khó <b>đứng dậy từ ghế</b> (†)"
+   },
+   {
+    "q": "Cơ giạng đùi nằm ở đâu?",
+    "a": "<b>Bên ngoài</b> khớp hông"
+   },
+   {
+    "v": "GIẠNG ĐÙI"
+   },
+   {
+    "q": "Cơ chính, cơ phụ?",
+    "a": "<button class=\"lk\" data-the=\"c2a\">cơ mông nhỡ</button>, <button class=\"lk\" data-the=\"c3a\">cơ mông bé</button> (chính), <button class=\"lk\" data-the=\"c1a\">cơ căng mạc đùi</button>. Phụ: may, quả lê, sinh đôi, bịt trong, vuông đùi"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Dấu <b>Trendelenburg</b> (†)"
+   },
+   {
+    "q": "Cơ khép đùi nằm ở đâu?",
+    "a": "<b>Bên trong</b> khớp hông"
+   },
+   {
+    "v": "KHÉP ĐÙI"
+   },
+   {
+    "q": "Kể năm cơ.",
+    "a": "<b>CƠ LƯỢC</b>, <button class=\"lk\" data-the=\"c18a\">cơ khép dài</button>, <button class=\"lk\" data-the=\"c19a\">cơ khép ngắn</button>, <button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button>, <button class=\"lk\" data-the=\"c21a\">cơ thon</button>"
+   },
+   {
+    "q": "Thần kinh, ngoại lệ?",
+    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button> (riêng cơ lược: TK đùi)"
+   },
+   {
+    "q": "Hay yếu sau mổ gì?",
+    "a": "Sau <b>nạo hạch chậu</b>"
+   },
+   {
+    "q": "Cơ xoay trong đùi bám ở đâu?",
+    "a": "Phía <b>trước</b> mấu chuyển lớn"
+   },
+   {
+    "v": "XOAY TRONG ĐÙI"
+   },
+   {
+    "q": "Hai cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"c2a\">cơ mông nhỡ</button>, <button class=\"lk\" data-the=\"c3a\">cơ mông bé</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button>"
+   },
+   {
+    "q": "Hỏng thì dáng đi thế nào?",
+    "a": "Đi <b>lạch bạch</b> (†)"
+   },
+   {
+    "q": "Cơ xoay ngoài đùi nằm ở đâu?",
+    "a": "<b>Sau</b> khớp hông, sợi <b>ngang</b>"
+   },
+   {
+    "v": "XOAY NGOÀI ĐÙI"
+   },
+   {
+    "q": "Kể sáu cơ và cơ phụ.",
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>. Phụ: may; khép dài khi đùi gấp"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "Nhánh nhỏ <b>đám rối cùng</b>; bịt ngoài: <button class=\"lk\" data-the=\"bit\">TK bịt</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Chỏm <b>kém vững</b> (suy luận)"
+   },
+   {
+    "q": "Cơ duỗi cẳng chân nằm ở đâu?",
+    "a": "<b>Trước</b> khớp gối"
+   },
+   {
+    "v": "DUỖI CẲNG CHÂN"
+   },
+   {
+    "q": "Kể các cơ.",
+    "a": "Tứ đầu đùi: <button class=\"lk\" data-the=\"c13a\">cơ thẳng đùi</button>, <button class=\"lk\" data-the=\"c14a\">cơ rộng ngoài</button>, <button class=\"lk\" data-the=\"c15a\">cơ rộng trong</button>, <button class=\"lk\" data-the=\"c16a\">cơ rộng giữa</button>. Giữ gối duỗi: căng mạc đùi"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Chân <b>khuỵu xuống</b>"
+   },
+   {
+    "q": "Cơ gấp cẳng chân nằm ở đâu?",
+    "a": "<b>Sau</b> trục khớp gối"
+   },
+   {
+    "v": "GẤP CẲNG CHÂN"
+   },
+   {
+    "q": "Cơ chính, cơ phụ?",
+    "a": "<b>CƠ BÁN GÂN</b>, <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button>, <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button>. Phụ: may, thon"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button> (may: đùi; thon: bịt)"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Khó <b>co gối ra sau</b>"
+   },
+   {
+    "q": "Muốn xoay cẳng chân thì bám ở đâu?",
+    "a": "Bám phía <b>trong</b> hay phía <b>ngoài</b> cẳng chân"
+   },
+   {
+    "v": "XOAY CẲNG CHÂN"
+   },
+   {
+    "q": "Cơ nào xoay trong, cơ nào xoay ngoài?",
+    "a": "Vào trong: <b>CƠ BÁN GÂN</b>, <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button>. Ra ngoài: <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Gối kém vững <b>khi xoay</b>"
+   }
+  ],
+  "meo": [
+   "Ba câu tự hỏi với mỗi cơ: nằm phía nào của khớp? đi qua mấy khớp? do ngăn nào, thần kinh nào? Đường mạch: dây chằng bẹn → tam giác đùi → ống cơ khép → lỗ gân cơ khép → hố khoeo."
+  ]
+ },
+ {
+  "id": "c13",
+  "t": "Động tác ở cổ chân và ngón chân",
+  "s": "Hỏi hai câu: gân đi TRƯỚC hay SAU cổ chân? bám bờ TRONG hay bờ NGOÀI?",
+  "cot": [
+   "Gân nằm ở đâu",
+   "Động tác",
+   "Cơ làm việc đó",
+   "Thần kinh",
+   "Nếu hỏng"
+  ],
+  "o": [
+   {
+    "q": "Gân gấp mu chân nằm ở đâu?",
+    "a": "<b>Trước</b> khớp cổ chân"
+   },
+   {
+    "v": "GẤP MU CHÂN"
+   },
+   {
+    "q": "Kể bốn cơ.",
+    "a": "<button class=\"lk\" data-the=\"c25a\">cơ chày trước</button>, <button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>, <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>, <button class=\"lk\" data-the=\"c28a\">cơ mác ba</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Bàn chân rơi</b>, không đứng bằng gót được"
+   },
+   {
+    "q": "Gân gấp gan chân nằm ở đâu?",
+    "a": "<b>Sau</b> khớp cổ chân"
+   },
+   {
+    "v": "GẤP GAN CHÂN"
+   },
+   {
+    "q": "Cơ chính, cơ phụ?",
+    "a": "<button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>, <b>CƠ DÉP</b> (chính), <button class=\"lk\" data-the=\"c33a\">cơ gan chân</button>, <button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button>, <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>. Phụ: <b>CƠ MÁC DÀI</b>, <button class=\"lk\" data-the=\"c30a\">cơ mác ngắn</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button> (hai cơ mác: TK mác nông)"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Không kiễng chân được</b>"
+   },
+   {
+    "q": "Gân nghiêng trong bám bờ nào?",
+    "a": "Bờ <b>trong</b>"
+   },
+   {
+    "v": "NGHIÊNG TRONG"
+   },
+   {
+    "q": "Kể các cơ.",
+    "a": "<button class=\"lk\" data-the=\"c25a\">cơ chày trước</button>, <button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>, <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button> (xoay bàn chân vào trong)"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<b>TK mác sâu</b> (chày trước), <b>TK chày</b> (còn lại)"
+   },
+   {
+    "q": "Vì sao ít khi mất hẳn?",
+    "a": "Hỏng một thần kinh <b>vẫn còn làm được</b>"
+   },
+   {
+    "q": "Gân nghiêng ngoài bám bờ nào?",
+    "a": "Bờ <b>ngoài</b>, hoặc chui từ bờ ngoài vào"
+   },
+   {
+    "v": "NGHIÊNG NGOÀI"
+   },
+   {
+    "q": "Kể ba cơ.",
+    "a": "<b>CƠ MÁC DÀI</b>, <button class=\"lk\" data-the=\"c30a\">cơ mác ngắn</button>, <button class=\"lk\" data-the=\"c28a\">cơ mác ba</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"mn\">TK mác nông</button> (mác ba: TK mác sâu)"
+   },
+   {
+    "q": "Hỏng dây nào thì mất gần hết?",
+    "a": "Hỏng <b>TK mác chung</b>"
+   },
+   {
+    "q": "Gân duỗi ngón đi ở đâu?",
+    "a": "Trên <b>mặt mu</b> ngón"
+   },
+   {
+    "v": "DUỖI NGÓN"
+   },
+   {
+    "q": "Kể các cơ. Đốt ngón giữa, xa thêm cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>, <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>, <button class=\"lk\" data-the=\"c38a\">cơ duỗi các ngón chân ngắn</button>. Đốt ngón giữa, xa: thêm <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Không vểnh được ngón cái</b>"
+   },
+   {
+    "q": "Gân gấp ngón đi ở đâu?",
+    "a": "Dưới <b>gan ngón</b>"
+   },
+   {
+    "v": "GẤP NGÓN"
+   },
+   {
+    "q": "Cơ nào gấp đốt ngón xa, đốt ngón giữa, đốt gần?",
+    "a": "Đốt ngón xa: <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button> (+ <button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>). Đốt ngón giữa: <button class=\"lk\" data-the=\"c40a\">cơ gấp các ngón chân ngắn</button>. Đốt ngón gần: <button class=\"lk\" data-the=\"c44a\">cơ gấp ngón cái ngắn</button>, <button class=\"lk\" data-the=\"c46a\">cơ gấp ngón út ngắn</button>, <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<b>TK chày</b> và hai <b>TK gan chân</b>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Bấm ngón yếu</b>"
+   },
+   {
+    "q": "Giạng ngón là kéo về đâu?",
+    "a": "Kéo <b>ra xa ngón II</b>"
+   },
+   {
+    "v": "GIẠNG NGÓN"
+   },
+   {
+    "q": "Kể các cơ.",
+    "a": "<button class=\"lk\" data-the=\"c39a\">cơ giạng ngón cái</button>, <button class=\"lk\" data-the=\"c41a\">cơ giạng ngón út</button>, <button class=\"lk\" data-the=\"c48a\">các cơ gian cốt mu chân</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "Ngón cái: <b>TK gan chân trong</b>. Còn lại: <b>gan chân ngoài</b>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Không xòe ngón</b>"
+   },
+   {
+    "q": "Khép ngón là kéo về đâu?",
+    "a": "Kéo <b>về phía ngón II</b>"
+   },
+   {
+    "v": "KHÉP NGÓN"
+   },
+   {
+    "q": "Kể các cơ.",
+    "a": "<button class=\"lk\" data-the=\"c45a\">cơ khép ngón cái</button>, <button class=\"lk\" data-the=\"c49a\">các cơ gian cốt gan chân</button>, <button class=\"lk\" data-the=\"c47a\">cơ đối chiếu ngón út</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"gcn\">TK gan chân ngoài</button>"
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "<b>Không chụm ngón</b>"
+   }
+  ],
+  "meo": [
+   "Giữ vòm chân: cân gan chân, mác dài (từ ngoài kéo vào), chày sau (từ trong kéo lên), các cơ gan chân ngắn. Khám nhanh: đi bằng GÓT thử TK mác sâu, đi bằng MŨI CHÂN thử TK chày."
+  ]
+ },
+ {
+  "id": "c14",
+  "t": "Sơ đồ tổng: từ mông xuống ngón chân",
+  "s": "Đọc cột xanh từ trên xuống như đi dọc chi dưới. Mỗi ngăn có một việc chính và một thần kinh chính",
+  "cot": [
+   "Vùng, ngăn",
+   "Việc chính",
+   "Cơ",
+   "Thần kinh (và mạch)",
+   "Nếu hỏng"
+  ],
+  "o": [
+   {
+    "v": "MÔNG, lớp nông và giữa"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Đẩy người lên</b>, giữ chậu khi đứng một chân"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<button class=\"lk\" data-the=\"c0a\">cơ mông lớn</button> duỗi. <button class=\"lk\" data-the=\"c2a\">cơ mông nhỡ</button>, <button class=\"lk\" data-the=\"c3a\">cơ mông bé</button> giạng, xoay trong. <button class=\"lk\" data-the=\"c1a\">cơ căng mạc đùi</button> căng dải chậu - chày"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (mông lớn), <button class=\"lk\" data-the=\"mtr\">TK mông trên</button> (ba cơ kia)"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "Khó đứng dậy; dấu <b>Trendelenburg</b> (†)"
+   },
+   {
+    "v": "MÔNG, lớp sâu"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Xoay ngoài đùi</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "Nhánh <b>đám rối cùng</b> (bịt ngoài: TK bịt)"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Xoay ngoài yếu</b>"
+   },
+   {
+    "v": "ĐÙI TRƯỚC"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Gấp đùi, duỗi gối</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>, <button class=\"lk\" data-the=\"c10a\">cơ chậu</button>, <button class=\"lk\" data-the=\"c11a\">cơ may</button>, tứ đầu đùi"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button>, ĐM đùi"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Chân khuỵu</b>"
+   },
+   {
+    "v": "ĐÙI TRONG"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Khép đùi</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<b>CƠ LƯỢC</b>, <button class=\"lk\" data-the=\"c18a\">cơ khép dài</button>, <button class=\"lk\" data-the=\"c19a\">cơ khép ngắn</button>, <button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button>, <button class=\"lk\" data-the=\"c21a\">cơ thon</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button> (lược: TK đùi), ĐM đùi sâu"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Khép yếu</b>"
+   },
+   {
+    "v": "ĐÙI SAU"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Duỗi đùi, gấp gối</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<b>CƠ BÁN GÂN</b>, <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button>, <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>, các nhánh xuyên"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Khó gấp gối</b>"
+   },
+   {
+    "v": "HỐ KHOEO: chỗ chuyển tiếp"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "Cho <b>mạch, thần kinh</b> qua sau gối"
+   },
+   {
+    "q": "Bờ và sàn?",
+    "a": "Bờ: bán gân, bán màng / nhị đầu / hai đầu bụng chân. Sàn: gối, <button class=\"lk\" data-the=\"c34a\">cơ khoeo</button>"
+   },
+   {
+    "q": "Thứ tự từ trong ra ngoài?",
+    "a": "<b>ĐM, TM khoeo, TK chày, TK mác chung</b>"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "TK mác chung ở cổ xương mác: <b>bàn chân rơi</b>"
+   },
+   {
+    "v": "CẲNG CHÂN TRƯỚC"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Gấp mu chân, duỗi ngón</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<button class=\"lk\" data-the=\"c25a\">cơ chày trước</button>, <button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>, <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>, <button class=\"lk\" data-the=\"c28a\">cơ mác ba</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>, ĐM chày trước"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Bàn chân rơi</b>"
+   },
+   {
+    "v": "CẲNG CHÂN NGOÀI"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Nghiêng ngoài, gấp gan chân</b>"
+   },
+   {
+    "q": "Các cơ?",
+    "a": "<b>CƠ MÁC DÀI</b>, <button class=\"lk\" data-the=\"c30a\">cơ mác ngắn</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"mn\">TK mác nông</button>, nhánh ĐM mác"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Dễ lật cổ chân</b>"
+   },
+   {
+    "v": "CẲNG CHÂN SAU"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Gấp gan chân, gấp ngón</b>"
+   },
+   {
+    "q": "Lớp nông, lớp sâu?",
+    "a": "Nông: <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>, <b>CƠ DÉP</b>, <button class=\"lk\" data-the=\"c33a\">cơ gan chân</button>. Sâu: <button class=\"lk\" data-the=\"c34a\">cơ khoeo</button>, <button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button>, <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button>, ĐM chày sau, ĐM mác"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Không kiễng chân</b>"
+   },
+   {
+    "v": "MU CHÂN"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Phụ duỗi ngón</b>"
+   },
+   {
+    "q": "Cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"c38a\">cơ duỗi các ngón chân ngắn</button>"
+   },
+   {
+    "q": "Thần kinh, mạch?",
+    "a": "<b>TK mác sâu</b>, ĐM mu chân"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Mất ít</b>"
+   },
+   {
+    "v": "GAN CHÂN"
+   },
+   {
+    "q": "Việc chính?",
+    "a": "<b>Giữ vòm, chỉnh ngón</b>"
+   },
+   {
+    "q": "Các lớp cơ?",
+    "a": "Nông: giạng ngón cái, gấp các ngón ngắn, giạng ngón út. Giữa: vuông gan chân, giun. Sâu: gấp ngón cái ngắn, khép ngón cái, gấp ngón út ngắn, đối chiếu ngón út. Gian cốt"
+   },
+   {
+    "q": "Thần kinh?",
+    "a": "<button class=\"lk\" data-the=\"gct\">TK gan chân trong</button> (4 cơ), <button class=\"lk\" data-the=\"gcn\">TK gan chân ngoài</button> (còn lại)"
+   },
+   {
+    "q": "Nếu hỏng?",
+    "a": "<b>Vòm kém vững, ngón quắp</b>"
+   }
+  ],
+  "meo": [
+   "Dưới gối, mọi cơ đều nhận từ TK ngồi (TK hiển của TK đùi chỉ lo da mặt trong): TK chày cho phía SAU và GAN CHÂN; TK mác chung cho phía TRƯỚC, NGOÀI và MU CHÂN. Đường mạch: ĐM đùi → lỗ gân cơ khép → ĐM khoeo → chày trước (→ mu chân) và chày sau (→ gan chân)."
+  ]
+ }
+]

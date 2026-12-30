@@ -1,0 +1,21 @@
+{
+ "ten": "Xương – khớp",
+ "tieu_de": "Xương – khớp chi dưới",
+ "mt": "Xương chậu, đùi, chày, mác, bàn chân, khớp hông, khớp gối",
+ "sd": "x",
+ "nhom": {
+  "xc": "Xương chậu",
+  "xd": "Xương đùi",
+  "xy": "Xương chày",
+  "xm": "Xương mác",
+  "xb": "Xương bàn chân",
+  "kh": "Khớp hông",
+  "kg": "Khớp gối",
+  "xg": "Gom lại, cặp dễ nhầm",
+  "xc2": "Bổ sung: xương chậu, xương cùng",
+  "xd2": "Bổ sung: xương đùi",
+  "xy2": "Bổ sung: xương chày, xương mác",
+  "xs2": "Bổ sung: xương sên, xương gót",
+  "xb2": "Bổ sung: các xương còn lại ở bàn chân"
+ }
+}

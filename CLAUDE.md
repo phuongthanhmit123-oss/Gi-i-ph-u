@@ -1,0 +1,92 @@
+# Giải phẫu 3D: hướng dẫn cho Claude của người đóng góp
+
+Trang web học giải phẫu có mô hình 3D, tiếng Việt. Nội dung là các file JSON trong `noi-dung/`. Đẩy lên nhánh `main` là web tự cập nhật sau vài phút, nếu bước kiểm tra đạt.
+
+## Quy trình
+1. Lấy bản mới nhất của `main` trước khi sửa. Đọc file nhóm thẻ liên quan để theo đúng giọng văn và cách trình bày.
+2. Sửa trong `noi-dung/`. Không sửa `web/app.js`, `web/khung3d.js`, `web/index.html`, `cong-cu/` hay `.github/` nếu người dùng của bạn chỉ xin đổi nội dung.
+3. Chạy `python3 cong-cu/kiem_tra.py`. Phải ra `ĐẠT`. Có thẻ mới thì chạy thêm với `--ghi-id`.
+4. Chạy `python3 cong-cu/dung.py`, rồi `python3 -m http.server -d dist 8000` để xem thử. Thẻ mới hoặc thẻ đổi `cam` thì phải nhìn mô hình: cấu trúc đang hỏi có sáng, rõ, không bị che.
+5. Tóm tắt thay đổi cho người dùng của bạn và hỏi họ trước khi đẩy lên, vì lên `main` là công khai ngay.
+6. Người được chủ kho mời thì đẩy thẳng lên `main`. Nếu môi trường của bạn chỉ đẩy được nhánh riêng, hoặc người dùng của bạn chưa được mời, hãy mở pull request.
+
+Lời nhắn commit viết ngắn, nêu phần nào đổi và nguồn. Ví dụ: `Cơ mông lớn: sửa động tác theo sách YHN 2022 tr. 142`.
+
+## Quy tắc nội dung
+- Nguồn chuẩn: **Giải phẫu người, ĐH Y Hà Nội 2022**. Thuật ngữ và đáp án theo sách này. Mỗi thẻ ghi trang sách ở `s`. `kiem_tra.py` in dòng `NHẮC` khi gặp tên khác sách, theo bảng `cong-cu/thuat_ngu.py`: hãy sửa, trừ khi câu đó cố ý nêu tên khác. Không có sách trong tay thì nói với người dùng, đừng bịa số trang.
+- Ý suy luận hoặc ngoài sách phải kèm dấu `(†)`.
+- Slide khác sách: đáp án theo sách, nêu cả hai trong `cb`.
+- Giải thích đi từ chức năng: cấu trúc cần làm gì, từ đó suy ra hình dạng và vị trí, rồi nếu mất nó thì sao. Đó là trường `vs`. Trường `ls` là lâm sàng và mẹo. Thẻ nào cũng phải có cả hai.
+- Không đưa lên ảnh chụp, bản quét hay đoạn chép nguyên văn dài từ sách, slide, Netter. Viết lại bằng lời của mình.
+- Không đưa thông tin bệnh nhân.
+- **Không đổi `id` của thẻ và sơ đồ đã có**, vì tiến độ học của mọi người lưu theo id.
+- Đừng xoá phần của người khác khi chưa được yêu cầu.
+
+## Cấu trúc
+```
+noi-dung/trang.json              vùng cơ thể và các phần trong từng vùng
+noi-dung/<vùng>/<phần>/phan.json   tên phần, mô tả, danh sách nhóm thẻ
+noi-dung/<vùng>/<phần>/the/<nhóm>.json   thẻ của một nhóm
+noi-dung/<vùng>/<phần>/so-do.json  sơ đồ tư duy
+noi-dung/ten-chung.json          tên và màu hiện khi chạm vào vùng da, cơ
+web/                             mã trang và mô hình 3D
+cong-cu/                         kiem_tra.py, thuat_ngu.py, dung.py, doi_obj.py, tach.py
+```
+
+## Thẻ
+```json
+{
+  "id": "ct-canh-tay-1",
+  "ten": "Tên cấu trúc (chữ thường, không có thẻ HTML)",
+  "loai": "hoi",
+  "q": "Câu hỏi đầy đủ, không lộ đáp án",
+  "a": "<p><b>Tên</b></p><ul><li>Ý phải nhớ in <b>đậm</b></li></ul>",
+  "vs": "Vì sao như vậy, nếu mất thì sao",
+  "ls": "Lâm sàng và mẹo",
+  "s": "Sách YHN 2022 tr. 142",
+  "go": ["tu khoa khong dau, viet thuong"],
+  "mau": "Đáp án mẫu ngắn, hiện khi gõ chưa đủ ý",
+  "cam": [-72.3, -36.4, 804.4, 150, 3, 174.1],
+  "xuong": ["chau", "dui"]
+}
+```
+- `loai: "khuyet"`: `q` chứa chỗ trống dạng `{{đáp án}}`.
+- HTML chỉ gồm b, i, p, ul, ol, li, table, tr, td, th, br, sup, sub. Dấu < viết là `&lt;`.
+- `tenKhac`: tên khác hay gặp trong slide hoặc sách khác (không bắt buộc).
+- `cb`: chỗ slide và sách khác nhau (không bắt buộc).
+- Toạ độ tính bằng mm, bên phải cơ thể: x âm ra ngoài, y âm ra trước, z lên trên. `cam` = [x, y, z, yaw, pitch, nửa chiều cao khung nhìn]. yaw 0 nhìn từ trước, 180 từ sau, 75 từ trong, -75 từ ngoài.
+
+Phần hiển thị trên mô hình, đều không bắt buộc:
+
+| Trường | Ý nghĩa |
+|---|---|
+| `xuong` | Xương hiện ra. Bắt buộc có, để `[]` nếu chỉ dùng mô hình thêm |
+| `rg` | Vùng tô trên xương: `[tệp xương, vùng, màu]`, màu `d` đỏ (đang hỏi), `n` cam (nguyên ủy), `x` xanh (bám tận). `*` là cả xương, `*@sen` là riêng xương sên |
+| `co`, `coHoi`, `coSau` | Cơ: hiện sẵn, đang hỏi, chỉ hiện ở mặt sau |
+| `hot`, `hotSau`, `ctx` | Thần kinh, mạch: sáng, chỉ sáng ở mặt sau, làm nền |
+| `da`, `daHoi`, `moDa` | Vùng da ở mặt sau, bản đồ da ở mặt hỏi, độ mờ |
+| `them`, `themHoi`, `themSau` | Mô hình thêm: hiện sẵn, đỏ (đang hỏi), chỉ hiện ở mặt sau |
+| `mo`, `moC` | Độ mờ từng cấu trúc, độ mờ chung của cơ |
+| `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
+
+Khoá hợp lệ nằm trong `web/mo-hinh/`. Cách nhanh nhất là chép phần hiển thị của một thẻ gần đó rồi chỉnh. `kiem_tra.py` báo mọi khoá không tồn tại.
+
+## Sơ đồ tư duy
+Mỗi sơ đồ có `id`, `t` tên, `s` một câu tóm tắt, `cot` tên các cột, `o` các ô theo từng hàng từ trái sang phải, `meo` mẹo nhớ. Ô là `{"v": "tên nhánh hiện sẵn"}` hoặc `{"q": "câu hỏi", "a": "trả lời ngắn"}`. Số ô phải chia hết cho số cột. Cột thường dùng: Chức năng cần gì, Vì sao phải như vậy, Cấu trúc cần nhớ, Nếu không có hoặc bị hỏng. Nối tới thẻ 3D bằng `<button class="lk" data-the="id thẻ">chữ</button>`.
+
+## Thêm một phần mới, ví dụ Cơ chi trên
+1. Tạo `noi-dung/chi-tren/co-tay/` gồm `phan.json`, `so-do.json` và `the/<nhóm>.json`. Xem `noi-dung/chi-duoi/co/` làm mẫu.
+2. Khoá phần (`co-tay`), `sd` và mọi `id` không được trùng phần khác. Nên đặt tiền tố riêng cho id, ví dụ `ct-`.
+3. Thêm khoá phần vào đúng vùng trong `noi-dung/trang.json`. Không cần sửa mã trang.
+
+## Thêm mô hình 3D
+Trang hiện có mô hình chi dưới bên phải. Cấu trúc mới thêm từ file `.obj`:
+```
+python3 cong-cu/doi_obj.py canh-tay.obj canh-tay --ten "Xương cánh tay" --loai xuong --nguon "BodyParts3D, © The Database Center for Life Science" --giay-phep "CC BY 4.0"
+```
+Lệnh in ra tâm và nửa chiều cao để đặt `cam`. Mô hình thêm được tô sáng nguyên cả cấu trúc. Muốn hỏi một mốc nhỏ trên xương thì tách mốc đó thành một file riêng.
+
+Chỉ dùng mô hình có giấy phép cho chia sẻ lại và ghi đủ nguồn. Nguồn gợi ý: BodyParts3D, Z-Anatomy. Không dùng mô hình lấy từ Complete Anatomy, Visible Body, Sketchfab bản thu phí hay phần mềm thương mại khác. Giữ mỗi file vừa phải, giảm lưới trước khi đổi.
+
+## Khi `kiem_tra.py` đạt mà web chưa đổi
+Xem thẻ Actions của kho. Bước đỏ cho biết lỗi. Sửa rồi đẩy lại, không tắt bước kiểm tra.

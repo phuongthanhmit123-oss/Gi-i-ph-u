@@ -1,0 +1,15 @@
+{
+ "ten": "Thần kinh",
+ "tieu_de": "Thần kinh chi dưới",
+ "mt": "Đám rối thắt lưng, đám rối cùng, thần kinh ngồi và các nhánh, bản đồ da, lâm sàng",
+ "sd": "n",
+ "nhom": {
+  "drtl": "Đám rối thắt lưng",
+  "drc": "Đám rối cùng, vùng mông",
+  "ngoi": "Thần kinh ngồi",
+  "chay": "Thần kinh chày",
+  "mac": "Thần kinh mác chung",
+  "da": "Bản đồ da",
+  "ls": "Lâm sàng, gom lại"
+ }
+}

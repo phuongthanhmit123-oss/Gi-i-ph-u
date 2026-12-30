@@ -1,0 +1,472 @@
+[
+ {
+  "id": "n1",
+  "t": "Đám rối thắt lưng",
+  "s": "Rễ ở lưng, việc ở bụng dưới và mặt trước trong đùi",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Gom rễ rồi chia lại"
+   },
+   {
+    "q": "Vì sao rễ phải trộn vào nhau trước khi ra chân?",
+    "a": "Một động tác cần <b>nhiều rễ</b>; hỏng một rễ thì cơ chỉ <b>yếu</b> chứ không liệt hẳn (†)"
+   },
+   {
+    "q": "Đám rối nằm ở đâu, do những rễ nào? Ngành sau và ngành trước cho dây nào?",
+    "a": "Trong <b>cơ thắt lưng lớn</b>. <button class=\"lk\" data-the=\"drtl\">đám rối thắt lưng</button>: TL1-3 và phần lớn TL4, thêm một nhánh từ N12. Ngành <b>sau</b>: chậu hạ vị, chậu bẹn, bì đùi ngoài, đùi. Ngành <b>trước</b>: sinh dục đùi, bịt"
+   },
+   {
+    "q": "Áp-xe hay khối u ở cơ thắt lưng chậu dọa dây nào?",
+    "a": "Dọa <b>thần kinh đùi</b>"
+   },
+   {
+    "v": "2. Cảm giác và cơ ở thành bụng dưới"
+   },
+   {
+    "q": "Dây từ lưng ra bụng phải đi giữa cái gì?",
+    "a": "Vòng ra trước <b>giữa các lớp cơ bụng</b>"
+   },
+   {
+    "q": "Hai dây từ TL1, dây nào qua ống bẹn?",
+    "a": "<button class=\"lk\" data-the=\"chv\">TK chậu hạ vị</button>: da trên mào chậu và trên mu. <button class=\"lk\" data-the=\"cb\">TK chậu bẹn</button>: qua <b>ống bẹn</b>, da sinh dục ngoài, phần trên mặt trong đùi"
+   },
+   {
+    "q": "Rạch McBurney làm đứt dây chậu hạ vị thì sao?",
+    "a": "Yếu cơ vùng ống bẹn, dễ <b>thoát vị bẹn trực tiếp</b>"
+   },
+   {
+    "v": "3. Cảm giác vùng bẹn và mặt ngoài đùi"
+   },
+   {
+    "q": "Hai dây này rời cơ thắt lưng lớn ở mặt nào?",
+    "a": "Sinh dục đùi ra ở <b>mặt trước</b>; bì đùi ngoài ra ở <b>bờ ngoài</b>"
+   },
+   {
+    "q": "Mỗi dây do rễ nào, đi đâu?",
+    "a": "<button class=\"lk\" data-the=\"sdd\">TK sinh dục đùi</button> (TL1-2): nhánh sinh dục vào ống bẹn, nhánh đùi ngoài ĐM đùi. <button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button> (TL2-3): dưới dây chằng bẹn, trong gai chậu trước trên <b>1 cm</b>"
+   },
+   {
+    "q": "Người bụng xệ tê mặt ngoài đùi là do đâu?",
+    "a": "Ép TK bì đùi ngoài ở dây chằng bẹn: <b>dị cảm đau đùi</b>"
+   },
+   {
+    "v": "4. Duỗi gối để đứng và bước"
+   },
+   {
+    "q": "Dây phải đi phía nào của khớp hông để tới cơ tứ đầu?",
+    "a": "Đi <b>trước khớp hông</b>, dưới dây chằng bẹn"
+   },
+   {
+    "q": "Dây nào, rễ nào, nằm phía nào của động mạch đùi? Cho cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (TL2-4), <b>ngoài ĐM đùi</b>. Cơ chậu, lược, may, tứ đầu. Nhánh da dài nhất: <button class=\"lk\" data-the=\"hien\">TK hiển</button>"
+   },
+   {
+    "q": "Hỏng dây này thì thấy gì?",
+    "a": "Teo, yếu tứ đầu, <b>chân khuỵu</b>"
+   },
+   {
+    "v": "5. Khép đùi"
+   },
+   {
+    "q": "Muốn vào ngăn trong đùi thì dây đi lối nào?",
+    "a": "Lối ngắn nhất: thành bên chậu hông → <b>lỗ bịt</b>"
+   },
+   {
+    "q": "Dây nào? Hai nhánh kẹp cơ nào, cho cơ gì?",
+    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button> (TL2-4). Hai nhánh kẹp <b>cơ khép ngắn</b>. Trước: khép dài, thon, khép ngắn, khớp hông, da mặt trong đùi. Sau: bịt ngoài, khép lớn, khớp gối"
+   },
+   {
+    "q": "Vì sao nạo hạch chậu dễ làm đứt dây này?",
+    "a": "Vì dây chạy sát <b>thành bên chậu hông</b>"
+   }
+  ],
+  "meo": [
+   "Ba dây ra ở ba phía cơ thắt lưng lớn: bờ NGOÀI (chậu hạ vị, chậu bẹn, bì đùi ngoài, đùi), mặt TRƯỚC (sinh dục đùi), bờ TRONG (bịt)."
+  ]
+ },
+ {
+  "id": "n2",
+  "t": "Đám rối cùng: các dây vùng mông",
+  "s": "Cơ hình quả lê là cột mốc: trên cơ một dây, dưới cơ các dây còn lại",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Nối phần lưng với phần cùng"
+   },
+   {
+    "q": "TL4 và TL5 làm sao nhập vào đám rối cùng?",
+    "a": "Hợp thành <b>một thân</b> đi xuống trước khớp cùng chậu"
+   },
+   {
+    "q": "Thân đó tên gì? Đám rối cùng gồm những rễ nào, nằm trước cơ nào?",
+    "a": "<b>Thân thắt lưng - cùng</b> (một phần TL4, toàn bộ TL5) + Cg1-3 + một phần Cg4. <button class=\"lk\" data-the=\"drc\">đám rối cùng</button> nằm <b>trước cơ hình quả lê</b>"
+   },
+   {
+    "q": "Hai thứ nào trong chậu hông hay ép đám rối?",
+    "a": "<b>Khối u</b>, <b>đầu thai</b>"
+   },
+   {
+    "v": "2. Giữ chậu khi đứng một chân"
+   },
+   {
+    "q": "Dây tới mông nhỡ, mông bé phải ra ở phía nào của cơ hình quả lê?",
+    "a": "Ra ở <b>trên</b>, vì hai cơ này ở cao"
+   },
+   {
+    "q": "Dây nào, rễ nào, cho ba cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button> (TL4-5, Cg1): mông nhỡ, mông bé, căng mạc đùi"
+   },
+   {
+    "q": "Hỏng dây này thì có dấu gì?",
+    "a": "<b>Trendelenburg</b> (†)"
+   },
+   {
+    "v": "3. Đẩy người lên"
+   },
+   {
+    "q": "Dây tới cơ mông lớn đi vào mặt nào của cơ?",
+    "a": "Vào <b>mặt sâu</b>"
+   },
+   {
+    "q": "Dây nào, rễ nào?",
+    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (TL5, Cg1-2), dưới cơ hình quả lê"
+   },
+   {
+    "q": "Hỏng thì khó làm gì?",
+    "a": "Khó <b>đứng dậy</b>, lên cầu thang (†)"
+   },
+   {
+    "v": "4. Cảm giác mặt sau đùi"
+   },
+   {
+    "q": "Vì sao dây này có cả sợi trước và sợi sau?",
+    "a": "Vì phủ cả <b>đùi sau</b> và <b>đáy chậu</b> (†)"
+   },
+   {
+    "q": "Dây nào, rễ nào, nằm phía nào của TK ngồi?",
+    "a": "<button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button> (Cg1-3), ở mông nằm <b>sau và trong</b> TK ngồi, xuống tới giữa bắp chân"
+   },
+   {
+    "q": "Tê từ mông tới giữa bắp chân mà cơ vẫn khỏe thì nghĩ dây nào?",
+    "a": "<b>TK bì đùi sau</b> (†)"
+   },
+   {
+    "v": "5. Giữ nước tiểu, phân và cảm giác đáy chậu"
+   },
+   {
+    "q": "Dây này ra khỏi chậu hông rồi quay lại bằng cách nào?",
+    "a": "Ra dưới cơ hình quả lê, <b>vòng quanh gai ngồi</b>, vào lại qua lỗ ngồi bé"
+   },
+   {
+    "q": "Dây nào, rễ nào, cho gì?",
+    "a": "<button class=\"lk\" data-the=\"then\">TK thẹn</button> (Cg2-4): cơ vùng đáy chậu, da phần sau bìu hoặc môi lớn"
+   },
+   {
+    "q": "Muốn tê đáy chậu khi đỡ đẻ thì tiêm ở mốc nào?",
+    "a": "Cạnh <b>gai ngồi</b> (†)"
+   }
+  ],
+  "meo": [
+   "Trên cơ hình quả lê: bó mông trên. Dưới: mông dưới, bì đùi sau, thẹn, ngồi. Cg2-3-4 giữ sàn chậu."
+  ]
+ },
+ {
+  "id": "n3",
+  "t": "Thần kinh ngồi",
+  "s": "Hai dây đi chung vỏ: chày lo phía sau và gan chân, mác chung lo phía trước và ngoài",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đưa thần kinh từ chậu xuống tận ngón chân"
+   },
+   {
+    "q": "Vì sao dây phải to nhất cơ thể?",
+    "a": "Mang sợi cho <b>cả đùi sau, cẳng chân, bàn chân</b>"
+   },
+   {
+    "q": "Rễ nào? Hai dây bên trong là gì?",
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button> (TL4-Cg3). <b>Chày</b>: sợi trước, TL4-Cg3. <b>Mác chung</b>: sợi sau, TL4-Cg2"
+   },
+   {
+    "q": "Thoát vị đĩa TL5-Cg1 ép rễ nào, đau ở đâu?",
+    "a": "Ép <b>rễ Cg1</b>, đau đùi sau và vùng sau ngoài cẳng chân"
+   },
+   {
+    "v": "2. Qua mông mà không bị đè"
+   },
+   {
+    "q": "Lối nào ở mông có xương che hai bên?",
+    "a": "Khe giữa <b>ụ ngồi và mấu chuyển lớn</b>"
+   },
+   {
+    "q": "Ra ở đâu, trước cơ nào, sau những cơ nào?",
+    "a": "Dưới cơ hình quả lê, <b>trước cơ mông lớn</b>, sau bịt trong, hai sinh đôi, vuông đùi"
+   },
+   {
+    "q": "Tiêm mông ở đâu an toàn, ở đâu nguy hiểm?",
+    "a": "An toàn: <b>trên ngoài</b>. Nguy hiểm: <b>dưới trong</b>"
+   },
+   {
+    "v": "3. Gấp gối, duỗi đùi"
+   },
+   {
+    "q": "Dây chạy ở đâu để cho nhánh ngắn nhất?",
+    "a": "Chạy <b>giữa khối cơ đùi sau</b>"
+   },
+   {
+    "q": "Cho những cơ nào? Cơ nào bắt chéo sau dây?",
+    "a": "Nhị đầu, bán gân, bán màng, <b>phần ụ ngồi của cơ khép lớn</b>. <b>Đầu dài nhị đầu</b> bắt chéo sau"
+   },
+   {
+    "q": "Đứt cao thì mất động tác nào ở gối?",
+    "a": "Mất <b>gấp cẳng chân</b>"
+   },
+   {
+    "v": "4. Chia hai ở đỉnh khoeo"
+   },
+   {
+    "q": "Vì sao phải chia?",
+    "a": "Một dây ở lại <b>phía sau</b>, một dây phải vòng ra <b>trước ngoài</b>"
+   },
+   {
+    "q": "Hai nhánh tận? Có thể chia sớm không?",
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button> và <button class=\"lk\" data-the=\"mc\">TK mác chung</button>. Chia sớm: mác chung <b>xuyên cơ hình quả lê 10-12%</b>, đi trên cơ 0,5%"
+   },
+   {
+    "q": "Đứt cả hai thì đứng thử thế nào?",
+    "a": "Không đứng được trên <b>gót</b> lẫn trên <b>mũi chân</b>"
+   }
+  ],
+  "meo": [
+   "Chày = phía Sau, đạp xuống. Mác = phía trước ngoài, nhấc lên. Bờ trong bàn chân vẫn còn cảm giác nhờ TK hiển (†)."
+  ]
+ },
+ {
+  "id": "n4",
+  "t": "Thần kinh chày và mác chung",
+  "s": "Dưới gối: đi sau thì gấp gan chân, đi trước thì gấp mu chân",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đạp chân, kiễng gót"
+   },
+   {
+    "q": "Dây đi giữa hai lớp nào của bắp chân?",
+    "a": "Giữa <b>lớp nông và lớp sâu</b>"
+   },
+   {
+    "q": "Dây nào, cho những cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button>: bụng chân, dép, gan chân, khoeo, chày sau, gấp các ngón dài, gấp ngón cái dài"
+   },
+   {
+    "q": "Hỏng thì mất động tác và phản xạ nào?",
+    "a": "<b>Không kiễng gót</b>, mất <b>phản xạ gân gót</b> (†)"
+   },
+   {
+    "v": "2. Giữ vòm và cảm giác gan chân"
+   },
+   {
+    "q": "Lối nào xuống gan chân mà không bị đè khi đứng?",
+    "a": "Vòng <b>sau mắt cá trong</b>, dưới hãm gân gấp"
+   },
+   {
+    "q": "Hai nhánh tận, cơ và da của từng nhánh?",
+    "a": "<button class=\"lk\" data-the=\"gct\">TK gan chân trong</button>: 4 cơ, da <b>3 ngón rưỡi</b> trong. <button class=\"lk\" data-the=\"gcn\">TK gan chân ngoài</button>: cơ còn lại, da <b>1 ngón rưỡi</b> ngoài"
+   },
+   {
+    "q": "Chèn ở ống cổ chân gây gì?",
+    "a": "<b>Tê, đau gan chân</b> (†)"
+   },
+   {
+    "v": "3. Cảm giác bờ ngoài bàn chân"
+   },
+   {
+    "q": "Dây này do hai nguồn nào góp lại?",
+    "a": "Một nhánh từ <b>chày</b>, một nhánh từ <b>mác chung</b>"
+   },
+   {
+    "q": "Tên dây, đi cùng tĩnh mạch nào, sau mắt cá nào?",
+    "a": "<button class=\"lk\" data-the=\"bap\">TK bắp chân</button>: cùng <b>TM hiển bé</b>, sau <b>mắt cá ngoài</b>"
+   },
+   {
+    "q": "Vì sao hay lấy dây này để ghép hoặc sinh thiết?",
+    "a": "Chỉ <b>mất cảm giác</b>, không yếu cơ (†)"
+   },
+   {
+    "v": "4. Vòng ra trước ngoài cẳng chân"
+   },
+   {
+    "q": "Vì sao dây hay bị ép ở đây?",
+    "a": "Nằm <b>sát xương</b>, chỉ có da và cơ mác dài che"
+   },
+   {
+    "q": "Dây nào, vòng ở đâu, chia thành gì?",
+    "a": "<button class=\"lk\" data-the=\"mc\">TK mác chung</button> vòng <b>cổ xương mác</b> → mác nông, mác sâu"
+   },
+   {
+    "q": "Bó bột chặt gây gì, phản xạ gân gót thế nào?",
+    "a": "<b>Bàn chân rơi</b>, phản xạ gân gót <b>còn</b>"
+   },
+   {
+    "v": "5. Nhấc mũi chân, giữ bờ ngoài"
+   },
+   {
+    "q": "Hai dây cho hai ngăn nào?",
+    "a": "Sâu: <b>ngăn trước</b>. Nông: <b>ngăn ngoài</b>"
+   },
+   {
+    "q": "Cơ và da của từng dây?",
+    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>: chày trước, duỗi ngón dài, mác ba, duỗi ngón ngắn; da <b>kẽ ngón I-II</b>. <button class=\"lk\" data-the=\"mn\">TK mác nông</button>: mác dài, mác ngắn; da <b>gần hết mu chân</b>"
+   },
+   {
+    "q": "Tê riêng kẽ ngón I-II thì hỏng dây nào?",
+    "a": "Hỏng <b>mác sâu</b>"
+   }
+  ],
+  "meo": [
+   "Khám nhanh: đi bằng GÓT thử mác sâu, đi bằng MŨI CHÂN thử chày. Da: mu là mác, gan là chày, bờ ngoài là bắp chân, bờ trong là hiển."
+  ]
+ },
+ {
+  "id": "n5",
+  "t": "Đi từ triệu chứng tìm ra dây",
+  "s": "Đọc cột giữa rồi đoán dây, chỗ hỏng và cách thử",
+  "cot": [
+   "Chỗ hay bị",
+   "Triệu chứng",
+   "Dây nào hỏng",
+   "Cách thử hoặc dấu kèm"
+  ],
+  "o": [
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Khối u sau phúc mạc, áp-xe cơ thắt lưng chậu, gãy chậu"
+   },
+   {
+    "v": "CHÂN KHUỴU khi đi, teo mặt trước đùi"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button>"
+   },
+   {
+    "q": "Thử thế nào, tê ở đâu?",
+    "a": "Duỗi gối yếu; tê mặt trước đùi và mặt trong cẳng chân (†)"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Thành bên chậu hông, khi <b>nạo hạch chậu</b>"
+   },
+   {
+    "v": "KHÉP ĐÙI YẾU, tê mặt trong đùi"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button>"
+   },
+   {
+    "q": "Cơ khép nào vẫn còn hoạt động?",
+    "a": "<b>Cơ lược</b> (TK đùi) và phần ụ ngồi cơ khép lớn (TK ngồi)"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Ở <b>dây chằng bẹn</b>, người béo bụng xệ"
+   },
+   {
+    "v": "TÊ RÁT MẶT NGOÀI ĐÙI, cơ khỏe"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button>"
+   },
+   {
+    "q": "Tư thế nào làm đỡ?",
+    "a": "<b>Gấp đùi</b> thì đỡ"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Vùng mông trên, sau tiêm hoặc mổ hông (†)"
+   },
+   {
+    "v": "SỤP HÔNG bên chân nhấc"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button>"
+   },
+   {
+    "q": "Dấu tên gì?",
+    "a": "<b>Trendelenburg</b> (†)"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Mông: trật khớp hông, gãy chậu, <b>tiêm mông sai chỗ</b>"
+   },
+   {
+    "v": "KHÔNG GẤP GỐI, không đứng được trên gót lẫn mũi chân"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>"
+   },
+   {
+    "q": "Da chỗ nào còn cảm giác?",
+    "a": "<b>Bờ trong</b> bàn chân (TK hiển) (†)"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "<b>Cổ xương mác</b>: bó bột chặt, gãy xương mác"
+   },
+   {
+    "v": "BÀN CHÂN RƠI, vẫn kiễng gót được"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"mc\">TK mác chung</button>"
+   },
+   {
+    "q": "Dấu nào giúp phân biệt với TK ngồi?",
+    "a": "<b>Nghiêng trong</b> và <b>phản xạ gân gót</b> còn"
+   },
+   {
+    "q": "Hay bị ở đâu?",
+    "a": "Hố khoeo hoặc <b>ống cổ chân</b> (†)"
+   },
+   {
+    "v": "KHÔNG KIỄNG GÓT, tê gan chân"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button>"
+   },
+   {
+    "q": "Nếu chỉ tê gan chân, vẫn kiễng được thì hỏng ở đâu?",
+    "a": "Ở <b>cổ chân</b>, sau khi các nhánh cơ bắp chân đã tách (†)"
+   }
+  ],
+  "meo": [
+   "Hỏi ba câu: mất động tác nào? tê chỗ nào? phản xạ còn không? Rồi tìm chỗ cao nhất giải thích được cả ba."
+  ]
+ }
+]

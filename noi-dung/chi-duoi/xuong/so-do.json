@@ -1,0 +1,744 @@
+[
+ {
+  "id": "x1",
+  "t": "Xương chậu",
+  "s": "Bẻ hướng lực từ giữa ra hai bên, làm chỗ bám và chừa cửa đi",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đưa lực từ cột sống sang chân"
+   },
+   {
+    "q": "Cột sống ở giữa, chân ở hai bên. Xương cần có gì để dẫn lực?",
+    "a": "Cần một <b>gờ dày dẫn chếch</b> từ giữa ra bên."
+   },
+   {
+    "q": "Lực đi qua những cấu trúc nào trên xương chậu, theo thứ tự?",
+    "a": "Mặt loa tai, lồi củ chậu → <button class=\"lk\" data-the=\"x21\">đường cung</button> → thân xương cánh chậu → vòm <button class=\"lk\" data-the=\"x10\">mặt nguyệt</button>"
+   },
+   {
+    "q": "Ép mạnh từ phía bên thì vỡ chỗ nào?",
+    "a": "Vỡ <b>ổ cối</b>"
+   },
+   {
+    "v": "2. Khớp vừa quay vừa vững"
+   },
+   {
+    "q": "Ổ khớp phải có hình gì, và có phải chỗ nào cũng chịu lực không?",
+    "a": "<b>Chén sâu</b> ôm chỏm. Chỉ <b>một phần</b> chịu lực, phần còn lại chừa chỗ."
+   },
+   {
+    "q": "Kể các phần của ổ cối và việc của từng phần. Vách trong của ổ cối là gì?",
+    "a": "<b>Ổ CỐI</b>, <button class=\"lk\" data-the=\"x16\">bờ ổ cối</button>, <button class=\"lk\" data-the=\"x10\">mặt nguyệt</button> (chịu lực), <b>HỐ Ổ CỐI</b> (chứa mỡ), <button class=\"lk\" data-the=\"x17\">khuyết ổ cối</button> (mạch vào). <button class=\"lk\" data-the=\"x22\">diện vuông</button>: vách trong mỏng"
+   },
+   {
+    "q": "Gối đập vào bảng đồng hồ xe hơi thì khớp hông bị gì?",
+    "a": "Chỏm <b>trật ra sau</b>, đè <b>thần kinh ngồi</b>"
+   },
+   {
+    "v": "3. Giữ chậu hông khi đứng một chân"
+   },
+   {
+    "q": "Cơ giữ chậu hông phải nằm ở đâu, và xương đổi hình thế nào để có chỗ?",
+    "a": "Cơ nằm ở <b>phía bên</b>, nên cánh chậu <b>loe ra ngoài</b>"
+   },
+   {
+    "q": "Ba đường mông chia chỗ bám của ba cơ mông thế nào?",
+    "a": "<button class=\"lk\" data-the=\"x41\">cánh xương cánh chậu</button> có ba đường. Sau <button class=\"lk\" data-the=\"x20\">đường mông sau</button>: mông lớn. Giữa đường sau và <button class=\"lk\" data-the=\"x18\">đường mông trước</button>: mông nhỡ. Giữa đường trước và <button class=\"lk\" data-the=\"x19\">đường mông dưới</button>: mông bé"
+   },
+   {
+    "q": "Yếu cơ mông nhỡ và mông bé thì dáng đứng một chân ra sao?",
+    "a": "<b>Sụp hông bên đối diện</b> (†)"
+   },
+   {
+    "v": "4. Neo cơ bụng, cơ đùi, dây chằng bẹn"
+   },
+   {
+    "q": "Muốn neo được nhiều cơ và dây chằng, xương cần dạng gì?",
+    "a": "Cần <b>bờ dày</b> và các <b>mỏm nhô</b>"
+   },
+   {
+    "q": "Kể các mốc neo từ mào chậu ra tới củ mu. Cơ nào nằm trong hố chậu?",
+    "a": "<button class=\"lk\" data-the=\"x14\">mào chậu</button> (3 đường), <button class=\"lk\" data-the=\"x28\">gai chậu trước trên</button>, <button class=\"lk\" data-the=\"x32\">gai chậu sau trên</button>, <button class=\"lk\" data-the=\"x30\">lồi chậu mu</button>, <b>LƯỢC XƯƠNG MU</b>, <button class=\"lk\" data-the=\"x31\">củ mu</button>. <button class=\"lk\" data-the=\"x13\">hố chậu</button>: cơ chậu"
+   },
+   {
+    "q": "Không có các mỏm này thì mất gì?",
+    "a": "Mất <b>mốc sờ</b>; dây chằng bẹn không căng được"
+   },
+   {
+    "v": "5. Mở cửa cho mạch, thần kinh, cơ"
+   },
+   {
+    "q": "Muốn đi ra sau và đi ra trước thì khoét xương ở đâu?",
+    "a": "Ra sau: khoét <b>bờ sau</b>. Ra trước: khoét <b>dưới ngành mu</b>"
+   },
+   {
+    "q": "Kể các cửa và thứ đi qua mỗi cửa.",
+    "a": "<button class=\"lk\" data-the=\"x34\">khuyết ngồi lớn</button> (TK ngồi, cơ hình quả lê), <button class=\"lk\" data-the=\"x35\">gai ngồi</button> (chốt), <button class=\"lk\" data-the=\"x36\">khuyết ngồi bé</button> (cơ bịt trong). <b>LỖ BỊT</b>, <button class=\"lk\" data-the=\"x23\">rãnh bịt</button> (TK bịt)"
+   },
+   {
+    "q": "Chèn thần kinh bịt trong rãnh bịt thì yếu nhóm cơ nào?",
+    "a": "Yếu <b>nhóm khép đùi</b>"
+   },
+   {
+    "v": "6. Chịu lực khi ngồi, khép vòng dưới"
+   },
+   {
+    "q": "Chỗ tì khi ngồi và khung phía dưới cần khác nhau thế nào?",
+    "a": "Đế tì phải <b>thô</b>, khung phải <b>nhẹ</b>"
+   },
+   {
+    "q": "Đế tì là gì, thuộc phần nào của xương ngồi? Ngành ngồi mu gồm hai ngành nào?",
+    "a": "<button class=\"lk\" data-the=\"x37\">ụ ngồi</button> (thuộc thân xương ngồi). <button class=\"lk\" data-the=\"x5\">ngành ngồi mu</button> = ngành dưới xương mu + ngành xương ngồi"
+   },
+   {
+    "q": "Ép khung chậu theo chiều trước sau thì gãy ở đâu?",
+    "a": "Gãy <b>ngành xương mu</b>"
+   }
+  ],
+  "meo": [
+   "Thân chịu lực, ngành khép kín, cánh cho cơ bám. <b>LƯỢC XƯƠNG MU</b> ở bờ sau, <b>MÀO BỊT</b> ở bờ trước."
+  ]
+ },
+ {
+  "id": "x2",
+  "t": "Khung chậu",
+  "s": "Một cái vòng, hai nhiệm vụ trái ngược: đỡ tạng và mở đường sinh",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đỡ tạng bụng"
+   },
+   {
+    "q": "Muốn đỡ tạng thì phần trên khung chậu có hình gì?",
+    "a": "<b>Phễu rộng</b>, loe lên trên"
+   },
+   {
+    "q": "Chậu hông lớn do những gì tạo nên?",
+    "a": "<button class=\"lk\" data-the=\"x13\">chậu hông lớn</button>: hai <button class=\"lk\" data-the=\"x13\">hố chậu</button> và phần bên nền xương cùng"
+   },
+   {
+    "q": "Thành trước của chậu hông lớn là gì?",
+    "a": "<b>Không có xương</b>: phía trước chỉ có cơ thành bụng"
+   },
+   {
+    "v": "2. Ngăn hai khoang"
+   },
+   {
+    "q": "Ranh giới giữa hai khoang phải có tính chất gì?",
+    "a": "Một <b>vành xương liền</b>, dày vì cũng là đường lực"
+   },
+   {
+    "q": "Eo chậu trên gồm những gì, và ba kích thước chính là bao nhiêu?",
+    "a": "Ụ nhô + đường tận cùng (<button class=\"lk\" data-the=\"x21\">đường cung</button>, <b>LƯỢC XƯƠNG MU</b>, mào mu). Trước sau <b>11 cm</b>, ngang <b>13 cm</b>, chéo <b>12 cm</b>"
+   },
+   {
+    "q": "Eo trên hẹp thì hậu quả là gì?",
+    "a": "<b>Đẻ khó</b>"
+   },
+   {
+    "v": "3. Đường thai đi"
+   },
+   {
+    "q": "Đường thai đi có hình dạng thế nào?",
+    "a": "<b>Ống ngắn, cong</b>, có một chỗ thắt ở giữa"
+   },
+   {
+    "q": "Chỗ hẹp nhất của chậu hông bé ở đâu, bao nhiêu cm?",
+    "a": "Ngang hai <button class=\"lk\" data-the=\"x35\">gai ngồi</button>: <b>10,5 cm</b>"
+   },
+   {
+    "q": "Đầu thai chưa qua được mặt phẳng này thì kết luận gì?",
+    "a": "Thai <b>chưa lọt</b>"
+   },
+   {
+    "v": "4. Cửa ra còn giãn được"
+   },
+   {
+    "q": "Vì sao cửa ra giãn được?",
+    "a": "Nửa sau là <b>dây chằng</b>, không phải xương"
+   },
+   {
+    "q": "Eo chậu dưới giới hạn bởi những gì?",
+    "a": "Hai <button class=\"lk\" data-the=\"x5\">ngành ngồi mu</button>, hai <button class=\"lk\" data-the=\"x37\">ụ ngồi</button>, dây chằng cùng củ, xương cụt"
+   },
+   {
+    "q": "Xương cụt có cản đường thai không?",
+    "a": "Không phải trở ngại chính vì xương cụt <b>lùi ra sau</b> được"
+   },
+   {
+    "v": "5. Khép vòng chịu lực"
+   },
+   {
+    "q": "Phía sau và phía trước của vòng chậu được giữ khác nhau thế nào?",
+    "a": "Sau: khớp chắc, dây chằng dày. Trước: <b>thanh giằng</b>"
+   },
+   {
+    "q": "Kể các cấu trúc khép vòng chậu.",
+    "a": "Khớp cùng chậu, khớp mu, hai <button class=\"lk\" data-the=\"x8\">ngành trên xương mu</button>"
+   },
+   {
+    "q": "Thấy vòng chậu gãy một chỗ có di lệch thì phải làm gì?",
+    "a": "Tìm <b>chỗ gãy thứ hai</b> (†)"
+   }
+  ],
+  "meo": [
+   "Nữ: rộng, ngắn, cung mu rộng, gai ngồi xa nhau. Nam: dày, mỏm và gờ rõ."
+  ]
+ },
+ {
+  "id": "x3",
+  "t": "Xương đùi",
+  "s": "Vừa là cột chịu nặng, vừa là đòn bẩy đu đưa",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Quay mọi hướng"
+   },
+   {
+    "q": "Mặt khớp phải có hình gì, và phải chừa chỗ cho thứ gì?",
+    "a": "<b>Hình cầu</b>; chừa một chỗ cho <b>dây mang mạch</b>"
+   },
+   {
+    "q": "Đầu trên có hai cấu trúc nào làm việc này?",
+    "a": "<button class=\"lk\" data-the=\"x105\">chỏm xương đùi</button> (2/3 khối cầu). <button class=\"lk\" data-the=\"x123\">hõm chỏm đùi</button>: dây chằng chỏm đùi"
+   },
+   {
+    "q": "Chỏm mất mạch nuôi thì sao?",
+    "a": "<b>Hoại tử chỏm</b>"
+   },
+   {
+    "v": "2. Đẩy thân ra xa chậu hông"
+   },
+   {
+    "q": "Đẩy thân xương ra xa được lợi gì?",
+    "a": "Chân <b>đu tự do</b>, cơ có <b>tay đòn</b>"
+   },
+   {
+    "q": "Cấu trúc nào làm việc này, góc bao nhiêu độ?",
+    "a": "<button class=\"lk\" data-the=\"x106\">cổ xương đùi</button>: góc cổ thân <b>135°</b> theo sách (ghi chú viết 130°)"
+   },
+   {
+    "q": "Cổ xương đùi chịu lực kiểu gì, và ai hay gãy?",
+    "a": "Chịu <b>bẻ cong</b>: gãy cổ ở <b>người loãng xương</b>"
+   },
+   {
+    "v": "3. Tay đòn cho cơ quanh hông"
+   },
+   {
+    "q": "Chỗ bám ở ngoài, ở sau, ở sau trong thì kéo đùi về đâu?",
+    "a": "Ở ngoài thì <b>giạng</b>, ở sau thì <b>xoay ngoài</b>, ở sau trong thì <b>gấp</b>"
+   },
+   {
+    "q": "Ba chỗ bám đó tên gì, cơ nào bám?",
+    "a": "<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button> (mông nhỡ, mông bé, quả lê, bịt trong), <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button> (bịt ngoài), <button class=\"lk\" data-the=\"x108\">mấu chuyển nhỏ</button> (thắt lưng - chậu)"
+   },
+   {
+    "q": "Mất mấu chuyển lớn thì dáng đi ra sao?",
+    "a": "<b>Sụp hông</b>"
+   },
+   {
+    "v": "4. Đứng thẳng ít tốn cơ"
+   },
+   {
+    "q": "Nhờ đâu đứng thẳng lâu mà cơ không mỏi?",
+    "a": "<b>Dây chằng ở trước</b> căng khi duỗi hông"
+   },
+   {
+    "q": "Gờ ở mặt trước và gờ ở mặt sau nối hai mấu chuyển tên gì, cái gì bám?",
+    "a": "<button class=\"lk\" data-the=\"x115\">đường gian mấu</button> (trước): dây chằng chậu đùi, bao khớp. <button class=\"lk\" data-the=\"x114\">mào gian mấu</button> (sau): cơ vuông đùi"
+   },
+   {
+    "q": "Không có dây chằng này thì sao?",
+    "a": "Phải <b>gồng cơ</b> mới đứng yên được"
+   },
+   {
+    "v": "5. Bám nhiều cơ mà trước vẫn nhẵn"
+   },
+   {
+    "q": "Làm sao vừa có nhiều chỗ bám vừa giữ mặt trước nhẵn?",
+    "a": "Dồn hết ra <b>một gờ ở bờ sau</b>"
+   },
+   {
+    "q": "Gờ đó tên gì? Đi lên và đi xuống nó nối với gì?",
+    "a": "<button class=\"lk\" data-the=\"x121\">đường ráp</button>: <button class=\"lk\" data-the=\"x25\">mép trong</button>, <button class=\"lk\" data-the=\"x26\">mép ngoài</button>. Lên: <button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>, <button class=\"lk\" data-the=\"x130\">đường lược</button>. Xuống: <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
+   },
+   {
+    "q": "Gãy 1/3 dưới xương đùi nguy hiểm ở điểm nào?",
+    "a": "Mảnh gãy gập ra sau, <b>dọa mạch khoeo</b> (†)"
+   },
+   {
+    "v": "6. Chia lực, gấp duỗi gối"
+   },
+   {
+    "q": "Đầu dưới cần những phần gì để gập duỗi được?",
+    "a": "Hai <b>bánh lăn</b>, một <b>rãnh trước</b>, một <b>hố sau</b>"
+   },
+   {
+    "q": "Kể tên các phần đó và dây chằng bám vào.",
+    "a": "<button class=\"lk\" data-the=\"x109\">lồi cầu trong</button>, <button class=\"lk\" data-the=\"x110\">lồi cầu ngoài</button>, hai <b>mỏm trên lồi cầu</b> (dây chằng bên). <button class=\"lk\" data-the=\"x119\">mặt bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> (dây chằng bắt chéo)"
+   },
+   {
+    "q": "Rãnh trước bị nông thì sao?",
+    "a": "<b>Bánh chè trật ra ngoài</b> (†)"
+   }
+  ],
+  "meo": [
+   "Đường ở trước, mào ở sau. Định hướng: chỏm lên trên và vào trong, đường ráp ra sau."
+  ]
+ },
+ {
+  "id": "x4",
+  "t": "Xương bánh chè và khớp gối",
+  "s": "Đường kéo duỗi gối và ba cách giữ khớp",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Duỗi gối khỏe"
+   },
+   {
+    "q": "Bánh chè giúp duỗi gối khỏe hơn bằng cách nào?",
+    "a": "<b>Đội gân ra xa trục quay</b>"
+   },
+   {
+    "q": "Đường kéo duỗi gối đi qua những gì, từ trên xuống?",
+    "a": "Cơ tứ đầu → <button class=\"lk\" data-the=\"x426\">bánh chè</button> → dây chằng bánh chè → <button class=\"lk\" data-the=\"x199\">lồi củ chày</button>"
+   },
+   {
+    "q": "Đứt một mắt xích trong chuỗi này thì sao?",
+    "a": "<b>Không tự duỗi gối</b> được"
+   },
+   {
+    "v": "2. Gân không bị mòn"
+   },
+   {
+    "q": "Làm sao gân chạy qua khớp mà không mòn?",
+    "a": "Thay gân bằng <b>mặt sụn trơn</b>"
+   },
+   {
+    "q": "Mặt sau bánh chè lắp vào đâu?",
+    "a": "Có <b>sống dọc</b>, lắp vào <button class=\"lk\" data-the=\"x119\">mặt bánh chè</button> của xương đùi"
+   },
+   {
+    "q": "Rãnh nông thì bánh chè dễ bị gì?",
+    "a": "<b>Trật ra ngoài</b> (†)"
+   },
+   {
+    "v": "3. Lăn trên mặt gần phẳng"
+   },
+   {
+    "q": "Mặt cong đặt lên mặt phẳng thì cần thêm gì?",
+    "a": "Cần <b>lót</b>"
+   },
+   {
+    "q": "Kể các mặt khớp và thứ lót.",
+    "a": "Hai <b>LỒI CẦU ĐÙI</b>, hai <button class=\"lk\" data-the=\"x413\">mâm chày</button>, hai <b>sụn chêm</b>"
+   },
+   {
+    "q": "Sụn chêm nào hay rách kèm dây chằng nào?",
+    "a": "<b>Sụn chêm trong</b> hay rách kèm đứt <b>dây chằng bên chày</b>"
+   },
+   {
+    "v": "4. Không bẻ sang bên"
+   },
+   {
+    "q": "Muốn gối không bẻ sang bên thì đặt dây ở đâu, căng lúc nào?",
+    "a": "Hai dây ở <b>hai bên</b>, căng khi <b>duỗi</b>"
+   },
+   {
+    "q": "Mỗi dây chằng bên bám từ đâu tới đâu?",
+    "a": "<button class=\"lk\" data-the=\"x125\">mỏm trên lồi cầu trong</button>: dây chằng bên chày. <button class=\"lk\" data-the=\"x126\">mỏm trên lồi cầu ngoài</button>: dây chằng bên mác tới chỏm mác"
+   },
+   {
+    "q": "Đòn đánh vào mặt ngoài gối làm đứt dây nào?",
+    "a": "Đứt <b>dây chằng bên chày</b>"
+   },
+   {
+    "v": "5. Không trượt trước sau"
+   },
+   {
+    "q": "Muốn chống trượt cả hai chiều thì đặt dây thế nào?",
+    "a": "Hai dây <b>chéo nhau</b> ở giữa khớp"
+   },
+   {
+    "q": "Hai dây chéo nối những chỗ nào?",
+    "a": "<button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> ↔ <button class=\"lk\" data-the=\"x184\">diện gian lồi cầu trước</button> (chéo trước), <button class=\"lk\" data-the=\"x185\">diện gian lồi cầu sau</button> (chéo sau)"
+   },
+   {
+    "q": "Dấu ngăn kéo trước và ngăn kéo sau nói lên điều gì?",
+    "a": "Ngăn kéo trước: đứt <b>chéo trước</b>. Ngăn kéo sau: đứt <b>chéo sau</b>"
+   }
+  ],
+  "meo": [
+   "Dây chằng bắt chéo gọi tên theo chỗ bám ở xương CHÀY. Chéo trước lên lồi cầu NGOÀI, chéo sau lên lồi cầu TRONG."
+  ]
+ },
+ {
+  "id": "x5",
+  "t": "Xương chày và xương mác",
+  "s": "Chày chịu nặng, mác giằng và làm má ngoài",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đỡ hai bánh xe của đùi"
+   },
+   {
+    "q": "Mặt đỡ cần có hình gì?",
+    "a": "<b>Rộng, gần phẳng</b>, giữa có gờ chặn"
+   },
+   {
+    "q": "Kể các cấu trúc ở đầu gần xương chày làm việc này.",
+    "a": "<button class=\"lk\" data-the=\"x182\">lồi cầu trong xương chày</button>, <button class=\"lk\" data-the=\"x183\">lồi cầu ngoài xương chày</button>; hai <button class=\"lk\" data-the=\"x192\">mặt khớp trên</button>; <button class=\"lk\" data-the=\"x194\">củ gian lồi cầu</button>"
+   },
+   {
+    "q": "Bị dồn dọc trục (ngã cao) thì vỡ chỗ nào?",
+    "a": "<b>Vỡ mâm chày</b> (†)"
+   },
+   {
+    "v": "2. Neo các đường kéo của gối"
+   },
+   {
+    "q": "Mỗi đường kéo nằm ở phía nào của đầu gần xương chày?",
+    "a": "Trước: duỗi. Trước ngoài: giữ khi đứng. Giữa: dây chằng bắt chéo"
+   },
+   {
+    "q": "Tên các chỗ neo và thứ bám vào?",
+    "a": "<button class=\"lk\" data-the=\"x199\">lồi củ chày</button> (dây chằng bánh chè), <button class=\"lk\" data-the=\"x197\">củ gerdy</button> (dải chậu chày), <button class=\"lk\" data-the=\"x184\">diện gian lồi cầu trước</button>, <button class=\"lk\" data-the=\"x185\">diện gian lồi cầu sau</button>"
+   },
+   {
+    "q": "Thiếu niên chơi thể thao hay đau ở đâu?",
+    "a": "<b>Viêm lồi củ chày</b> (†)"
+   },
+   {
+    "v": "3. Chịu nặng, chống xoắn"
+   },
+   {
+    "q": "Thân xương chày hình gì, hẹp nhất ở đâu?",
+    "a": "<b>Lăng trụ tam giác</b>; hẹp nhất ở chỗ nối <b>1/3 giữa và 1/3 dưới</b>"
+   },
+   {
+    "q": "Mặt nào nằm ngay dưới da? Đầu xa xoay về đâu, bao nhiêu độ?",
+    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> (dưới da), <button class=\"lk\" data-the=\"x212\">bờ trong</button>, <button class=\"lk\" data-the=\"x203\">đường cơ dép</button>. Đầu xa xoay <b>ngoài 30°</b> (sách)"
+   },
+   {
+    "q": "Vì sao gãy xương chày dễ thành gãy hở?",
+    "a": "Gãy xoắn, mà mặt trong <b>chỉ có da phủ</b>"
+   },
+   {
+    "v": "4. Buộc hai xương thành một cặp"
+   },
+   {
+    "q": "Hai xương được buộc với nhau bằng cách nào?",
+    "a": "<b>Màng căng</b> giữa hai bờ sắc, và một <b>hõm ôm</b> phía dưới"
+   },
+   {
+    "q": "Tên các cấu trúc đó?",
+    "a": "<button class=\"lk\" data-the=\"x190\">bờ gian cốt</button> của cả hai xương, màng gian cốt, <button class=\"lk\" data-the=\"x200\">khuyết mác</button>"
+   },
+   {
+    "q": "Không có xương mác thì sao? Ép ở cổ xương mác thì sao?",
+    "a": "Không có mác: chày dễ gãy. Ép cổ mác: <b>bàn chân rơi</b>"
+   },
+   {
+    "v": "5. Làm mộng ôm xương sên"
+   },
+   {
+    "q": "Khớp bản lề ở cổ chân cần những mặt nào?",
+    "a": "Cần <b>trần, hai má</b> và <b>gờ chặn sau</b>"
+   },
+   {
+    "q": "Kể tên các mặt đó trên xương.",
+    "a": "<button class=\"lk\" data-the=\"x187\">mặt khớp dưới</button>; <button class=\"lk\" data-the=\"x186\">mắt cá trong</button> và mặt khớp; <button class=\"lk\" data-the=\"x236\">mắt cá ngoài</button> và mặt khớp, <button class=\"lk\" data-the=\"x242\">hố mắt cá ngoài</button> (dây chằng sên mác sau); <button class=\"lk\" data-the=\"x202\">mắt cá sau</button>"
+   },
+   {
+    "q": "Lật bàn chân ra ngoài mạnh thì gãy theo thứ tự nào?",
+    "a": "Mắt cá <b>trong → ngoài → sau</b>"
+   }
+  ],
+  "meo": [
+   "Định hướng chày: mắt cá vào trong, bờ sắc ra trước. Định hướng mác: mặt khớp vào trong, rãnh ra sau. Mắt cá ngoài thấp hơn mắt cá trong."
+  ]
+ },
+ {
+  "id": "x6",
+  "t": "Cổ chân và bàn chân",
+  "s": "Mềm lúc chạm đất, cứng lúc đẩy đi",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu không có / bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Gấp lên, gấp xuống"
+   },
+   {
+    "q": "Khớp loại gì, ròng rọc rộng ở đâu, hẹp ở đâu?",
+    "a": "<b>Bản lề</b>; ròng rọc <b>rộng trước, hẹp sau</b>"
+   },
+   {
+    "q": "Cái gì ôm cái gì?",
+    "a": "Mộng chày mác ôm ròng rọc <button class=\"lk\" data-the=\"x267\">xương sên</button>"
+   },
+   {
+    "q": "Vì sao dễ bong gân khi bàn chân gấp xuống?",
+    "a": "Gấp gan chân thì khớp <b>lỏng</b>"
+   },
+   {
+    "v": "2. Chia lực ra trước và ra sau"
+   },
+   {
+    "q": "Muốn chia lực thì cần mấy trạm?",
+    "a": "<b>Một trạm trung chuyển</b>, một trụ sau"
+   },
+   {
+    "q": "Lực đi từ xương nào ra hai xương nào?",
+    "a": "<button class=\"lk\" data-the=\"x267\">xương sên</button> → <button class=\"lk\" data-the=\"x266\">xương gót</button> (sau) và <button class=\"lk\" data-the=\"x268\">xương thuyền</button> (trước)"
+   },
+   {
+    "q": "Ngã cao tiếp đất bằng gót thì gãy xương nào?",
+    "a": "<b>Vỡ xương gót</b> (†)"
+   },
+   {
+    "v": "3. Vòm trong: nhún"
+   },
+   {
+    "q": "Muốn nhún được thì vòm phải thế nào?",
+    "a": "<b>Cao</b>, nhiều mắt xích"
+   },
+   {
+    "q": "Kể các xương của vòm dọc trong. Cơ nào kéo lồi củ xương thuyền?",
+    "a": "Gót, sên, <button class=\"lk\" data-the=\"x268\">xương thuyền</button>, ba <button class=\"lk\" data-the=\"x269\">xương chêm</button>, xương đốt bàn <b>I-III</b> (†). <b>Cơ chày sau</b> kéo lồi củ thuyền"
+   },
+   {
+    "q": "Vòm trong sập thì gọi là gì?",
+    "a": "<b>Bàn chân bẹt</b>"
+   },
+   {
+    "v": "4. Vòm ngoài: đỡ"
+   },
+   {
+    "q": "Vòm ngoài khác vòm trong thế nào?",
+    "a": "<b>Thấp</b>, ít mắt xích, chạm đất"
+   },
+   {
+    "q": "Kể các xương của vòm dọc ngoài, và chỗ bám cơ mác ngắn.",
+    "a": "Gót, <button class=\"lk\" data-the=\"x272\">xương hộp</button>, xương đốt bàn <b>IV-V</b> (†). Cơ mác ngắn: <b>LỒI CỦ XƯƠNG ĐỐT BÀN V</b>"
+   },
+   {
+    "q": "Trẹo chân vào trong hay giật gãy chỗ nào?",
+    "a": "<b>Lồi củ xương đốt bàn V</b> (†)"
+   },
+   {
+    "v": "5. Vòm ngang: ôm"
+   },
+   {
+    "q": "Vòm ngang đứng được nhờ đâu?",
+    "a": "Xương hình <b>nêm</b> chèn vào nhau, <b>gân chéo</b> làm dây cung"
+   },
+   {
+    "q": "Vòm ngang gồm những xương nào, gân nào làm dây cung?",
+    "a": "Ba <button class=\"lk\" data-the=\"x269\">xương chêm</button>, <button class=\"lk\" data-the=\"x272\">xương hộp</button>, nền năm <b>XƯƠNG ĐỐT BÀN</b> (†). Gân <b>mác dài</b> qua rãnh xương hộp sang xương đốt bàn I"
+   },
+   {
+    "q": "Mất vòm ngang thì bàn chân ra sao?",
+    "a": "<b>Bè ngang</b> (suy luận)"
+   },
+   {
+    "v": "6. Đẩy người đi"
+   },
+   {
+    "q": "Đẩy người đi là kéo ở đâu, tì vào đâu?",
+    "a": "Gân gót <b>kéo gót</b>, tì vào <b>chỏm xương đốt bàn</b>"
+   },
+   {
+    "q": "Xương đốt bàn đếm từ phía nào? Có bao nhiêu đốt ngón?",
+    "a": "<b>XƯƠNG ĐỐT BÀN</b> I-V đếm từ <b>trong ra ngoài</b>; <button class=\"lk\" data-the=\"x275\">14 đốt ngón</button> (ngón cái 2)"
+   },
+   {
+    "q": "Đứt gân gót thì mất động tác gì?",
+    "a": "<b>Không kiễng chân</b> được"
+   }
+  ],
+  "meo": [
+   "Dãy trong: sên, thuyền, chêm, I-II-III. Dãy ngoài: gót, hộp, IV-V. Xương nghe trong ghi chú là xương thuyền, cũng là xương thuyền."
+  ]
+ },
+ {
+  "id": "x7",
+  "t": "Sơ đồ tổng: đường truyền lực từ lưng xuống đất",
+  "s": "Đọc cột giữa từ trên xuống. Bên trái là cơ và dây chằng bám, bên phải là hỏng thì sao",
+  "cot": [
+   "Cơ, dây chằng bám",
+   "Đường truyền lực",
+   "Cấu trúc cần chỉ được",
+   "Nếu hỏng"
+  ],
+  "o": [
+   {
+    "q": "Dây chằng nào giữ xương cùng, bám ở đâu?",
+    "a": "Dây chằng <b>cùng chậu gian cốt</b> (<button class=\"lk\" data-the=\"x46\">lồi củ chậu</button>)"
+   },
+   {
+    "v": "CỘT SỐNG → XƯƠNG CÙNG → MẶT LOA TAI"
+   },
+   {
+    "q": "Lực vào xương chậu ở phía nào? Mốc ngoài da là gì?",
+    "a": "Vào ở phía sau. Mốc ngoài da: <button class=\"lk\" data-the=\"x32\">gai chậu sau trên</button>"
+   },
+   {
+    "q": "Đứt dây chằng này thì sao?",
+    "a": "Xương cùng <b>trượt</b>"
+   },
+   {
+    "q": "Mặt trong, mặt ngoài và bờ của cánh chậu có cơ nào bám?",
+    "a": "Trên: cơ chậu (<button class=\"lk\" data-the=\"x13\">hố chậu</button>). Ngoài: ba cơ mông (đường mông). Bờ: cơ bụng (<button class=\"lk\" data-the=\"x14\">mào chậu</button>)"
+   },
+   {
+    "v": "ĐƯỜNG CUNG → LỒI CHẬU MU, LƯỢC XƯƠNG MU"
+   },
+   {
+    "q": "Gờ này còn là viền của cái gì? Phía trước có gì chống?",
+    "a": "Là viền <b>eo chậu trên</b>. Phía trước có <button class=\"lk\" data-the=\"x8\">ngành trên xương mu</button> chống"
+   },
+   {
+    "q": "Ép trước sau thì gãy ở đâu?",
+    "a": "Gãy <b>ngành mu</b>"
+   },
+   {
+    "q": "Khi NGỒI, lực rẽ xuống đâu, cơ nào bám ở đó?",
+    "a": "Xuống <button class=\"lk\" data-the=\"x37\">ụ ngồi</button>: cơ ụ ngồi - cẳng chân, khép lớn"
+   },
+   {
+    "v": "Ổ CỐI: vòm MẶT NGUYỆT"
+   },
+   {
+    "q": "Kể các phần của ổ cối, các cửa phía sau và cửa phía trước.",
+    "a": "Viền, hố, khuyết ổ cối; vách trong là <button class=\"lk\" data-the=\"x22\">diện vuông</button>. Sau: <button class=\"lk\" data-the=\"x34\">khuyết ngồi lớn</button>, <button class=\"lk\" data-the=\"x35\">gai ngồi</button>, <button class=\"lk\" data-the=\"x36\">khuyết ngồi bé</button>. Trước: <b>LỖ BỊT</b>, <button class=\"lk\" data-the=\"x23\">rãnh bịt</button>"
+   },
+   {
+    "q": "Trật khớp hông ra sau thì đè gì?",
+    "a": "Đè <b>thần kinh ngồi</b>"
+   },
+   {
+    "q": "Cơ nào bám hai mấu chuyển?",
+    "a": "Mông nhỡ, mông bé, xoay ngoài (<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button>, <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button>). Thắt lưng - chậu (<button class=\"lk\" data-the=\"x108\">mấu chuyển nhỏ</button>)"
+   },
+   {
+    "v": "CHỎM → CỔ XƯƠNG ĐÙI (135°)"
+   },
+   {
+    "q": "Hõm chỏm, đường gian mấu, mào gian mấu dành cho gì?",
+    "a": "<button class=\"lk\" data-the=\"x123\">hõm chỏm đùi</button>: mạch. <button class=\"lk\" data-the=\"x115\">đường gian mấu</button>: dây chằng chậu đùi. <button class=\"lk\" data-the=\"x114\">mào gian mấu</button>: cơ vuông đùi"
+   },
+   {
+    "q": "Gãy cổ xương đùi có biến chứng gì?",
+    "a": "<b>Hoại tử chỏm</b>"
+   },
+   {
+    "q": "Cơ nào bám ở phần trên mặt sau thân xương đùi?",
+    "a": "Mông lớn (<button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>), cơ lược (<button class=\"lk\" data-the=\"x130\">đường lược</button>), nhóm khép"
+   },
+   {
+    "v": "THÂN XƯƠNG ĐÙI, ĐƯỜNG RÁP ở sau"
+   },
+   {
+    "q": "Hai mép đường ráp đi xuống thành gì?",
+    "a": "Mép trong, mép ngoài → <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
+   },
+   {
+    "q": "Gãy 1/3 dưới dọa cấu trúc nào?",
+    "a": "<b>Mạch khoeo</b> (†)"
+   },
+   {
+    "q": "Ba đường neo quanh gối?",
+    "a": "Dây chằng bên (mỏm trên lồi cầu). Tứ đầu → bánh chè → <button class=\"lk\" data-the=\"x199\">lồi củ chày</button>. Dải chậu chày → <button class=\"lk\" data-the=\"x197\">củ gerdy</button>"
+   },
+   {
+    "v": "HAI LỒI CẦU ĐÙI → MÂM CHÀY"
+   },
+   {
+    "q": "Các mốc ở giữa khớp gối?",
+    "a": "<button class=\"lk\" data-the=\"x119\">mặt bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> ↔ <button class=\"lk\" data-the=\"x194\">củ gian lồi cầu</button>, diện gian lồi cầu trước, sau"
+   },
+   {
+    "q": "Đứt chéo trước cho dấu gì?",
+    "a": "<b>Ngăn kéo trước</b>"
+   },
+   {
+    "q": "Cơ dép và màng gian cốt bám ở đâu?",
+    "a": "Cơ dép (<button class=\"lk\" data-the=\"x203\">đường cơ dép</button>, <button class=\"lk\" data-the=\"x139\">bờ trong</button>). Màng gian cốt (<button class=\"lk\" data-the=\"x190\">bờ gian cốt</button>)"
+   },
+   {
+    "v": "THÂN XƯƠNG CHÀY, xương mác giằng bên ngoài"
+   },
+   {
+    "q": "Mặt nào ngay dưới da? Cái gì ôm đầu xa xương mác?",
+    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> ngay dưới da. <button class=\"lk\" data-the=\"x200\">khuyết mác</button> ôm đầu xa xương mác"
+   },
+   {
+    "q": "Hai nguy cơ ở cẳng chân?",
+    "a": "<b>Gãy hở</b>; ép cổ mác thì <b>bàn chân rơi</b>"
+   },
+   {
+    "q": "Dây chằng nào bám hai mắt cá?",
+    "a": "Delta (<button class=\"lk\" data-the=\"x186\">mắt cá trong</button>). Dây chằng bên (<button class=\"lk\" data-the=\"x236\">mắt cá ngoài</button>, <button class=\"lk\" data-the=\"x242\">hố mắt cá ngoài</button>)"
+   },
+   {
+    "v": "MẶT KHỚP DƯỚI → RÒNG RỌC XƯƠNG SÊN"
+   },
+   {
+    "q": "Hai má của mộng là gì, cái gì chặn phía sau?",
+    "a": "Hai mặt khớp mắt cá là hai má; <button class=\"lk\" data-the=\"x202\">mắt cá sau</button> chặn phía sau"
+   },
+   {
+    "q": "Hai tổn thương hay gặp ở cổ chân?",
+    "a": "<b>Bong gân; gãy ba mắt cá</b>"
+   },
+   {
+    "q": "Cơ kéo bàn chân ở sau, trong, ngoài?",
+    "a": "Sau: gân gót. Trong: cơ chày sau. Ngoài: cơ mác dài, mác ngắn"
+   },
+   {
+    "v": "XƯƠNG SÊN → GÓT (sau) và VÒM (trước) → ĐẤT"
+   },
+   {
+    "q": "Hai dãy xương của bàn chân?",
+    "a": "Trong: thuyền, chêm, I-III. Ngoài: hộp, IV-V"
+   },
+   {
+    "q": "Sập vòm thì gọi là gì?",
+    "a": "<b>Bàn chân bẹt</b>"
+   }
+  ],
+  "meo": [
+   "Ba câu tự hỏi ở mỗi trạm: lực vào đâu? ra đâu? cái gì giữ cho không lệch?"
+  ]
+ }
+]

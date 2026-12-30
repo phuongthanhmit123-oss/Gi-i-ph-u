@@ -1,0 +1,18 @@
+{
+ "ten": "Cơ",
+ "tieu_de": "Cơ chi dưới",
+ "mt": "50 cơ: động tác, thần kinh, nguyên ủy, bám tận; tam giác đùi, ống cơ khép, hố khoeo",
+ "sd": "c",
+ "nhom": {
+  "mong": "Vùng mông",
+  "dtruoc": "Đùi trước",
+  "dtrong": "Đùi trong",
+  "dsau": "Đùi sau",
+  "ctruoc": "Cẳng chân trước",
+  "cngoai": "Cẳng chân ngoài",
+  "csau": "Cẳng chân sau",
+  "ban": "Bàn chân",
+  "vung": "Tam giác đùi, ống cơ khép, hố khoeo",
+  "gom": "Gom lại, ngoại lệ"
+ }
+}

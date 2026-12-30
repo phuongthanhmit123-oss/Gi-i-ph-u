@@ -1,0 +1,24 @@
+{
+ "kho": "https://github.com/phuongthanhmit123-oss/Gi-i-ph-u",
+ "vung": [
+  {
+   "ten": "Chi dưới",
+   "thu_muc": "chi-duoi",
+   "phan": [
+    "xuong",
+    "co",
+    "tk"
+   ]
+  },
+  {
+   "ten": "Chi trên",
+   "thu_muc": "chi-tren",
+   "phan": []
+  },
+  {
+   "ten": "Đầu mặt cổ",
+   "thu_muc": "dau-mat-co",
+   "phan": []
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "ten": "Cơ",
+ "tieu_de": "Cơ chi trên",
+ "mt": "49 cơ và nhóm cơ: động tác, thần kinh, nguyên ủy, bám tận; nách, lỗ tứ giác, ống cánh tay, đai xoay, các khoang bàn tay",
+ "sd": "ct",
+ "nhom": {
+  "ng": "Cơ vùng ngực",
+  "lv": "Cơ vai, lưng, delta",
+  "ct": "Cơ cánh tay",
+  "t": "Cẳng tay trước",
+  "s": "Cẳng tay sau",
+  "b": "Bàn tay",
+  "v": "Nách, vách gian cơ, các khoang",
+  "g": "Gom lại, cặp dễ nhầm"
+ }
+}

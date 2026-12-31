@@ -1,0 +1,608 @@
+[
+ {
+  "id": "xt1",
+  "t": "Đai vai: xương đòn và xương vai",
+  "s": "Treo cánh tay vào thân mình mà vẫn cho tay đi khắp nơi",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Đẩy vai ra xa ngực"
+   },
+   {
+    "q": "Tay muốn vung tự do thì khớp vai phải nằm ở đâu so với lồng ngực?",
+    "a": "Phải ở <b>xa ra ngoài</b>, cần một <b>thanh chống</b>."
+   },
+   {
+    "q": "Thanh chống là xương nào? Hai đầu khớp với gì?",
+    "a": "Xương đòn. <button class=\"lk\" data-the=\"tx3\">đầu ức</button> khớp cán xương ức, <button class=\"lk\" data-the=\"tx4\">đầu cùng vai</button> khớp mỏm cùng vai. <button class=\"lk\" data-the=\"tx13\">thân xương đòn</button> cong hai chiều."
+   },
+   {
+    "q": "Xương đòn hay gãy ở đâu, vì sao?",
+    "a": "Chỗ nối <b>1/3 ngoài và 1/3 giữa</b>, nơi độ cong đổi chiều."
+   },
+   {
+    "v": "2. Buộc xương đòn lại"
+   },
+   {
+    "q": "Cánh tay nặng kéo xuống, cần buộc ở mặt nào của xương đòn?",
+    "a": "<b>Mặt dưới</b>, vì lực kéo xuống."
+   },
+   {
+    "q": "Kể bốn mốc mặt dưới từ ngoài vào trong và thứ bám.",
+    "a": "<button class=\"lk\" data-the=\"tx9\">Đường thang</button> và <button class=\"lk\" data-the=\"tx10\">củ nón</button>: dây chằng quạ đòn. <button class=\"lk\" data-the=\"tx11\">rãnh cơ dưới đòn</button>: cơ dưới đòn. <button class=\"lk\" data-the=\"tx12\">ấn dây chằng sườn đòn</button>: xương sườn I."
+   },
+   {
+    "q": "Gãy ở trong củ nón thì mảnh ngoài đi đâu?",
+    "a": "Bị sức nặng cánh tay kéo <b>xuống</b> qua dây chằng quạ đòn."
+   },
+   {
+    "v": "3. Một tấm đế trượt trên ngực"
+   },
+   {
+    "q": "Muốn nhiều cơ cùng kéo vai thì xương cần hình gì?",
+    "a": "<b>Tấm rộng, dẹt</b>, mặt trước lõm theo lồng ngực."
+   },
+   {
+    "q": "Ba hố của xương vai chứa ba cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"tx34\">Hố dưới vai</button>: cơ dưới vai. <button class=\"lk\" data-the=\"tx37\">hố trên gai</button>: cơ trên gai. <button class=\"lk\" data-the=\"tx38\">hố dưới gai</button>: cơ dưới gai."
+   },
+   {
+    "q": "Liệt cơ răng trước thì bờ trong xương vai ra sao?",
+    "a": "Vênh lên, gọi là <b>xương vai cánh</b> (†)"
+   },
+   {
+    "v": "4. Tay đòn cho cơ thang và cơ delta"
+   },
+   {
+    "q": "Tấm phẳng thì cơ có kéo khoẻ được không?",
+    "a": "Không. Cần <b>gờ nổi</b> làm tay đòn."
+   },
+   {
+    "q": "Gờ đó là gì? Cơ nào bám bờ trên, cơ nào bám bờ dưới?",
+    "a": "<button class=\"lk\" data-the=\"tx35\">Gai vai</button>, tận cùng là <button class=\"lk\" data-the=\"tx26\">mỏm cùng vai</button>. Bờ trên: <b>cơ thang</b>. Bờ dưới: <b>cơ delta</b>."
+   },
+   {
+    "q": "Mỏm cùng vai còn che gì?",
+    "a": "Che phía trên khớp vai, tạo <b>cung cùng quạ</b> với <button class=\"lk\" data-the=\"tx27\">mỏm quạ</button>."
+   },
+   {
+    "v": "5. Ổ khớp nông để tay quay mọi hướng"
+   },
+   {
+    "q": "Ổ sâu hay nông thì tay với được xa?",
+    "a": "<b>Nông</b>, đổi lại kém vững."
+   },
+   {
+    "q": "Kể ổ khớp, vành làm sâu và hai củ trên dưới.",
+    "a": "<button class=\"lk\" data-the=\"tx40\">Ổ chảo</button>, <button class=\"lk\" data-the=\"tx41\">viền ổ chảo</button>, <button class=\"lk\" data-the=\"tx42\">củ trên ổ chảo</button> (nhị đầu), <button class=\"lk\" data-the=\"tx43\">củ dưới ổ chảo</button> (tam đầu)."
+   },
+   {
+    "q": "Hậu quả của ổ nông là gì?",
+    "a": "Khớp vai <b>hay trật nhất</b>, thường ra trước."
+   },
+   {
+    "v": "6. Cửa cho thần kinh ra sau"
+   },
+   {
+    "q": "Thần kinh trên vai từ cổ ra mặt sau xương vai bằng đường nào?",
+    "a": "Qua <b>khuyết ở bờ trên</b>."
+   },
+   {
+    "q": "Tên khuyết và hai cơ mà dây này chi phối?",
+    "a": "<button class=\"lk\" data-the=\"tx39\">Khuyết trên vai</button>; cơ <b>trên gai</b> và <b>dưới gai</b>."
+   },
+   {
+    "q": "Chèn dây ở khuyết này thì yếu động tác gì?",
+    "a": "Khởi đầu <b>giạng</b> và <b>xoay ngoài</b> (†)"
+   }
+  ],
+  "meo": [
+   "Trên gai, dưới gai, dưới vai: tên hố trùng tên cơ. Nhị ở trên, tam ở dưới."
+  ]
+ },
+ {
+  "id": "xt2",
+  "t": "Xương cánh tay",
+  "s": "Trên quay tự do, dưới làm bản lề, giữa cho ba thần kinh đi sát",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Quay trong ổ chảo"
+   },
+   {
+    "q": "Đầu trên phải có hình gì để quay ba trục?",
+    "a": "<b>Hình cầu</b>, to hơn ổ chảo."
+   },
+   {
+    "q": "Tên phần cầu và đường viền nơi bao khớp bám?",
+    "a": "<button class=\"lk\" data-the=\"tx72\">Chỏm xương cánh tay</button>, <button class=\"lk\" data-the=\"tx83\">cổ giải phẫu</button>."
+   },
+   {
+    "q": "Vì sao chỏm dễ trật?",
+    "a": "Ổ chảo chỉ ôm <b>chưa tới 1/3</b> chỏm."
+   },
+   {
+    "v": "2. Cho cơ xoay kéo"
+   },
+   {
+    "q": "Muốn xoay một quả cầu thì cơ bám vào đâu?",
+    "a": "Vào <b>mấu nhô ra ngoài</b> chỏm để có tay đòn."
+   },
+   {
+    "q": "Hai củ nhận cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"tx73\">Củ lớn</button>: trên gai, dưới gai, tròn bé. <button class=\"lk\" data-the=\"tx74\">củ bé</button>: dưới vai."
+   },
+   {
+    "q": "Gãy củ lớn thì yếu gì?",
+    "a": "Yếu <b>giạng và xoay ngoài</b> (†)"
+   },
+   {
+    "v": "3. Dẫn gân nhị đầu và nhận cơ từ ngực, lưng"
+   },
+   {
+    "q": "Gân đầu dài nhị đầu trượt xuống bằng đường nào?",
+    "a": "Trong một <b>rãnh</b> ở mặt trước."
+   },
+   {
+    "q": "Tên rãnh, hai mép và ba cơ bám?",
+    "a": "<button class=\"lk\" data-the=\"tx85\">Rãnh gian củ</button>. <button class=\"lk\" data-the=\"tx86\">mào củ lớn</button>: ngực lớn. Đáy: lưng rộng. <button class=\"lk\" data-the=\"tx87\">mào củ bé</button>: tròn lớn."
+   },
+   {
+    "q": "Ba cơ đó cùng làm động tác gì?",
+    "a": "<b>Khép và xoay trong</b> cánh tay."
+   },
+   {
+    "v": "4. Thân dài làm tay đòn"
+   },
+   {
+    "q": "Cơ giạng bám cao hay thấp thì khoẻ hơn?",
+    "a": "<b>Thấp</b>, tới giữa thân xương."
+   },
+   {
+    "q": "Chỗ bám cơ delta và rãnh chéo ngay phía sau là gì?",
+    "a": "<button class=\"lk\" data-the=\"tx88\">Lồi củ delta</button>, <button class=\"lk\" data-the=\"tx89\">rãnh thần kinh quay</button>."
+   },
+   {
+    "q": "Gãy giữa thân xương thì tay ra sao?",
+    "a": "<b>Bàn tay rơi</b> do thần kinh quay (†)"
+   },
+   {
+    "v": "5. Đầu dưới làm hai việc"
+   },
+   {
+    "q": "Vừa gập vừa cho cẳng tay xoay thì cần mấy mặt khớp?",
+    "a": "<b>Hai</b>: một bản lề, một tròn như bi."
+   },
+   {
+    "q": "Hai mặt khớp là gì, khớp với xương nào?",
+    "a": "<button class=\"lk\" data-the=\"tx91\">Ròng rọc xương cánh tay</button> với xương <b>trụ</b>, <button class=\"lk\" data-the=\"tx90\">chỏm con</button> với xương <b>quay</b>."
+   },
+   {
+    "q": "Ba hố trên mặt khớp để làm gì?",
+    "a": "<button class=\"lk\" data-the=\"tx93\">Hố vẹt</button>, <button class=\"lk\" data-the=\"tx92\">hố quay</button> nhận mỏm khi <b>gấp</b>; <button class=\"lk\" data-the=\"tx94\">hố khuỷu</button> khi <b>duỗi</b>."
+   },
+   {
+    "v": "6. Neo cơ cẳng tay"
+   },
+   {
+    "q": "Nhóm gấp và nhóm duỗi cổ tay cần neo ở đâu?",
+    "a": "Hai bên khuỷu, <b>trên</b> trục gập."
+   },
+   {
+    "q": "Hai mỏm và nhóm cơ của từng mỏm?",
+    "a": "<button class=\"lk\" data-the=\"tx78\">Mỏm trên lồi cầu trong</button>: nhóm <b>gấp</b>. <button class=\"lk\" data-the=\"tx79\">mỏm trên lồi cầu ngoài</button>: nhóm <b>duỗi</b>."
+   },
+   {
+    "q": "Gãy mỏm trong dễ tổn thương dây nào?",
+    "a": "<b>Thần kinh trụ</b> trong <button class=\"lk\" data-the=\"tx95\">rãnh thần kinh trụ</button>."
+   }
+  ],
+  "meo": [
+   "Ba thần kinh sát xương từ trên xuống: nách, quay, trụ. Gấp trong, duỗi ngoài."
+  ]
+ },
+ {
+  "id": "xt3",
+  "t": "Xương quay và xương trụ",
+  "s": "Hai xương xếp ngược đầu: trụ giữ khuỷu, quay đỡ bàn tay",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Giữ bản lề khuỷu"
+   },
+   {
+    "q": "Muốn khuỷu vững thì xương phải ôm thế nào?",
+    "a": "Ôm như <b>cái móc</b>."
+   },
+   {
+    "q": "Cái móc gồm khuyết và hai mỏm nào của xương trụ?",
+    "a": "<button class=\"lk\" data-the=\"tx163\">Khuyết ròng rọc</button>, <button class=\"lk\" data-the=\"tx161\">mỏm khuỷu</button>, <button class=\"lk\" data-the=\"tx162\">mỏm vẹt</button>."
+   },
+   {
+    "q": "Mỏm khuỷu còn giúp cơ nào?",
+    "a": "<b>Cơ tam đầu</b> duỗi khuỷu."
+   },
+   {
+    "v": "2. Xoay tại chỗ ở khuỷu"
+   },
+   {
+    "q": "Để sấp ngửa, đầu trên xương quay cần hình gì?",
+    "a": "<b>Đĩa tròn</b> xoay trong vòng."
+   },
+   {
+    "q": "Đĩa khớp với đâu ở trên và ở bên?",
+    "a": "<button class=\"lk\" data-the=\"tx130\">Hõm chỏm xương quay</button> với chỏm con, <button class=\"lk\" data-the=\"tx131\">vành khớp chỏm xương quay</button> với <button class=\"lk\" data-the=\"tx164\">khuyết quay</button>."
+   },
+   {
+    "q": "Kéo mạnh tay trẻ nhỏ thì bị gì?",
+    "a": "<b>Bán trật chỏm quay</b> khỏi dây chằng vòng."
+   },
+   {
+    "v": "3. Kéo để gấp và ngửa"
+   },
+   {
+    "q": "Cơ bám xương quay khác gì cơ bám xương trụ?",
+    "a": "Xương quay xoay được nên cơ vừa gấp vừa <b>ngửa</b>. Xương trụ thì chỉ <b>gấp</b>."
+   },
+   {
+    "q": "Hai lồi củ và hai cơ?",
+    "a": "<button class=\"lk\" data-the=\"tx132\">Lồi củ xương quay</button>: <b>nhị đầu</b>. <button class=\"lk\" data-the=\"tx165\">lồi củ xương trụ</button>: <b>cơ cánh tay</b>."
+   },
+   {
+    "q": "Vặn vít bằng tay phải dùng cơ nào?",
+    "a": "<b>Cơ nhị đầu</b> (†)"
+   },
+   {
+    "v": "4. Đỡ bàn tay"
+   },
+   {
+    "q": "Lực chống tay truyền vào xương nào?",
+    "a": "<b>Xương quay</b>, nên đầu dưới to."
+   },
+   {
+    "q": "Kể hai mặt khớp với cổ tay và mỏm chắn phía ngoài.",
+    "a": "<button class=\"lk\" data-the=\"tx136\">Mặt khớp xương thuyền</button>, <button class=\"lk\" data-the=\"tx137\">mặt khớp xương nguyệt</button>, <button class=\"lk\" data-the=\"tx133\">mỏm trâm quay</button>."
+   },
+   {
+    "q": "Ngã chống tay hay gãy ở đâu?",
+    "a": "<b>Đầu xa xương quay</b> (†)"
+   },
+   {
+    "v": "5. Xoay quanh nhau ở cổ tay"
+   },
+   {
+    "q": "Xương nào đứng yên làm trục?",
+    "a": "<b>Xương trụ</b>."
+   },
+   {
+    "q": "Cặp mặt khớp ở cổ tay là gì?",
+    "a": "<button class=\"lk\" data-the=\"tx134\">Khuyết trụ</button> của xương quay với <button class=\"lk\" data-the=\"tx167\">chỏm xương trụ</button>."
+   },
+   {
+    "q": "Vì sao xương trụ không chạm xương cổ tay?",
+    "a": "Có <b>đĩa khớp</b> ngăn ở giữa."
+   },
+   {
+    "v": "6. Nối hai xương"
+   },
+   {
+    "q": "Hai xương cần gắn mà vẫn xoay được thì dùng gì?",
+    "a": "<b>Tấm màng</b>, không phải xương."
+   },
+   {
+    "q": "Màng bám vào đâu?",
+    "a": "<button class=\"lk\" data-the=\"tx128\">Bờ gian cốt xương quay</button>, <button class=\"lk\" data-the=\"tx159\">bờ gian cốt xương trụ</button>."
+   },
+   {
+    "q": "Nếu hai xương dính liền thì mất gì?",
+    "a": "Mất <b>sấp ngửa</b>."
+   }
+  ],
+  "meo": [
+   "Khuyết trụ nằm trên xương quay, khuyết quay nằm trên xương trụ. Mỏm trâm quay thấp hơn khoảng 1 cm."
+  ]
+ },
+ {
+  "id": "xt4",
+  "t": "Cổ tay và bàn tay",
+  "s": "Mềm ở cổ tay, cứng ở gan tay, khéo ở ngón cái",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Cổ tay uốn nhiều hướng"
+   },
+   {
+    "q": "Một xương to hay nhiều xương nhỏ thì uốn mềm hơn?",
+    "a": "<b>Nhiều xương nhỏ</b> xếp hai hàng."
+   },
+   {
+    "q": "Kể hai hàng từ phía ngón cái.",
+    "a": "<button class=\"lk\" data-the=\"tx184\">Hàng trên xương cổ tay</button>: thuyền, nguyệt, tháp, đậu. <button class=\"lk\" data-the=\"tx185\">hàng dưới xương cổ tay</button>: thang, thê, cả, móc."
+   },
+   {
+    "q": "Xương nào hay gãy khi ngã chống tay?",
+    "a": "<button class=\"lk\" data-the=\"tx187\">Xương thuyền</button>"
+   },
+   {
+    "v": "2. Bó gân gấp lại"
+   },
+   {
+    "q": "Gân gấp căng thì có xu hướng bật ra trước. Cần gì để giữ?",
+    "a": "Một <b>rãnh xương có nắp</b> đậy."
+   },
+   {
+    "q": "Bốn chỗ bám của hãm gân gấp?",
+    "a": "Củ <button class=\"lk\" data-the=\"tx187\">xương thuyền</button>, củ <button class=\"lk\" data-the=\"tx191\">xương thang</button>, <button class=\"lk\" data-the=\"tx190\">xương đậu</button>, móc <button class=\"lk\" data-the=\"tx194\">xương móc</button>."
+   },
+   {
+    "q": "Ống hẹp lại thì chèn dây nào?",
+    "a": "<b>Thần kinh giữa</b>"
+   },
+   {
+    "v": "3. Nền cứng cho gan tay"
+   },
+   {
+    "q": "Xương nào làm trụ giữa của bàn tay?",
+    "a": "<button class=\"lk\" data-the=\"tx193\">Xương cả</button>, nối xương đốt bàn III."
+   },
+   {
+    "q": "Năm xương đốt bàn đánh số từ đâu, mỗi xương ba phần gì?",
+    "a": "Từ <b>ngón cái</b>. <button class=\"lk\" data-the=\"tx200\">nền xương đốt bàn</button>, <button class=\"lk\" data-the=\"tx201\">thân xương đốt bàn</button>, <button class=\"lk\" data-the=\"tx202\">chỏm xương đốt bàn</button>."
+   },
+   {
+    "q": "Chỗ u lên ở mu tay khi nắm tay là gì?",
+    "a": "<b>Chỏm</b> xương đốt bàn."
+   },
+   {
+    "v": "4. Ngón cái đối diện ngón khác"
+   },
+   {
+    "q": "Muốn cầm vật thì ngón cái phải đứng thế nào?",
+    "a": "Đứng <b>trước</b> và <b>xoay 90°</b>."
+   },
+   {
+    "q": "Khớp yên giữa xương nào với xương nào?",
+    "a": "<button class=\"lk\" data-the=\"tx191\">Xương thang</button> với xương đốt bàn I. Xương này không khớp với xương đốt bàn II."
+   },
+   {
+    "q": "Mất ngón cái thì mất gì?",
+    "a": "Mất phần lớn sức <b>cầm nắm</b> (†)"
+   },
+   {
+    "v": "5. Ngón cuộn quanh vật"
+   },
+   {
+    "q": "Vì sao ngón dài có ba đốt?",
+    "a": "Thêm khớp để <b>cuộn kín</b>."
+   },
+   {
+    "q": "Kể các đốt và tổng số.",
+    "a": "<button class=\"lk\" data-the=\"tx196\">Đốt ngón gần</button>, <button class=\"lk\" data-the=\"tx197\">đốt ngón giữa</button>, <button class=\"lk\" data-the=\"tx198\">đốt ngón xa</button>. Ngón cái không có đốt ngón giữa. Tổng <b>14</b>."
+   },
+   {
+    "q": "Khớp giữa các đốt chỉ gấp duỗi nhờ đâu?",
+    "a": "<button class=\"lk\" data-the=\"tx205\">Chỏm đốt ngón</button> hình <b>ròng rọc</b>, <button class=\"lk\" data-the=\"tx203\">nền đốt ngón</button> có sống giữa."
+   }
+  ],
+  "meo": [
+   "Thuyền nguyệt tháp đậu, thang thê cả móc. Nền ở gần, chỏm ở xa."
+  ]
+ },
+ {
+  "id": "xt5",
+  "t": "Khớp vai và khớp khuỷu",
+  "s": "Vai chọn tầm với, khuỷu chọn độ vững",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Kiểu khớp"
+   },
+   {
+    "q": "Vai cần gì, khuỷu cần gì?",
+    "a": "Vai cần <b>với mọi hướng</b>. Khuỷu cần <b>vững khi gập</b>."
+   },
+   {
+    "q": "Kiểu khớp và số trục của mỗi khớp?",
+    "a": "<button class=\"lk\" data-the=\"tx-kv\">Khớp vai</button>: chỏm cầu, ba trục. <button class=\"lk\" data-the=\"tx-kk\">khớp khuỷu</button>: bản lề, một trục."
+   },
+   {
+    "q": "Khớp nào hay trật hơn?",
+    "a": "<b>Khớp vai</b>"
+   },
+   {
+    "v": "2. Mặt khớp"
+   },
+   {
+    "q": "Ôm nông và ôm khít thì khác nhau thế nào?",
+    "a": "Nông thì <b>động</b>, khít thì <b>vững</b>."
+   },
+   {
+    "q": "Các cặp mặt khớp của vai và khuỷu?",
+    "a": "Vai: chỏm với ổ chảo. Khuỷu: <button class=\"lk\" data-the=\"tx-kk-tru\">ròng rọc khớp với khuyết ròng rọc</button>, <button class=\"lk\" data-the=\"tx-kk-quay\">chỏm con khớp với hõm chỏm xương quay</button>, <button class=\"lk\" data-the=\"tx-kk-qt\">chỏm xương quay khớp với khuyết quay</button>."
+   },
+   {
+    "q": "Ở vai cái gì làm ổ sâu thêm?",
+    "a": "<b>Viền ổ chảo</b>, là sụn sợi."
+   },
+   {
+    "v": "3. Bao khớp"
+   },
+   {
+    "q": "Bao chùng ở phía nào thì cử động được về phía đó?",
+    "a": "Chùng ở <b>hướng cử động</b>."
+   },
+   {
+    "q": "Bao khớp vai bám đâu, bao khớp khuỷu yếu ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"tx-kv-bao\">Bao khớp vai</button>: cổ xương vai tới cổ giải phẫu. Khuỷu: yếu ở <b>trước và sau</b>."
+   },
+   {
+    "q": "Trẻ ngã chống tay khi gấp khuỷu thì trật hướng nào?",
+    "a": "Cẳng tay trật <b>ra sau</b>."
+   },
+   {
+    "v": "4. Thứ giữ khớp"
+   },
+   {
+    "q": "Bao lỏng thì cái gì giữ chỏm vai?",
+    "a": "<b>Cơ</b>, không phải xương."
+   },
+   {
+    "q": "Kể bốn cơ đai xoay và mái che phía trên.",
+    "a": "Trên gai, dưới gai, tròn bé, dưới vai. <button class=\"lk\" data-the=\"tx-kv-cung\">cung cùng quạ</button>."
+   },
+   {
+    "q": "Khuỷu được giữ hai bên nhờ gì?",
+    "a": "<button class=\"lk\" data-the=\"tx-kk-dct\">Dây chằng bên trụ</button>, <button class=\"lk\" data-the=\"tx-kk-dcq\">dây chằng bên quay</button>."
+   },
+   {
+    "v": "5. Sấp ngửa"
+   },
+   {
+    "q": "Vì sao cần một khớp riêng cho sấp ngửa?",
+    "a": "Để khuỷu <b>vẫn vững</b> khi lật bàn tay."
+   },
+   {
+    "q": "Cái gì giữ chỏm quay xoay tại chỗ?",
+    "a": "<button class=\"lk\" data-the=\"tx-kk-vong\">Dây chằng vòng xương quay</button>"
+   },
+   {
+    "q": "Hai mỏm lọt vào hố nào khi duỗi và gấp?",
+    "a": "Duỗi: <button class=\"lk\" data-the=\"tx-kk-kh\">mỏm khuỷu lắp vào hố khuỷu</button>. Gấp: <button class=\"lk\" data-the=\"tx-kk-vet\">mỏm vẹt lắp vào hố vẹt</button>."
+   }
+  ],
+  "meo": [
+   "Khớp vai có sụn viền, khớp gối có sụn chêm, khớp khuỷu không có cả hai."
+  ]
+ },
+ {
+  "id": "xt6",
+  "t": "Sơ đồ tổng: lực từ bàn tay về thân mình",
+  "s": "Đi theo một cú chống tay từ dưới lên",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc trên xương",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Bàn tay chạm đất"
+   },
+   {
+    "q": "Lực vào xương nào của cổ tay trước?",
+    "a": "Phía ngón cái và giữa."
+   },
+   {
+    "q": "Hai xương cổ tay nào khớp với xương quay để truyền lực?",
+    "a": "<button class=\"lk\" data-the=\"tx187\">Xương thuyền</button> và <button class=\"lk\" data-the=\"tx188\">xương nguyệt</button>."
+   },
+   {
+    "q": "Chỗ nào hay gãy?",
+    "a": "<b>Xương thuyền</b> (†)"
+   },
+   {
+    "v": "2. Lên cẳng tay"
+   },
+   {
+    "q": "Xương nào nhận lực chính?",
+    "a": "<b>Xương quay</b>."
+   },
+   {
+    "q": "Lực chuyển sang xương trụ bằng gì?",
+    "a": "<button class=\"lk\" data-the=\"tx-kk-mgc\">Màng gian cốt cẳng tay</button>"
+   },
+   {
+    "q": "Chỗ nào hay gãy?",
+    "a": "<button class=\"lk\" data-the=\"tx127\">Đầu xa xương quay</button> (†)"
+   },
+   {
+    "v": "3. Qua khuỷu"
+   },
+   {
+    "q": "Khuỷu phải thế nào để đỡ được người?",
+    "a": "Duỗi và <b>khóa</b>."
+   },
+   {
+    "q": "Mỏm nào chặn duỗi quá mức?",
+    "a": "<button class=\"lk\" data-the=\"tx161\">Mỏm khuỷu</button> trong <button class=\"lk\" data-the=\"tx94\">hố khuỷu</button>"
+   },
+   {
+    "q": "Trẻ em hay gãy ở đâu?",
+    "a": "<b>Trên lồi cầu</b>, coi chừng động mạch cánh tay và thần kinh giữa."
+   },
+   {
+    "v": "4. Dọc cánh tay"
+   },
+   {
+    "q": "Thân xương chịu lực ra sao?",
+    "a": "Như một <b>cột ống</b>."
+   },
+   {
+    "q": "Chỗ xương to đổi sang nhỏ là đâu?",
+    "a": "<button class=\"lk\" data-the=\"tx84\">Cổ phẫu thuật</button>"
+   },
+   {
+    "q": "Gãy ở đó tổn thương dây nào?",
+    "a": "<b>Thần kinh nách</b>"
+   },
+   {
+    "v": "5. Qua khớp vai"
+   },
+   {
+    "q": "Chỏm bị đẩy về phía nào?",
+    "a": "Vào <b>ổ chảo</b> và lên trên."
+   },
+   {
+    "q": "Cái gì chắn phía trên?",
+    "a": "<button class=\"lk\" data-the=\"tx-kv-cung\">Cung cùng quạ</button>"
+   },
+   {
+    "q": "Tay duỗi, xoay ngoài quá mức thì sao?",
+    "a": "<b>Trật vai ra trước</b>"
+   },
+   {
+    "v": "6. Về thân mình"
+   },
+   {
+    "q": "Đường xương duy nhất nối tay với thân là gì?",
+    "a": "<b>Xương đòn</b>."
+   },
+   {
+    "q": "Lực đi từ xương vai sang xương đòn qua dây chằng nào?",
+    "a": "<button class=\"lk\" data-the=\"tx-kv-qd\">Dây chằng quạ đòn</button>, tới <button class=\"lk\" data-the=\"tx10\">củ nón</button> và <button class=\"lk\" data-the=\"tx9\">đường thang</button>"
+   },
+   {
+    "q": "Chỗ nào hay gãy?",
+    "a": "Chỗ nối <b>1/3 ngoài và 1/3 giữa</b> <button class=\"lk\" data-the=\"tx13\">thân xương đòn</button>"
+   }
+  ],
+  "meo": [
+   "Một cú ngã chống tay có thể gãy ở sáu chỗ trên cùng một đường: thuyền, đầu xa quay, trên lồi cầu, cổ phẫu thuật, khớp vai, xương đòn."
+  ]
+ }
+]

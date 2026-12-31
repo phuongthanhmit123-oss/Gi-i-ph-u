@@ -61,7 +61,7 @@ function boneMat(A,R){
 
 
 const AS={},BO={};/* AS: tệp xương; BO: tên xương -> tệp chứa nó */
-const TEP={chau:'chau',dui:'dui',chay:'chay',mac:'mac',cung:'phu',bche:'phu',n12:'phu',l1:'phu',l2:'phu',l3:'phu',l4:'phu'};
+const TEP={chau:'chau',dui:'dui',chay:'chay',mac:'mac',cung:'phu',bche:'phu',n12:'phu',l1:'phu',l2:'phu',l3:'phu',l4:'phu',don:'don',vai:'vai',ctay:'ctay',quay:'quay',tru:'tru',tay:'tay',than:'than',so:'so'};
 const BAN='sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung'.split(' ');BAN.forEach(k=>TEP[k]='ban');
 const moRong=L=>L.flatMap(k=>k=='ban'?BAN:[k]);
 function docXuong(o){const n=o.n,Z=b64(o.v,Uint8Array),p=new Float32Array(n*3),m=n*3;
@@ -105,7 +105,7 @@ const lay=(f,xu)=>NAP[f]||(NAP[f]=(dangNap++,baoNap(),fetch('mo-hinh/'+f+'.json'
 const baoNap=()=>{$('tai').hidden=!dangNap||!san3||nhinDu(san3)};
 const napXuong=k=>k=='l5'?napTam():lay('xuong-'+TEP[k],docXuong);
 const napTam=()=>lay('tam',d=>{d.tam.forEach(o=>them('tam',o.id,new THREE.Mesh(xoa(luoi(o)),phong({color:0xe9dfc8,transparent:true,opacity:.8,shininess:10,specular:0x222222})),2));docL5(d.l5)});
-const napCo=()=>lay('co',d=>d.forEach(o=>them('co',o.id,new THREE.Mesh(xoa(luoi(o)),phong({color:0xb5483f,shininess:18,specular:0x331c1a,transparent:true,depthWrite:false})),5)));
+const napCo=tep=>lay(tep,d=>d.forEach(o=>them('co',o.id,new THREE.Mesh(xoa(luoi(o)),phong({color:0xb5483f,shininess:18,specular:0x331c1a,transparent:true,depthWrite:false})),5)));
 const napDa=()=>lay('da',d=>{const D=luoi({...d,f:d.g.mn});for(const k in d.g){const g=new THREE.BufferGeometry();g.setAttribute('position',D.attributes.position);g.setIndex(new THREE.BufferAttribute(b64(d.g[k],Uint16Array),1));them('da',k,new THREE.Mesh(xoa(g),phong({color:ND.mda[k]||'#cdbba6',shininess:8,specular:0x111111,transparent:true})),6)}});
 const napDay=()=>lay('day',d=>{for(const k in d){const m=k.startsWith('a_');them('day',k,new THREE.Mesh(ong(d[k],m),matDay(m)));Q.day[k].userData.P=d[k].p.map(a=>V(...a))}});
 let KH=null;const napKhop=()=>lay('khop',d=>{KH=d});
@@ -118,9 +118,9 @@ function hinhMang(c){let m=Q.khop._mang;if(!m){const P=AS.chau.o.mang,n=P.length
 const MTHEM={xuong:0xe9dfc8,co:0xb5483f,'than-kinh':0xffd23f,'dong-mach':0xd8332a,'tinh-mach':0x3f6fd0,khac:0xcdbba6};
 const cacThem=t=>[...(t.them||[]),...(t.themHoi||[]),...(t.themSau||[])];
 const napThem=k=>lay('them/'+k,o=>them('them',k,new THREE.Mesh(xoa(luoi(o)),phong({color:MTHEM[ND.them[k].loai],shininess:16,specular:0x222222,transparent:true})),3));
-const day=t=>[...(t.hot||[]),...(t.ctx||[]),...(t.hotSau||[])].length>0,coCo=t=>t.co||t.coHoi||t.coSau;
-const nhinDu=t=>moRong(t.xuong).every(k=>Q.xuong[k])&&(!coCo(t)||Q.co.c22328)&&(!day(t)||Q.day.chay)&&(!(t.da||t.daHoi)||Q.da.mn)&&(!t.khop||KH)&&(!t.tam||Q.tam.itb)&&cacThem(t).every(k=>Q.them[k]);
-function nap(t){const L=[];moRong(t.xuong).forEach(k=>L.push(napXuong(k)));if(coCo(t))L.push(napCo());if(day(t))L.push(napDay());if(t.da||t.daHoi)L.push(napDa());if(t.khop)L.push(napKhop());if(t.tam)L.push(napTam());cacThem(t).forEach(k=>L.push(napThem(k)));return Promise.all([...new Set(L)])}
+const day=t=>[...(t.hot||[]),...(t.ctx||[]),...(t.hotSau||[])].length>0,coCo=t=>[...new Set([...(t.co||[]),...(t.coHoi||[]),...(t.coSau||[])].map(k=>k.startsWith('t_')?'co-tren':'co'))],MAUCO={co:'c22328','co-tren':'t_nl_don'};
+const nhinDu=t=>moRong(t.xuong).every(k=>Q.xuong[k])&&coCo(t).every(k=>Q.co[MAUCO[k]])&&(!day(t)||Q.day.chay)&&(!(t.da||t.daHoi)||Q.da.mn)&&(!t.khop||KH)&&(!t.tam||Q.tam.itb)&&cacThem(t).every(k=>Q.them[k]);
+function nap(t){const L=[];moRong(t.xuong).forEach(k=>L.push(napXuong(k)));coCo(t).forEach(k=>L.push(napCo(k)));if(day(t))L.push(napDay());if(t.da||t.daHoi)L.push(napDa());if(t.khop)L.push(napKhop());if(t.tam)L.push(napTam());cacThem(t).forEach(k=>L.push(napThem(k)));return Promise.all([...new Set(L)])}
 let nhan=[];const giua=m=>m.geometry.boundingBox.getCenter(V(0,0,0));
 function canh(t,m,doi){san3=t;sanMo=m;if(!gl)return;$('loi3d').hidden=true;
   if(!nhinDu(t)){nap(t).then(()=>san3==t&&canh(t,sanMo,false)).catch(()=>{if(san3==t)$('loi3d').hidden=false});baoNap()}else $('tai').hidden=true;
@@ -140,7 +140,7 @@ function canh(t,m,doi){san3=t;sanMo=m;if(!gl)return;$('loi3d').hidden=true;
   Q.tt.v.visible=!!t.tonthuong&&m;if(t.tonthuong)Q.tt.v.position.set(...t.tonthuong);
   nhan=[];if(m&&bat.nhan)for(const[s,k,f,cl]of t.lab||[]){let p,c=cl||'';if(k=='#')p=V(...f);else if(k[0]=='@'){const x=Q.co[k.slice(1)]||Q.them[k.slice(1)];if(!x)continue;p=f?V(...f):giua(x)}else{const x=Q.day[k];if(!x)continue;const P=x.userData.P;p=P[Math.round(f*(P.length-1))];c=k.startsWith('a_')?'m':'d'}nhan.push([s,p,c])}
   $('nhan').innerHTML='<svg></svg>'+nhan.map(n=>`<span class="${n[2]}">${n[0]}</span>`).join('');
-  $('b-da').hidden=!(m&&t.da);$('b-co').hidden=!(t.co||t.coHoi||m&&t.coSau);$('b-nhan').hidden=!m||!(t.lab||[]).length;$('b-duong').hidden=!(t.hot||[]).length;$('b-n').hidden=!(t.rg||[]).some(r=>r[2]=='n');$('b-x').hidden=!(t.rg||[]).some(r=>r[2]=='x');$('bao').style.display='none';
+  $('b-da').hidden=!(m&&t.da);$('b-co').hidden=!(t.co||t.coHoi||m&&t.coSau);$('b-nhan').hidden=!m||!(t.lab||[]).length;$('b-duong').hidden=!(t.hot||[]).length;$('b-n').hidden=t.mauR||!(t.rg||[]).some(r=>r[2]=='n');$('b-x').hidden=t.mauR||!(t.rg||[]).some(r=>r[2]=='x');$('bao').style.display='none';
   if(doi)veGoc(t);ban=true}
 /* bay tới vùng cam (n) hoặc xanh (x), nhìn thẳng vào mặt xương có vùng đó */
 function toiVung(c){const L=mauRg[c];if(!L)return;const b=new THREE.Box3(),nn=V(0,0,0),w=V(0,0,0);for(const m of L){const g=m.geometry,p=g.attributes.position,q=g.attributes.normal,s=g.attributes.sd,I=g.index;for(let i=0;i<I.count;i++){const j=I.getX(i);if(s.getX(j)>0){b.expandByPoint(w.fromBufferAttribute(p,j));nn.add(w.fromBufferAttribute(q,j))}}}
@@ -169,7 +169,7 @@ function datNhan(w,h){const E=[...$('nhan').querySelectorAll('span')];if(!E.leng
 
 /* tên khi chạm */
 const TEN={ng_ch:'TK ngồi, phần chày',ng_mc:'TK ngồi, phần mác chung',ttlc:'Thân thắt lưng – cùng',bds:'TK bì đùi sau',chay:'TK chày',mc:'TK mác chung',mn:'TK mác nông',ms:'TK mác sâu',mt:'TK bì mu chân trong',mg:'TK bì mu chân trung gian',mu:'TK mu ngón chân',gct:'TK gan chân trong',gcn:'TK gan chân ngoài',gn:'TK gan ngón chân riêng',bbct:'TK bì bắp chân trong',noi:'Nhánh nối mác',bap:'TK bắp chân',bbcn:'TK bì bắp chân ngoài',v:'Nhánh cơ',vd:'Nhánh cơ của TK đùi',bdt1:'Nhánh bì trước TK đùi',bdt2:'Nhánh bì trước TK đùi',bdtr:'Nhánh bì trước TK đùi',a_kheo:'ĐM khoeo',a_cs:'ĐM chày sau',a_ct:'ĐM chày trước',a_md:'ĐM mông dưới',a_md1:'ĐM mông dưới',a_md2:'ĐM mông dưới',a_mtr:'ĐM mông trên',a_mtr2:'ĐM mông trên',a_mtr3:'ĐM mông trên',a_then:'ĐM thẹn trong',a_dui:'ĐM đùi',a_gct:'ĐM gan chân trong',a_gcn:'ĐM gan chân ngoài',r_t12:'Nhánh từ N12',r_l1:'Rễ L1',r_l2:'Rễ L2',r_l3:'Rễ L3',r_l4:'Rễ L4',r_l5:'Rễ L5',r_s1:'Rễ S1',r_s2:'Rễ S2',r_s3:'Rễ S3',r_s4:'Rễ S4',chv:'TK chậu – hạ vị',cb:'TK chậu – bẹn',sdd:'TK sinh dục – đùi',bdn:'TK bì đùi ngoài',dui:'TK đùi',hien:'TK hiển',bit:'TK bịt',mtr:'TK mông trên',md:'TK mông dưới',then:'TK thẹn'};
-const TX={chau:'Xương chậu',dui:'Xương đùi',chay:'Xương chày',mac:'Xương mác',cung:'Xương cùng',bche:'Xương bánh chè',n12:'Đốt sống ngực XII',l1:'Đốt sống thắt lưng I',l2:'Đốt sống thắt lưng II',l3:'Đốt sống thắt lưng III',l4:'Đốt sống thắt lưng IV',l5:'Đốt sống thắt lưng V',sen:'Xương sên',got:'Xương gót',ghe:'Xương ghe (xương thuyền)',chemt:'Xương chêm trong',chemg:'Xương chêm giữa',chemn:'Xương chêm ngoài',hop:'Xương hộp',vung:'Xương vừng'};
+const TX={chau:'Xương chậu',dui:'Xương đùi',chay:'Xương chày',mac:'Xương mác',cung:'Xương cùng',bche:'Xương bánh chè',n12:'Đốt sống ngực XII',l1:'Đốt sống thắt lưng I',l2:'Đốt sống thắt lưng II',l3:'Đốt sống thắt lưng III',l4:'Đốt sống thắt lưng IV',l5:'Đốt sống thắt lưng V',sen:'Xương sên',got:'Xương gót',ghe:'Xương ghe (xương thuyền)',chemt:'Xương chêm trong',chemg:'Xương chêm giữa',chemn:'Xương chêm ngoài',hop:'Xương hộp',vung:'Xương vừng',don:'Xương đòn',vai:'Xương vai',ctay:'Xương cánh tay',quay:'Xương quay',tru:'Xương trụ',tay:'Xương bàn tay',than:'Xương thân mình',so:'Xương sọ'};
 for(let i=1;i<6;i++){TX['b'+i]='Xương đốt bàn '+i;TX['g'+i]='Đốt gần ngón '+i;TX['u'+i]='Đốt giữa ngón '+i;TX['x'+i]='Đốt xa ngón '+i}
 function cham3(x,y){const r=new THREE.Raycaster(),b=san.getBoundingClientRect();r.setFromCamera({x:(x-b.left)/b.width*2-1,y:1-(y-b.top)/b.height*2},cam);const L=[];for(const l of['day','co','da','them','xuong'])for(const k in Q[l])if(Q[l][k].visible&&!(l=='da'&&!san3.daHoi))L.push(Q[l][k]);
   const H=r.intersectObjects(L);if(!H.length)return;const h=H.find(q=>q.object.userData.l=='day'&&q.distance-H[0].distance<25)||H.find(q=>q.object.userData.l!='co'||q.object.material.opacity>.3)||H[0],{k,l}=h.object.userData;

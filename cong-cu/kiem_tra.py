@@ -38,11 +38,15 @@ class Doc(HTMLParser):
         if not s.mo or s.mo.pop() != t: loi(f'{s.noi}: thẻ </{t}> đóng sai chỗ')
     def handle_comment(s, d): loi(f'{s.noi}: không dùng chú thích HTML')
     def handle_decl(s, d): loi(f'{s.noi}: không dùng khai báo HTML')
-LK = []
+LK, VUNG = [], ['']
 def nhac_ten(v, noi):
     for doan in re.split(r'<[^>]*>', v):
-        moi = sua(doan)
-        if moi != doan: NHAC.append(f'{noi}: nên viết "{moi.strip()[:110]}" thay cho "{doan.strip()[:110]}" (thuật ngữ sách YHN 2022)')
+        # sách dùng "mào trên lồi cầu", "đốt gần", "đốt bàn" cho chi trên (tr. 52-53, 131-141), nên các chữ này chỉ xét ở chi dưới
+        che = doan if VUNG[0] == 'chi-duoi' else re.sub('(m)ào(?= trên lồi cầu)', r'\1¤o', re.sub('(đ)ốt', r'\1¤t', doan, flags=re.I), flags=re.I)
+        moi = sua(che)
+        if moi != che:
+            moi = moi.replace('¤o', 'ào').replace('¤t', 'ốt')
+            NHAC.append(f'{noi}: nên viết "{moi.strip()[:110]}" thay cho "{doan.strip()[:110]}" (thuật ngữ sách YHN 2022)')
 def chu(v, noi):
     if not isinstance(v, str): return loi(f'{noi}: phải là chữ')
     if not noi.endswith((', cb', ', s')): nhac_ten(v, noi)
@@ -68,7 +72,7 @@ def mo_hinh():
         if v.get('loai') not in ('xuong', 'co', 'than-kinh', 'dong-mach', 'tinh-mach', 'khac'): loi(f'Mô hình thêm {k}: loai không hợp lệ')
         o = J(f'them/{k}.json')
         if o and not {'lo', 'sc', 'v', 'f'} <= set(o): loi(f'Mô hình thêm {k}: file lưới thiếu lo, sc, v hoặc f')
-    return dict(R=R, xuong=X, co={o['id'] for o in J('co.json')}, day=set(J('day.json')), da=set(J('da.json').get('g', {})),
+    return dict(R=R, xuong=X, co={o['id'] for p in M.glob('co*.json') for o in J(p.name)}, day=set(J('day.json')), da=set(J('da.json').get('g', {})),
                 khop=set(J('khop.json')), tam={o['id'] for o in J('tam.json').get('tam', [])}, them=set(D))
 def the(t, noi, M):
     if not isinstance(t, dict): return loi(f'{noi}: phải là một mục {{...}}')
@@ -106,7 +110,7 @@ def chinh():
         for k in v['phan']:
             if not re.fullmatch('[a-z0-9-]+', k): loi(f'trang.json: khoá phần "{k}" chỉ gồm chữ thường không dấu, số, gạch nối')
             if k in dung or k in ('kho', 'phan', 'sodo', 'mda', 'tda', 'tenCo', 'them'): loi(f'Khoá phần "{k}" bị trùng, hãy đặt khoá khác')
-            dung.add(k); f = G / v['thu_muc'] / k; P = doc(f / 'phan.json')
+            VUNG[0] = v['thu_muc']; dung.add(k); f = G / v['thu_muc'] / k; P = doc(f / 'phan.json')
             if P is None: continue
             for a in ('ten', 'tieu_de', 'mt', 'sd'): tron(P.get(a), f'{k}/phan.json, {a}')
             if P.get('sd') in sd: loi(f'{k}/phan.json: sd "{P["sd"]}" đã có phần khác dùng')

@@ -1,6 +1,6 @@
 # Giải phẫu 3D
 
-Trang học giải phẫu bằng tiếng Việt: mô hình 3D xoay được, thẻ ghi nhớ và sơ đồ tư duy, theo sách Giải phẫu người, ĐH Y Hà Nội 2022. Hiện có chi dưới: xương và khớp, cơ, thần kinh.
+Trang học giải phẫu bằng tiếng Việt: mô hình 3D xoay được, thẻ ghi nhớ và sơ đồ tư duy, theo sách Giải phẫu người, ĐH Y Hà Nội 2022. Hiện có chi dưới và chi trên. Trang mở đầu của web liệt kê các phần.
 
 Đây là tài liệu tự học do sinh viên cùng soạn, không dùng để chẩn đoán hay điều trị. Ý có dấu (†) là suy luận hoặc kiến thức ngoài sách.
 

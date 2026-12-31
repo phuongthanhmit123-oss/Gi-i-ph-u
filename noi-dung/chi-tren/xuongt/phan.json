@@ -1,0 +1,17 @@
+{
+ "ten": "Xương – khớp",
+ "tieu_de": "Xương – khớp chi trên",
+ "mt": "Xương đòn, vai, cánh tay, quay, trụ, bàn tay, khớp vai, khớp khuỷu",
+ "sd": "xt",
+ "nhom": {
+  "td": "Xương đòn",
+  "tv": "Xương vai",
+  "tc": "Xương cánh tay",
+  "tq": "Xương quay",
+  "tt": "Xương trụ",
+  "tb": "Cổ tay, bàn tay",
+  "tk": "Khớp vai, khớp khuỷu",
+  "tg": "Gom lại, cặp dễ nhầm",
+  "tp": "Bổ sung: các mặt và bờ xương"
+ }
+}

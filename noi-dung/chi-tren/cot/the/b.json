@@ -42,7 +42,7 @@
   "nhin": {"n": [-267.7, -124, 814.2, 20, 40, 16], "x": [-306.2, -148.2, 776.3, 2, 22, 16]}
  },
  {
-  "vs": "Kẹp vật giữa ngón cái và lòng bàn tay cần gấp ở khớp bàn đốt, việc mà cơ gấp dài làm không tinh.",
+  "vs": "Kẹp vật giữa ngón cái và lòng bàn tay cần gấp ở khớp bàn đốt. Cơ gấp ngón cái dài chủ yếu gấp đốt xa, nên phải có thêm một cơ ngắn dừng ở <b>đốt gần</b> để gấp gốc ngón.",
   "ls": "(!!) Hai đầu hai dây: <b>đầu nông thần kinh giữa, đầu sâu thần kinh trụ</b>.",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 65–66; sách của trường Y khác tr. 129–130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -63,7 +63,7 @@
   "mo": {"t_hamgap": 0.55}
  },
  {
-  "vs": "Kẹp vật giữa ngón cái và lòng bàn tay cần gấp ở khớp bàn đốt, việc mà cơ gấp dài làm không tinh.",
+  "vs": "Kẹp vật giữa ngón cái và lòng bàn tay cần gấp ở khớp bàn đốt. Cơ gấp ngón cái dài chủ yếu gấp đốt xa, nên phải có thêm một cơ ngắn dừng ở <b>đốt gần</b> để gấp gốc ngón.",
   "ls": "(!!) Hai đầu hai dây: <b>đầu nông thần kinh giữa, đầu sâu thần kinh trụ</b>.",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 65–66; sách của trường Y khác tr. 129–130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -87,14 +87,14 @@
  },
  {
   "vs": "Cầm bút cần đầu ngón cái <b>quay mặt vào</b> đầu các ngón khác. Cơ bám vào thân xương đốt bàn I nên xoay được cả xương đó. Nhờ khớp yên ngựa ở nền ngón cái mà xoay được. Mất nó thì bàn tay chỉ còn quắp như móc.",
-  "ls": "Hỏng <b>thần kinh giữa</b> lâu ngày: mô cái teo, ngón cái nằm ngang mặt phẳng bàn tay, gọi là bàn tay khỉ. (†)",
-  "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 67–68; sách của trường Y khác tr. 130; LAB 5",
+  "ls": "Hỏng <b>thần kinh giữa</b> lâu ngày: mô cái teo, ngón cái <b>ép sát ngón trỏ</b>, không đưa ra đối diện được, gọi là <b>bàn tay khỉ</b>.",
+  "s": "Sách YHN 2022 tr. 62, 140, 448; Slide Cơ cẳng tay – bàn tay tr. 67–68; sách của trường Y khác tr. 130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct48a",
   "ten": "Cơ đối chiếu ngón cái",
   "loai": "hoi",
   "q": "Cơ đang sáng tên là gì? Co lại thì làm động tác gì, và do thần kinh nào chi phối?",
-  "a": "<p><b>Cơ đối chiếu ngón cái</b></p><ul><li>Động tác: <b>kéo ngón cái qua gan tay để gặp các ngón khác (đối chiếu) tại khớp đốt bàn tay – đốt ngón tay</b></li><li>Thần kinh: <b>thần kinh giữa</b></li></ul>",
+  "a": "<p><b>Cơ đối chiếu ngón cái</b></p><ul><li>Động tác: <b>kéo ngón cái qua gan tay để gặp các ngón khác (đối chiếu) tại khớp đốt bàn tay – đốt ngón tay</b></li><li>Thần kinh: <b>thần kinh giữa</b></li></ul><p>Lưu ý: Sách YHN 2022 tr. 140 ghi khớp đốt bàn tay – đốt ngón tay. Nhưng cơ bám tận vào xương đốt bàn tay I, chưa vượt qua khớp đó. Vì vậy chỗ xoay chính là <b>khớp cổ tay – đốt bàn tay</b>, tức khớp yên ở nền ngón cái (†). Sách tr. 62 cũng ghi khớp yên này cho ngón cái đối chiếu.</p>",
   "go": ["doi chieu ngon cai", "giua"],
   "mau": "Cơ đối chiếu ngón cái; Thần kinh giữa",
   "coHoi": ["t_dcc"],
@@ -107,8 +107,8 @@
  },
  {
   "vs": "Cầm bút cần đầu ngón cái <b>quay mặt vào</b> đầu các ngón khác. Cơ bám vào thân xương đốt bàn I nên xoay được cả xương đó. Nhờ khớp yên ngựa ở nền ngón cái mà xoay được. Mất nó thì bàn tay chỉ còn quắp như móc.",
-  "ls": "Hỏng <b>thần kinh giữa</b> lâu ngày: mô cái teo, ngón cái nằm ngang mặt phẳng bàn tay, gọi là bàn tay khỉ. (†)",
-  "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 67–68; sách của trường Y khác tr. 130; LAB 5",
+  "ls": "Hỏng <b>thần kinh giữa</b> lâu ngày: mô cái teo, ngón cái <b>ép sát ngón trỏ</b>, không đưa ra đối diện được, gọi là <b>bàn tay khỉ</b>.",
+  "s": "Sách YHN 2022 tr. 140, 448; Slide Cơ cẳng tay – bàn tay tr. 67–68; sách của trường Y khác tr. 130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct48b",
   "ten": "Cơ đối chiếu ngón cái: bám ở đâu",
@@ -129,8 +129,8 @@
  },
  {
   "vs": "Kẹp tờ giấy giữa ngón cái và ngón trỏ cần lực kéo ngón cái về phía trục bàn tay. Đầu ngang bám xương đốt bàn III, chính là trục đó.",
-  "ls": "<b>Dấu hiệu Froment</b>: hỏng thần kinh trụ thì khi kẹp giấy phải gấp đốt xa ngón cái để bù. Đây là cơ mô cái do <b>thần kinh trụ</b>. (!!) (†)",
-  "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 69–70; sách của trường Y khác tr. 130; LAB 5",
+  "ls": "<b>Dấu hiệu Froment</b>: hỏng thần kinh trụ thì khi kẹp giấy phải gấp đốt xa ngón cái để bù. Trong bốn cơ mô cái, chỉ cơ này do <b>thần kinh trụ</b> hoàn toàn, còn cơ gấp ngón cái ngắn chỉ có đầu sâu do dây trụ. (!!) (†)",
+  "s": "Sách YHN 2022 tr. 140, 450; Slide Cơ cẳng tay – bàn tay tr. 69–70; sách của trường Y khác tr. 130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct49a",
   "ten": "Cơ khép ngón cái",
@@ -146,8 +146,8 @@
  },
  {
   "vs": "Kẹp tờ giấy giữa ngón cái và ngón trỏ cần lực kéo ngón cái về phía trục bàn tay. Đầu ngang bám xương đốt bàn III, chính là trục đó.",
-  "ls": "<b>Dấu hiệu Froment</b>: hỏng thần kinh trụ thì khi kẹp giấy phải gấp đốt xa ngón cái để bù. Đây là cơ mô cái do <b>thần kinh trụ</b>. (!!) (†)",
-  "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 69–70; sách của trường Y khác tr. 130; LAB 5",
+  "ls": "<b>Dấu hiệu Froment</b>: hỏng thần kinh trụ thì khi kẹp giấy phải gấp đốt xa ngón cái để bù. Trong bốn cơ mô cái, chỉ cơ này do <b>thần kinh trụ</b> hoàn toàn, còn cơ gấp ngón cái ngắn chỉ có đầu sâu do dây trụ. (!!) (†)",
+  "s": "Sách YHN 2022 tr. 140, 450; Slide Cơ cẳng tay – bàn tay tr. 69–70; sách của trường Y khác tr. 130; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct49b",
   "ten": "Cơ khép ngón cái: bám ở đâu",
@@ -164,7 +164,7 @@
   "nhin": {"n": [-262.7, -126.3, 774.7, -20, 0, 35.6], "x": [-301, -142.5, 769.1, 82, 0, 16]}
  },
  {
-  "vs": "Xòe tay ôm vật to cần cả ngón út đi ra xa.",
+  "vs": "Xòe tay ôm vật to cần cả ngón út đi ra xa. Cơ nằm dọc bờ trong bàn tay và bám <b>mặt trong</b> đốt gần, nên kéo ngón út tách khỏi ngón nhẫn. Mất nó thì ngón út không xòe ra được.",
   "ls": "Do <b>nhánh sâu thần kinh trụ</b>. Mô út teo gợi ý tổn thương dây trụ. (†)",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 71–72; sách của trường Y khác tr. 131; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -181,7 +181,7 @@
   "cam": [-250, -133, 778, 25, 20, 52]
  },
  {
-  "vs": "Xòe tay ôm vật to cần cả ngón út đi ra xa.",
+  "vs": "Xòe tay ôm vật to cần cả ngón út đi ra xa. Cơ nằm dọc bờ trong bàn tay và bám <b>mặt trong</b> đốt gần, nên kéo ngón út tách khỏi ngón nhẫn. Mất nó thì ngón út không xòe ra được.",
   "ls": "Do <b>nhánh sâu thần kinh trụ</b>. Mô út teo gợi ý tổn thương dây trụ. (†)",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 71–72; sách của trường Y khác tr. 131; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -200,7 +200,7 @@
   "nhin": {"n": [-236.4, -129.8, 803.5, 42, -18, 16], "x": [-227, -139.9, 742.1, 42, 0, 16]}
  },
  {
-  "vs": "Nắm chặt cán búa cần ngón út gấp chắc ở khớp bàn đốt.",
+  "vs": "Nắm chặt cán búa cần ngón út gấp chắc ở khớp bàn đốt. Cơ đi từ xương móc, qua <b>phía trước</b> khớp này rồi bám vào đốt gần, nên khi co thì gốc ngón út gấp lại.",
   "ls": "Ba cơ mô út cùng tên với ba cơ mô cái: giạng, gấp ngắn, đối chiếu. Mô út dùng <b>thần kinh trụ</b>. (!!)",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 73–74; sách của trường Y khác tr. 131; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -220,7 +220,7 @@
   "mo": {"t_hamgap": 0.55}
  },
  {
-  "vs": "Nắm chặt cán búa cần ngón út gấp chắc ở khớp bàn đốt.",
+  "vs": "Nắm chặt cán búa cần ngón út gấp chắc ở khớp bàn đốt. Cơ đi từ xương móc, qua <b>phía trước</b> khớp này rồi bám vào đốt gần, nên khi co thì gốc ngón út gấp lại.",
   "ls": "Ba cơ mô út cùng tên với ba cơ mô cái: giạng, gấp ngắn, đối chiếu. Mô út dùng <b>thần kinh trụ</b>. (!!)",
   "s": "Sách YHN 2022 tr. 140; Slide Cơ cẳng tay – bàn tay tr. 73–74; sách của trường Y khác tr. 131; LAB 5",
   "xuong": ["tay", "quay", "tru"],
@@ -323,7 +323,7 @@
   "co": ["t_gs"],
   "mo": {"t_gs": 0.9},
   "mauCo": {"t_gs": "#e6d9bd"},
-  "dauCo": [["t_giun", [0, 0, 1, 774.91], 0, "n"], ["t_giun", [0, -0.287, -0.958, -631.64], 0, "x"]],
+  "dauCo": [["t_giun", [0.0, 0.0, 1.0, 774.91], 0, "n"], ["t_giun", [0.0, -0.287, -0.958, -631.64], 0, "x"]],
   "nhin": {"n": [-257.4, -127.8, 779.9, -20, 18, 26.2], "x": [-274, -149.5, 699.2, 162, -40, 33.4]}
  },
  {
@@ -358,7 +358,7 @@
   "rg": [["tay", "n_gcgan", "n"], ["tay", "b_gcgan", "x"]],
   "coSau": ["t_gcgan"],
   "moC": 0.3,
-  "lab": [["Các xương đốt bàn tay I, II, IV và V", "#", [-251.3, -125, 760], "n"], ["Nền đốt gần", "#", [-254.6, -138.7, 735.6], "x"]],
+  "lab": [["Xương đốt bàn tay II, IV và V (mô hình thiếu cơ ở ngón I)", "#", [-251.3, -125, 760], "n"], ["Nền đốt gần", "#", [-254.6, -138.7, 735.6], "x"]],
   "cam": [-260, -133, 765, 0, 20, 52],
   "nhin": {"n": [-258.3, -128.4, 758.7, -20, 0, 40.1], "x": [-258.8, -138.8, 734.7, -60, 18, 33.2]}
  },

@@ -1,8 +1,8 @@
 [
  {
   "vs": "Đung đưa tay khi đi và giữ tay sát thân cần một cơ ngắn đi từ mỏm quạ xuống mặt trong xương cánh tay. Cơ không qua khớp khuỷu nên không gấp cẳng tay.",
-  "ls": "<b>Thần kinh cơ bì chọc qua cơ này</b>, là mốc để tìm dây khi mổ. (†)",
-  "s": "Sách YHN 2022 tr. 131; Slide Cơ nách – cánh tay tr. 43–44; sách của trường Y khác tr. 107–108; LAB 5",
+  "ls": "<b>Thần kinh cơ bì chọc qua cơ này</b>, rồi đi xuống giữa cơ nhị đầu và cơ cánh tay. Vì vậy cơ này là mốc để tìm dây khi mổ (†).",
+  "s": "Sách YHN 2022 tr. 131, 453; Slide Cơ nách – cánh tay tr. 43–44; sách của trường Y khác tr. 107–108; LAB 5",
   "xuong": ["vai", "ctay", "don"],
   "id": "ct14a",
   "ten": "Cơ quạ cánh tay",
@@ -18,8 +18,8 @@
  },
  {
   "vs": "Đung đưa tay khi đi và giữ tay sát thân cần một cơ ngắn đi từ mỏm quạ xuống mặt trong xương cánh tay. Cơ không qua khớp khuỷu nên không gấp cẳng tay.",
-  "ls": "<b>Thần kinh cơ bì chọc qua cơ này</b>, là mốc để tìm dây khi mổ. (†)",
-  "s": "Sách YHN 2022 tr. 131; Slide Cơ nách – cánh tay tr. 43–44; sách của trường Y khác tr. 107–108; LAB 5",
+  "ls": "<b>Thần kinh cơ bì chọc qua cơ này</b>, rồi đi xuống giữa cơ nhị đầu và cơ cánh tay. Vì vậy cơ này là mốc để tìm dây khi mổ (†).",
+  "s": "Sách YHN 2022 tr. 131, 453; Slide Cơ nách – cánh tay tr. 43–44; sách của trường Y khác tr. 107–108; LAB 5",
   "xuong": ["vai", "ctay", "don"],
   "id": "ct14b",
   "ten": "Cơ quạ cánh tay: bám ở đâu",
@@ -73,14 +73,14 @@
  },
  {
   "vs": "Cần một cơ gấp khuỷu ở mọi tư thế, dù bàn tay sấp hay ngửa. Vì vậy nó bám vào <b>xương trụ</b>, xương không xoay. Đây là cơ gấp khuỷu chính.",
-  "ls": "Gãy trên lồi cầu, máu tụ làm tăng áp lực trong cẳng tay, để lâu gây co rút Volkmann. (†)",
-  "s": "Sách YHN 2022 tr. 131, 133; Slide Cơ nách – cánh tay tr. 54–55; sách của trường Y khác tr. 108; LAB 5",
+  "ls": "Động mạch cánh tay và thần kinh giữa đi ngay trước cơ này. Khi trẻ em gãy trên lồi cầu, đầu xương gãy có thể đâm vào chúng. Cẳng tay thiếu máu lâu thì cơ gấp xơ và co cứng, gọi là <b>co rút Volkmann</b>. (†)",
+  "s": "Sách YHN 2022 tr. 49, 131, 133, 451, 453; Slide Cơ nách – cánh tay tr. 54–55; sách của trường Y khác tr. 108; LAB 5",
   "xuong": ["vai", "ctay", "don", "quay", "tru"],
   "id": "ct17a",
   "ten": "Cơ cánh tay",
   "loai": "hoi",
   "q": "Cơ đang sáng tên là gì? Co lại thì làm động tác gì, và do thần kinh nào chi phối?",
-  "a": "<p><b>Cơ cánh tay</b></p><ul><li>Động tác: <b>gấp cẳng tay tại khớp khuỷu</b></li><li>Thần kinh: <b>thần kinh cơ bì</b></li></ul>",
+  "a": "<p><b>Cơ cánh tay</b></p><ul><li>Động tác: <b>gấp cẳng tay tại khớp khuỷu</b></li><li>Thần kinh: <b>thần kinh cơ bì</b> cho hầu hết cơ, phần nhỏ phía ngoài do <b>thần kinh quay</b></li></ul>",
   "go": ["canh tay", "co bi"],
   "mau": "Cơ cánh tay; Thần kinh cơ bì",
   "coHoi": ["t_canhtay"],
@@ -90,8 +90,8 @@
  },
  {
   "vs": "Cần một cơ gấp khuỷu ở mọi tư thế, dù bàn tay sấp hay ngửa. Vì vậy nó bám vào <b>xương trụ</b>, xương không xoay. Đây là cơ gấp khuỷu chính.",
-  "ls": "Gãy trên lồi cầu, máu tụ làm tăng áp lực trong cẳng tay, để lâu gây co rút Volkmann. (†)",
-  "s": "Sách YHN 2022 tr. 131, 133; Slide Cơ nách – cánh tay tr. 54–55; sách của trường Y khác tr. 108; LAB 5",
+  "ls": "Động mạch cánh tay và thần kinh giữa đi ngay trước cơ này. Khi trẻ em gãy trên lồi cầu, đầu xương gãy có thể đâm vào chúng. Cẳng tay thiếu máu lâu thì cơ gấp xơ và co cứng, gọi là <b>co rút Volkmann</b>. (†)",
+  "s": "Sách YHN 2022 tr. 49, 131, 133, 451, 453; Slide Cơ nách – cánh tay tr. 54–55; sách của trường Y khác tr. 108; LAB 5",
   "xuong": ["vai", "ctay", "don", "quay", "tru"],
   "id": "ct17b",
   "ten": "Cơ cánh tay: bám ở đâu",
@@ -139,7 +139,7 @@
   "rg": [["vai", "n_tamdai", "n"], ["ctay", "n_tdng", "n"], ["ctay", "n_tdtr", "n"], ["tru", "b_tamdau", "x"]],
   "coSau": ["t_tam_dai", "t_tam_ng", "t_tam_tr"],
   "moC": 0.3,
-  "lab": [["Củ dưới ổ chảo", "#", [-142, -57.5, 1300.2], "n"], ["Xương cánh tay", "#", [-191.2, -59.3, 1245.1], "n"], ["Xương cánh tay", "#", [-199, -52.7, 1155.4], "n"], ["Mỏm khuỷu xương trụ", "#", [-209.5, -46.4, 1058.4], "x"]],
+  "lab": [["Củ dưới ổ chảo", "#", [-142, -57.5, 1300.2], "n"], ["Đầu ngoài: trên ngoài rãnh thần kinh quay", "#", [-191.2, -59.3, 1245.1], "n"], ["Đầu trong: dưới trong rãnh thần kinh quay", "#", [-199, -52.7, 1155.4], "n"], ["Mỏm khuỷu xương trụ", "#", [-209.5, -46.4, 1058.4], "x"]],
   "cam": [-178.8, -41.6, 1164.7, 180, 2, 188.4],
   "nhin": {"n": [-176, -56.1, 1196.6, 162, 0, 123.5], "x": [-209.5, -46.4, 1057.8, -180, 22, 16]}
  }

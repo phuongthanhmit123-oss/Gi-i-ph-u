@@ -73,8 +73,8 @@
  },
  {
   "vs": "Xương vai trượt trên lồng ngực, muốn chống tay đứng dậy thì phải có cơ kéo nó xuống và ra trước. Mỏm quạ là tay nắm phía trước cho việc đó. Khi xương vai được giữ yên, chính cơ này kéo ngược xương sườn lên để hít sâu.",
-  "ls": "Là <b>mốc của hố nách</b>: động mạch nách được chia ba đoạn theo vị trí trước, sau và dưới cơ này. Người khó thở hay chống tay để dùng cơ này nâng sườn. (†)",
-  "s": "Sách YHN 2022 tr. 130, 445; Slide Cơ nách – cánh tay tr. 11–12; sách của trường Y khác tr. 100; LAB 5",
+  "ls": "Là <b>mốc của hố nách</b>: cơ bắt chéo phía trước động mạch nách, chia mạch này thành ba đoạn là <b>trên, sau và dưới cơ</b>. Người khó thở hay chống tay để dùng cơ này nâng sườn. (†)",
+  "s": "Sách YHN 2022 tr. 130, 278, 445; Slide Cơ nách – cánh tay tr. 11–12; sách của trường Y khác tr. 100; LAB 5",
   "xuong": ["than", "don", "vai", "ctay"],
   "id": "ct2a",
   "ten": "Cơ ngực bé",
@@ -90,8 +90,8 @@
  },
  {
   "vs": "Xương vai trượt trên lồng ngực, muốn chống tay đứng dậy thì phải có cơ kéo nó xuống và ra trước. Mỏm quạ là tay nắm phía trước cho việc đó. Khi xương vai được giữ yên, chính cơ này kéo ngược xương sườn lên để hít sâu.",
-  "ls": "Là <b>mốc của hố nách</b>: động mạch nách được chia ba đoạn theo vị trí trước, sau và dưới cơ này. Người khó thở hay chống tay để dùng cơ này nâng sườn. (†)",
-  "s": "Sách YHN 2022 tr. 130, 445; Slide Cơ nách – cánh tay tr. 11–12; sách của trường Y khác tr. 100; LAB 5",
+  "ls": "Là <b>mốc của hố nách</b>: cơ bắt chéo phía trước động mạch nách, chia mạch này thành ba đoạn là <b>trên, sau và dưới cơ</b>. Người khó thở hay chống tay để dùng cơ này nâng sườn. (†)",
+  "s": "Sách YHN 2022 tr. 130, 278, 445; Slide Cơ nách – cánh tay tr. 11–12; sách của trường Y khác tr. 100; LAB 5",
   "xuong": ["than", "don", "vai", "ctay"],
   "id": "ct2b",
   "ten": "Cơ ngực bé: bám ở đâu",
@@ -139,7 +139,7 @@
   "rg": [["than", "n_rang", "n"], ["vai", "b_rangtr", "x"]],
   "coSau": ["t_rang"],
   "moC": 0.3,
-  "lab": [["8 hoặc 9 xương sườn trên", "#", [-118.7, -118, 1258.6], "n"], ["Bờ trong xương vai", "#", [-63.7, 1.3, 1277.3], "x"]],
+  "lab": [["8 hoặc 9 xương sườn trên", "#", [-118.7, -118, 1258.6], "n"], ["Bờ trong và góc dưới xương vai", "#", [-63.7, 1.3, 1277.3], "x"]],
   "cam": [-102.9, -74.3, 1222.2, -80, 2, 186.1],
   "nhin": {"n": [-98.8, -114, 1230, -80, 20, 158.4], "x": [-73.2, -6.1, 1277.6, 100, -18, 79.7]}
  }

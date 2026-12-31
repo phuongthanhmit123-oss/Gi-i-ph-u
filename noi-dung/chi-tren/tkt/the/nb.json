@@ -26,7 +26,7 @@
   "a": "<p><b>Thần kinh lưng vai</b>, từ <b>rễ C5</b>.</p><p>Cho <b>cơ nâng vai, cơ trám bé, cơ trám lớn</b>.</p>",
   "vs": "Kéo xương vai về phía cột sống là việc của ba cơ nằm sát nhau ở lưng. Một dây chạy dọc bờ trong xương vai là gặp đủ cả ba.",
   "ls": "Hỏng dây thì xương vai trễ ra ngoài, kéo hai vai về sau thấy yếu. (†)",
-  "s": "Sách YHN 2022 tr. 445; slide thần kinh chi trên tr. 10; sách của trường Y khác tr. 162; Netter H. 430; LAB 5",
+  "s": "Sách YHN 2022 tr. 443, 445; slide thần kinh chi trên tr. 10; sách của trường Y khác tr. 162; Netter H. 430; LAB 5",
   "xuong": ["than", "vai"],
   "go": ["lung vai", "tram"],
   "mau": "Thần kinh lưng vai , từ rễ C5 . Cho cơ nâng vai, cơ trám bé, cơ trám lớn .",
@@ -38,7 +38,8 @@
   "mauDay": {"u_r_c5": "#d8c79a"},
   "coSau": ["t_trambe", "t_tramlon", "t_nangvai"],
   "moC": 0.35,
-  "mauR": 1
+  "mauR": 1,
+  "cb": "Cơ nâng vai còn nhận thêm nhánh <b>C3, C4</b> của đám rối cổ (sách tr. 443)."
  },
  {
   "id": "tkt-ngucdai",

@@ -1,0 +1,895 @@
+{
+ "lk": [
+  {
+   "the": "x126",
+   "truong": "vs",
+   "cum": "dây chằng bên ngoài",
+   "dang": "xs-tmjdc",
+   "nen": "x422",
+   "ly_do": "Đang nói khớp gối, liên kết lại mở khớp thái dương hàm"
+  },
+  {
+   "the": "x214",
+   "truong": "vs",
+   "cum": "dây chằng bên ngoài",
+   "dang": "xs-tmjdc",
+   "nen": "x422",
+   "ly_do": "Đang nói khớp gối, liên kết lại mở khớp thái dương hàm"
+  },
+  {
+   "the": "x178",
+   "truong": "a",
+   "cum": "lồi cầu trong",
+   "dang": "x109",
+   "nen": "x182",
+   "ly_do": "Đây là lồi cầu xương chày, không phải xương đùi"
+  },
+  {
+   "the": "x178",
+   "truong": "a",
+   "cum": "lồi cầu ngoài",
+   "dang": "x110",
+   "nen": "x183",
+   "ly_do": "Đây là lồi cầu xương chày, không phải xương đùi"
+  },
+  {
+   "the": "x419",
+   "truong": "a",
+   "cum": "lồi cầu ngoài",
+   "dang": "x183",
+   "nen": "x110",
+   "ly_do": "Dây chằng chéo trước bám lồi cầu ngoài xương đùi, không phải xương chày"
+  },
+  {
+   "the": "x420",
+   "truong": "a",
+   "cum": "lồi cầu trong",
+   "dang": "x182",
+   "nen": "x109",
+   "ly_do": "Dây chằng chéo sau bám lồi cầu trong xương đùi, không phải xương chày"
+  },
+  {
+   "the": "x195",
+   "truong": "vs",
+   "cum": "củ trong",
+   "dang": "x291",
+   "nen": "x194",
+   "ly_do": "Là củ gian lồi cầu trong của xương chày, không phải củ trong xương sên"
+  },
+  {
+   "the": "x345",
+   "truong": "a",
+   "cum": "mặt khớp trên",
+   "dang": "x413",
+   "nen": "x349",
+   "ly_do": "Mặt khớp ở mỏm đỡ xương sên (xương gót), không phải mâm chày"
+  },
+  {
+   "the": "x199",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x178",
+   "ly_do": "Hai lồi cầu ở đây của xương chày; x178 tô cả hai"
+  },
+  {
+   "the": "x184",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x207",
+   "ly_do": "Nguyên cụm là \"củ gian lồi cầu\" ở xương chày"
+  },
+  {
+   "the": "x185",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x207",
+   "ly_do": "Nguyên cụm là \"củ gian lồi cầu\" ở xương chày"
+  },
+  {
+   "the": "x196",
+   "truong": "ls",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x207",
+   "ly_do": "Nguyên cụm là \"củ gian lồi cầu\" ở xương chày"
+  },
+  {
+   "the": "x419",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x184",
+   "ly_do": "Nguyên cụm là \"Diện gian lồi cầu trước\"; nên bọc cả cụm"
+  },
+  {
+   "the": "x420",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": "x185",
+   "ly_do": "Nguyên cụm là \"Diện gian lồi cầu sau\"; nên bọc cả cụm"
+  },
+  {
+   "the": "x120",
+   "truong": "a",
+   "cum": "lồi cầu",
+   "dang": "x412",
+   "nen": null,
+   "ly_do": "Cắt giữa cụm \"hai đường trên lồi cầu\""
+  },
+  {
+   "the": "c41b",
+   "truong": "a",
+   "cum": "vách gian cơ ngoài",
+   "dang": "ctv-vn",
+   "nen": null,
+   "ly_do": "Vách ở gan chân, liên kết lại mở vách ở cánh tay"
+  },
+  {
+   "the": "cb",
+   "truong": "a",
+   "cum": "phần trên mặt trong",
+   "dang": "x215",
+   "nen": null,
+   "ly_do": "Nói da mặt trong đùi, liên kết lại mở xương chày"
+  },
+  {
+   "the": "c49a",
+   "truong": "ls",
+   "cum": "cơ gan chân",
+   "dang": "c33a",
+   "nen": "c49a",
+   "ly_do": "\"Ba cơ gan chân\" là ba cơ gian cốt gan chân, không phải cơ gan chân ở bắp chân; ở chính thẻ c49 thì bỏ liên kết"
+  },
+  {
+   "the": "c49b",
+   "truong": "ls",
+   "cum": "cơ gan chân",
+   "dang": "c33a",
+   "nen": "c49a",
+   "ly_do": "\"Ba cơ gan chân\" là ba cơ gian cốt gan chân, không phải cơ gan chân ở bắp chân; ở chính thẻ c49 thì bỏ liên kết"
+  },
+  {
+   "the": "cg-ganlop",
+   "truong": "a",
+   "cum": "cơ gan chân",
+   "dang": "c33a",
+   "nen": "c49a",
+   "ly_do": "\"Lớp gian cốt: ba cơ gan chân\" là cơ gian cốt gan chân"
+  },
+  {
+   "the": "ls-mieng",
+   "truong": "a",
+   "cum": "lược",
+   "dang": "x12",
+   "nen": "c17a",
+   "ly_do": "\"Lược: TK đùi\" là cơ lược, không phải lược xương mu"
+  },
+  {
+   "the": "ct32a",
+   "truong": "a",
+   "cum": "bó trong",
+   "dang": "tkt-botrong",
+   "nen": null,
+   "ly_do": "Là hai bó trong của cơ gấp các ngón tay sâu, không phải bó trong đám rối cánh tay"
+  },
+  {
+   "the": "ctv-mct",
+   "truong": "a",
+   "cum": "bó trong",
+   "dang": "tkt-botrong",
+   "nen": null,
+   "ly_do": "Là hai bó trong của cơ gấp các ngón tay sâu, không phải bó trong đám rối cánh tay"
+  },
+  {
+   "the": "tx133",
+   "truong": "ls",
+   "cum": "mỏm ngang",
+   "dang": "xs-mom",
+   "nen": null,
+   "ly_do": "\"Hai mỏm ngang nhau\" là hai mỏm trâm cao bằng nhau, không phải mỏm ngang đốt sống"
+  },
+  {
+   "the": "xs-goma",
+   "truong": "vs",
+   "cum": "xương cùng",
+   "dang": "x67",
+   "nen": null,
+   "ly_do": "\"nhiều xương cùng lúc\", không phải xương cùng"
+  },
+  {
+   "the": "xs-lobd",
+   "truong": "vs",
+   "cum": "lỗ lớn",
+   "dang": "xs-lolon",
+   "nen": null,
+   "ly_do": "\"V3 to nên lỗ lớn\" là tính từ, không phải lỗ lớn xương chẩm"
+  },
+  {
+   "the": "xs-botren",
+   "truong": "a",
+   "cum": "mỏm gò má",
+   "dang": "xs-gomatd",
+   "nen": null,
+   "ly_do": "Là mỏm gò má của xương trán"
+  },
+  {
+   "the": "xs-ht",
+   "truong": "a",
+   "cum": "mỏm gò má",
+   "dang": "xs-gomatd",
+   "nen": null,
+   "ly_do": "Là mỏm gò má của xương hàm trên, chính thẻ này"
+  },
+  {
+   "the": "xs-ht",
+   "truong": "a",
+   "cum": "mỏm huyệt răng",
+   "dang": "xs-huyet",
+   "nen": null,
+   "ly_do": "Là mỏm huyệt răng hàm trên; thẻ đích là hàm dưới"
+  },
+  {
+   "the": "xs-lolon",
+   "truong": "a",
+   "cum": "đốt sống",
+   "dang": "xs-ds",
+   "nen": null,
+   "ly_do": "Nằm trong cụm \"động mạch đốt sống\""
+  },
+  {
+   "the": "xs-c1",
+   "truong": "a",
+   "cum": "đốt sống",
+   "dang": "xs-ds",
+   "nen": null,
+   "ly_do": "Nằm trong cụm \"động mạch đốt sống\""
+  },
+  {
+   "the": "xs-c1cu",
+   "truong": "a",
+   "cum": "đốt sống",
+   "dang": "xs-ds",
+   "nen": null,
+   "ly_do": "Nằm trong cụm \"động mạch đốt sống\""
+  },
+  {
+   "the": "x36",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "x111",
+   "truong": "a",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "x119",
+   "truong": "a",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "x289",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "xg-gan",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "c7a",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "c7b",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "cg-macctrong",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "x290",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương sên"
+  },
+  {
+   "the": "tx143",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "tx91",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương cánh tay"
+  },
+  {
+   "the": "ct43a",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "tx91",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương cánh tay"
+  },
+  {
+   "the": "ct43b",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "tx91",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương cánh tay"
+  },
+  {
+   "the": "tx203",
+   "truong": "vs",
+   "cum": "ròng rọc",
+   "dang": "tx91",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương cánh tay"
+  },
+  {
+   "the": "tx205",
+   "truong": "a",
+   "cum": "ròng rọc",
+   "dang": "tx91",
+   "nen": null,
+   "ly_do": "Chỉ ví như ròng rọc, không phải ròng rọc xương cánh tay"
+  },
+  {
+   "the": "ct30a",
+   "truong": "a",
+   "cum": "đốt ngón gần",
+   "dang": "tx196",
+   "nen": null,
+   "ly_do": "Cắt giữa cụm \"khớp gian đốt ngón gần\" (tên khớp, không phải tên đốt)"
+  },
+  {
+   "the": "ct30b",
+   "truong": "ls",
+   "cum": "đốt gần",
+   "dang": "tx196",
+   "nen": null,
+   "ly_do": "Cắt giữa cụm \"khớp gian đốt gần\""
+  },
+  {
+   "the": "ct2a",
+   "truong": "a",
+   "cum": "xương sườn",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên"
+  },
+  {
+   "the": "ct2b",
+   "truong": "a",
+   "cum": "xương sườn",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên"
+  },
+  {
+   "the": "ct3a",
+   "truong": "a",
+   "cum": "xương sườn",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên"
+  },
+  {
+   "the": "ct3b",
+   "truong": "a",
+   "cum": "xương sườn",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên"
+  },
+  {
+   "the": "ct5b",
+   "truong": "a",
+   "cum": "xương sườn",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Cơ bám thân các xương sườn cuối, không phải chỏm, cổ, củ"
+  },
+  {
+   "the": "ct2b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên. Sửa cả chiều ngược ở thẻ xương"
+  },
+  {
+   "the": "ct3b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên. Sửa cả chiều ngược ở thẻ xương"
+  },
+  {
+   "the": "ct5b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "xs-suon",
+   "nen": "xs-thans",
+   "ly_do": "Thẻ đích chỉ tô chỏm, cổ, củ ở đầu sau xương sườn; cơ này bám thân xương sườn phía trước và bên. Sửa cả chiều ngược ở thẻ xương"
+  },
+  {
+   "the": "c29b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "x236",
+   "nen": null,
+   "ly_do": "Gân chỉ vòng sau mắt cá ngoài, không bám"
+  },
+  {
+   "the": "x236",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "c29a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Gân chỉ vòng sau mắt cá ngoài, không bám"
+  },
+  {
+   "the": "c29b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "x272",
+   "nen": null,
+   "ly_do": "Gân chỉ đi qua rãnh xương hộp, không bám"
+  },
+  {
+   "the": "x272",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "c29a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Gân chỉ đi qua rãnh xương hộp, không bám"
+  },
+  {
+   "the": "c38b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "x236",
+   "nen": null,
+   "ly_do": "Câu ghi \"trước trong mắt cá ngoài\", chỉ là mốc vị trí; cơ bám xương gót"
+  },
+  {
+   "the": "x236",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "c38a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Câu ghi \"trước trong mắt cá ngoài\", chỉ là mốc vị trí; cơ bám xương gót"
+  },
+  {
+   "the": "c34b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "x203",
+   "nen": null,
+   "ly_do": "Cơ khoeo bám phía TRÊN đường cơ dép, đường này chỉ là mốc"
+  },
+  {
+   "the": "x203",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "c34a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ khoeo bám phía TRÊN đường cơ dép, đường này chỉ là mốc"
+  },
+  {
+   "the": "c36b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "x203",
+   "nen": null,
+   "ly_do": "Cơ bám phía DƯỚI đường cơ dép, đường này chỉ là mốc"
+  },
+  {
+   "the": "x203",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "c36a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ bám phía DƯỚI đường cơ dép, đường này chỉ là mốc"
+  },
+  {
+   "the": "c18b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "x58",
+   "nen": null,
+   "ly_do": "Cơ bám phía dưới mào mu, mào mu chỉ là mốc"
+  },
+  {
+   "the": "x58",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "c18a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ bám phía dưới mào mu, mào mu chỉ là mốc"
+  },
+  {
+   "the": "ct6b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "tx35",
+   "nen": null,
+   "ly_do": "Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "tx35",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "ct6a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "ct7b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "tx35",
+   "nen": null,
+   "ly_do": "Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "tx35",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "ct7a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "ct8b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "tx35",
+   "nen": null,
+   "ly_do": "Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "tx35",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "ct8a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Cơ bám bờ trong xương vai; gai vai chỉ là mốc chia đoạn"
+  },
+  {
+   "the": "ct18b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "tx89",
+   "nen": null,
+   "ly_do": "Hai đầu bám hai bên rãnh; trong rãnh là thần kinh quay"
+  },
+  {
+   "the": "tx89",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "ct18a",
+   "nen": null,
+   "ly_do": "Chiều ngược của lỗi trên: Hai đầu bám hai bên rãnh; trong rãnh là thần kinh quay"
+  },
+  {
+   "the": "cd17",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "xs-duoiom",
+   "nen": "xs-ht",
+   "ly_do": "Lỗ dưới ổ mắt chỉ là mốc; cơ bám xương hàm trên quanh lỗ"
+  },
+  {
+   "the": "xs-duoiom",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "cd17",
+   "nen": null,
+   "ly_do": "Không cơ nào bám vào lỗ; chuyển sang thẻ xs-ht"
+  },
+  {
+   "the": "cd20",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": "xs-duoiom",
+   "nen": "xs-ht",
+   "ly_do": "Lỗ dưới ổ mắt chỉ là mốc; cơ bám xương hàm trên quanh lỗ"
+  },
+  {
+   "the": "xs-duoiom",
+   "truong": "lq",
+   "cum": "Cơ có nguyên ủy ở đây",
+   "dang": "cd20",
+   "nen": null,
+   "ly_do": "Không cơ nào bám vào lỗ; chuyển sang thẻ xs-ht"
+  },
+  {
+   "the": "cd2",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": "xs-botren",
+   "nen": null,
+   "ly_do": "Cơ bám vào da phía trên bờ ổ mắt, không bám xương"
+  },
+  {
+   "the": "xs-botren",
+   "truong": "lq",
+   "cum": "Cơ bám tận ở đây",
+   "dang": "cd2",
+   "nen": null,
+   "ly_do": "Cơ bám vào da, không bám xương"
+  },
+  {
+   "the": "ct32b",
+   "truong": "lq",
+   "cum": "Thần kinh",
+   "dang": "tkt-botrong",
+   "nen": null,
+   "ly_do": "Do hiểu nhầm \"hai bó trong\" của cơ"
+  },
+  {
+   "the": "tkt-botrong",
+   "truong": "lq",
+   "cum": "Cơ do dây này chi phối",
+   "dang": "ct32a",
+   "nen": null,
+   "ly_do": "Do hiểu nhầm \"hai bó trong\" của cơ"
+  },
+  {
+   "the": "ct32b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct0a",
+   "nen": null,
+   "ly_do": "Cơ ngực lớn không cùng dây với cơ gấp sâu"
+  },
+  {
+   "the": "ct0b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct32a",
+   "nen": null,
+   "ly_do": "Không cùng dây"
+  },
+  {
+   "the": "ct0b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct1a",
+   "nen": null,
+   "ly_do": "Chỉ cùng đám rối cánh tay, không cùng dây"
+  },
+  {
+   "the": "ct1b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct0a",
+   "nen": null,
+   "ly_do": "Chỉ cùng đám rối cánh tay, không cùng dây"
+  },
+  {
+   "the": "ct5b",
+   "truong": "lq",
+   "cum": "Thần kinh",
+   "dang": "tkt-bosau",
+   "nen": "tkt-nguclung",
+   "ly_do": "Dây trực tiếp là thần kinh ngực lưng"
+  },
+  {
+   "the": "ct5b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct11a",
+   "nen": null,
+   "ly_do": "Cơ lưng rộng do dây ngực lưng, khác dây"
+  },
+  {
+   "the": "ct5b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct12a",
+   "nen": null,
+   "ly_do": "Cơ lưng rộng do dây ngực lưng, khác dây"
+  },
+  {
+   "the": "ct11b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct5a",
+   "nen": null,
+   "ly_do": "Cơ lưng rộng do dây ngực lưng, khác dây"
+  },
+  {
+   "the": "ct12b",
+   "truong": "lq",
+   "cum": "Cơ cùng thần kinh",
+   "dang": "ct5a",
+   "nen": null,
+   "ly_do": "Cơ lưng rộng do dây ngực lưng, khác dây"
+  },
+  {
+   "the": "tkt-dam",
+   "truong": "lq",
+   "cum": "Cơ do dây này chi phối",
+   "dang": "ct0a",
+   "nen": null,
+   "ly_do": "Đám rối cho hầu hết cơ chi trên; chỉ hiện hai cơ làm hiểu sai. Bỏ cả mục"
+  },
+  {
+   "the": "tkt-dam",
+   "truong": "lq",
+   "cum": "Cơ do dây này chi phối",
+   "dang": "ct1a",
+   "nen": null,
+   "ly_do": "Đám rối cho hầu hết cơ chi trên; chỉ hiện hai cơ làm hiểu sai. Bỏ cả mục"
+  },
+  {
+   "the": "ct3b",
+   "truong": "lq",
+   "cum": "Xương ở bám tận",
+   "dang": null,
+   "nen": "tx46",
+   "ly_do": "THIẾU: cơ bám cả bờ trong xương vai"
+  },
+  {
+   "the": "c19b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": null,
+   "nen": "x44",
+   "ly_do": "THIẾU: câu ghi \"thân và ngành dưới xương mu\""
+  },
+  {
+   "the": "c21b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": null,
+   "nen": "x44",
+   "ly_do": "THIẾU: câu ghi \"thân và ngành dưới xương mu\""
+  },
+  {
+   "the": "c29b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": null,
+   "nen": "x234",
+   "ly_do": "THIẾU: câu ghi \"chỏm\" xương mác"
+  },
+  {
+   "the": "c32b",
+   "truong": "lq",
+   "cum": "Xương ở nguyên ủy",
+   "dang": null,
+   "nen": "x234",
+   "ly_do": "THIẾU: câu ghi \"chỏm\" xương mác"
+  },
+  {
+   "the": "tl",
+   "truong": "tl",
+   "cum": "thần kinh dưới vai trên",
+   "dang": "tkt-dvduoi",
+   "nen": "tkt-dvtren",
+   "ly_do": "Nút lấy id đầu danh sách nên mở nhầm dây dưới; đổi thứ tự"
+  },
+  {
+   "the": "tl",
+   "truong": "tl",
+   "cum": "bó ngoài (mục gộp với bó sau)",
+   "dang": "tkt-bongoai",
+   "nen": "tkt-bosau",
+   "ly_do": "Ở thẻ Thần kinh quay, chữ trong bài là \"bó sau\" nhưng mục từ khó ghi \"Bó ngoài\" và nút mở bó ngoài. Nên tách thành hai mục, hoặc dùng đúng dạng chữ tìm thấy trong thẻ. Các mục gộp khác cũng vậy: thần kinh ngực ngoài/trong, đường mông, ngành xương mu/ngồi, mào/rãnh bịt, củ nón/đường thang"
+  },
+  {
+   "the": "tl",
+   "truong": "tl",
+   "cum": "khớp quay trụ xa",
+   "dang": "tx-kk-qt",
+   "nen": null,
+   "ly_do": "Thẻ đích là khớp quay trụ GẦN"
+  },
+  {
+   "the": "tl",
+   "truong": "tl",
+   "cum": "màng gian cốt",
+   "dang": "x217",
+   "nen": "tx-kk-mgc",
+   "ly_do": "THIẾU: thêm id này sau x217, vì ở thẻ chi trên hiện không có nút"
+  }
+ ],
+ "giaodien": [
+  {
+   "o": "Khung #xem, xương dài mở từ \"Xương chày\", \"Xương mác\" (cả hai khổ)",
+   "van_de": "Chữ nói về cả xương nhưng mô hình chỉ tô đỏ mắt cá, nhãn ghi \"Định hướng xương chày/mác\" lại chỉ vào đầu dưới. Người mới tưởng chỗ đỏ đó mới là xương chày.",
+   "de_xuat": "Khi mở thẻ \"Định hướng...\" qua liên kết: đổi nhãn thành tên xương (dùng ND.tn), tô nhạt cả xương hoặc đặt nhãn giữa thân"
+  },
+  {
+   "o": "Khung #xem, mốc nhỏ (củ dưới ổ chảo, lỗ lớn, lỗ tai trong, thân xương trụ)",
+   "van_de": "Mô hình nhảy sang một xương đứng riêng, góc nhìn khác hẳn. Không biết nó nằm đâu so với cấu trúc vừa học.",
+   "de_xuat": "Giữ mờ các xương của thẻ gốc khi cùng vùng, hoặc thêm một dòng \"Thuộc: xương vai, góc ngoài\" dưới tiêu đề"
+  },
+  {
+   "o": "390x800, thẻ chính",
+   "van_de": "Phần chữ chỉ cao khoảng 230/800 px, nội dung dài 740 đến 2340 px. Mục \"Liên kết\" thường nằm dưới mép (cách đầu khung 142 đến 409 px), phải cuộn nhiều. Trong #xem thoáng hơn (378 px).",
+   "de_xuat": "Gộp hai nút cuối vào một hàng, và thu Học/Kiểm tra với Mô hình/Sơ đồ khi cuộn xuống"
+  },
+  {
+   "o": "390x800, mô hình thần kinh và cơ (Bó sau, Khe cơ bậc thang, Cơ tam đầu)",
+   "van_de": "Hàng nút dưới đè lên phần dưới mô hình; nhãn dồn sát nút, 6 đến 10 nhãn che dây và cơ. Với cơ, hai ô nguyên ủy/bám tận chiếm gần một phần ba bề ngang nên cơ chính rất nhỏ.",
+   "de_xuat": "Trên điện thoại chỉ hiện 3 đến 4 nhãn chính, chạm điểm mới hiện nhãn còn lại; chừa khoảng trống đáy khi canh góc nhìn"
+  },
+  {
+   "o": "Chip \"Cơ cùng thần kinh\" và \"Nhắc tới trong các thẻ\"",
+   "van_de": "Dây quay, dây giữa có tới 13 chip nối nhau, làm trang dài và lấn át nguyên ủy, bám tận.",
+   "de_xuat": "Hiện tối đa 5 chip rồi \"Xem thêm\", hoặc gập như mục \"Nhắc tới\""
+  },
+  {
+   "o": "Hai kiểu gạch chân trong đáp án",
+   "van_de": "Gạch liền xanh mở mô hình, gạch chấm đen nhảy xuống lời giải thích; không có chú thích. Cùng cụm \"rãnh thần kinh quay\" trong một thẻ, chỗ đầu gạch liền, chỗ sau gạch chấm.",
+   "de_xuat": "Không gạch chấm cụm đã có liên kết trong cùng thẻ; ghi một dòng chú thích ở lần đầu"
+  },
+  {
+   "o": "Tiêu đề và chip \"Mỏm gò má xương thái dương\" khi bấm \"cung gò má\"; \"Hình thể chung của một đốt sống\", \"Các đường gáy\"",
+   "van_de": "Tên mở ra khác chữ vừa bấm nên tưởng bấm nhầm.",
+   "de_xuat": "Thêm dòng nhỏ \"Bạn vừa bấm: cung gò má\" trên tiêu đề"
+  },
+  {
+   "o": "Mục \"Nhắc tới trong các thẻ\"",
+   "van_de": "Danh sách này sinh từ liên kết trong bài nên thừa hưởng các liên kết sai (ví dụ xương cùng kéo theo xương gò má).",
+   "de_xuat": "Sửa liên kết xong thì chạy lại bước sinh lq"
+  },
+  {
+   "o": "Đề xuất 1",
+   "van_de": "Khớp chữ quá ngắn gây đa số lỗi.",
+   "de_xuat": "Trong lk.py ưu tiên cụm dài nhất, và chặn: \"ròng rọc\" khi đứng sau \"như/hình/qua/là/một\", \"xương cùng lúc\", \"mỏm ngang nhau\", \"động mạch đốt sống\", \"củ/diện gian lồi cầu\""
+  },
+  {
+   "o": "Đề xuất 2",
+   "van_de": "lq coi mọi xương có trong câu là chỗ bám.",
+   "de_xuat": "Bỏ xương đứng sau \"trên, dưới, trước, sau, qua, vòng, phía\"; chỉ tính cùng dây khi trùng dây tận, không tính bó hay đám rối"
+  },
+  {
+   "o": "Đề xuất 3",
+   "van_de": "Mất định hướng khi mô hình nhảy.",
+   "de_xuat": "Nhãn đúng tên và một dòng \"Thuộc: ...\" trong #xem"
+  },
+  {
+   "o": "Đề xuất 4",
+   "van_de": "Trang quá dài trên điện thoại.",
+   "de_xuat": "Gập \"Cơ cùng thần kinh\", gộp hai nút cuối vào một hàng"
+  },
+  {
+   "o": "Đề xuất 5",
+   "van_de": "Từ khó gộp nhiều tên mở sai cấu trúc.",
+   "de_xuat": "nutTu dùng dạng chữ tìm thấy trong thẻ, không dùng dạng đầu tiên của mục"
+  }
+ ]
+}

@@ -75,7 +75,7 @@
  },
  {
   "vs": "Gấp đốt giữa bốn ngón ngoài, nằm ngay trên cân gan chân nên cũng như dây căng giữ vòm.",
-  "ls": "(!!) Do thần kinh <b>gan chân trong</b>, giống phần lớn cơ gấp ngón nông ở bàn tay do thần kinh giữa. (†)",
+  "ls": "(!!) Do thần kinh <b>gan chân trong</b>, giống cơ gấp các ngón tay nông ở cẳng tay do thần kinh giữa. (†)",
   "s": "Sách YHN 2022 tr. 154, 461; Slide Cơ chi dưới tr. 51",
   "cam": [-101.5, -122.6, 3.1, 180, -68, 97],
   "xuong": ["sen", "got", "ghe", "chemt", "chemg", "chemn", "hop", "b1", "b2", "b3", "b4", "b5", "g1", "g2", "g3", "g4", "g5", "u2", "u3", "u4", "x1", "x2", "x3", "x4", "x5", "u5", "vung"],
@@ -89,11 +89,12 @@
   "coHoi": ["c37461"],
   "moC": 0.96,
   "lab": [["Cơ gấp các ngón chân ngắn", "@c37461"]],
-  "hotSau": ["gct"]
+  "hotSau": ["gct"],
+  "cb": "Tr. 154 liệt kê các cơ do thần kinh gan chân trong lại ghi “cơ gan chân”, có thể in nhầm tên. Tr. 461 ghi rõ là <b>cơ gấp các ngón ngắn</b>. Cơ gan chân ở bắp chân do <b>thần kinh chày</b>."
  },
  {
   "vs": "Gấp đốt giữa bốn ngón ngoài, nằm ngay trên cân gan chân nên cũng như dây căng giữ vòm.",
-  "ls": "(!!) Do thần kinh <b>gan chân trong</b>, giống phần lớn cơ gấp ngón nông ở bàn tay do thần kinh giữa. (†)",
+  "ls": "(!!) Do thần kinh <b>gan chân trong</b>, giống cơ gấp các ngón tay nông ở cẳng tay do thần kinh giữa. (†)",
   "s": "Sách YHN 2022 tr. 154, 461; Slide Cơ chi dưới tr. 51",
   "cam": [-101.5, -122.6, 3.1, 180, -68, 97],
   "xuong": ["sen", "got", "ghe", "chemt", "chemg", "chemn", "hop", "b1", "b2", "b3", "b4", "b5", "g1", "g2", "g3", "g4", "g5", "u2", "u3", "u4", "x1", "x2", "x3", "x4", "x5", "u5", "vung"],
@@ -101,9 +102,9 @@
   "ten": "Cơ gấp các ngón chân ngắn: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ gấp các ngón chân ngắn</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mỏm trong ụ gót, cân gan chân, vách gian cơ ngoài</b></li><li><i class=\"bt\"></i>Bám tận: <b>hai bờ bên đốt giữa 4 ngón ngoài</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp 4 ngón ngoài.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mỏm trong ụ gót, cân gan chân và các vách gian cơ</b></li><li><i class=\"bt\"></i>Bám tận: <b>hai bờ bên đốt giữa 4 ngón ngoài</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp 4 ngón ngoài.</p>",
   "go": ["dot giua", "mom trong cu got"],
-  "mau": "nguyên ủy mỏm trong ụ gót, cân gan chân, vách gian cơ ngoài; bám tận hai bờ bên đốt giữa 4 ngón ngoài",
+  "mau": "nguyên ủy mỏm trong ụ gót, cân gan chân và các vách gian cơ; bám tận hai bờ bên đốt giữa 4 ngón ngoài",
   "rg": [["ban", "n_gnn", "n"], ["ban", "b_gnn", "x"]],
   "coSau": ["c37461"],
   "moC": 0.3,
@@ -111,7 +112,7 @@
   "nhin": {"n": [-72.4, -35.1, -0.9, -162, -68, 16], "x": [-120.6, -194.3, -0.8, -162, -68, 35.8]}
  },
  {
-  "vs": "Giữ bờ ngoài bàn chân và ngón út.",
+  "vs": "Khi đứng, bờ ngoài bàn chân cũng phải chịu sức nặng. Cơ này chạy dọc bờ ngoài từ gót tới ngón út, nên vừa kéo ngón út ra ngoài vừa góp phần giữ vòm gan chân.",
   "ls": "Do thần kinh gan chân ngoài. Đi cùng cơ giạng ngón cái và gấp các ngón ngắn thành lớp nông.",
   "s": "Sách YHN 2022 tr. 154, 461; Slide Cơ chi dưới tr. 52",
   "cam": [-101.1, -93.1, 4.7, 180, -68, 65.5],
@@ -129,7 +130,7 @@
   "hotSau": ["gcn"]
  },
  {
-  "vs": "Giữ bờ ngoài bàn chân và ngón út.",
+  "vs": "Khi đứng, bờ ngoài bàn chân cũng phải chịu sức nặng. Cơ này chạy dọc bờ ngoài từ gót tới ngón út, nên vừa kéo ngón út ra ngoài vừa góp phần giữ vòm gan chân.",
   "ls": "Do thần kinh gan chân ngoài. Đi cùng cơ giạng ngón cái và gấp các ngón ngắn thành lớp nông.",
   "s": "Sách YHN 2022 tr. 154, 461; Slide Cơ chi dưới tr. 52",
   "cam": [-101.1, -93.1, 4.7, 180, -68, 65.5],
@@ -144,7 +145,7 @@
   "rg": [["ban", "n_dut", "n"], ["ban", "b_dut", "x"]],
   "coSau": ["c37463"],
   "moC": 0.3,
-  "lab": [["Mỏm trong của ụ gót", "#", [-78.4, -27, -1.4], "n"], ["Nền đốt gần ngón út", "#", [-139.4, -154.8, 1.7], "x"]],
+  "lab": [["Mỏm trong và mỏm ngoài của ụ gót", "#", [-78.4, -27, -1.4], "n"], ["Nền đốt gần ngón út", "#", [-139.4, -154.8, 1.7], "x"]],
   "nhin": {"n": [-76.8, -29.2, 0.8, -162, -68, 20], "x": [-138.4, -154.1, 1.9, -100, 0, 16]}
  },
  {
@@ -182,7 +183,7 @@
   "coSau": ["c37465"],
   "moC": 0.3,
   "lab": [["Mặt trong xương gót", "#", [-71, -50.8, 24.3], "n"], ["Bờ gân cơ gấp các ngón chân dài", "#", [-93.4, -103.2, 8.5], "x"]],
-  "dauCo": [["c37465", [0, -1, 0, 100.1], 0, "x"]],
+  "dauCo": [["c37465", [0.0, -1.0, 0.0, 100.1], 0, "x"]],
   "nhin": {"n": [-79.1, -49.9, 17.9, 78, -18, 29.2], "x": [-91.7, -106.1, 10.8, 122, -40, 16]}
  },
  {
@@ -220,7 +221,7 @@
   "coSau": ["c37717", "c37719", "c37485", "c37483"],
   "moC": 0.3,
   "lab": [["Nền đốt gần 4 ngón chân ngoài", "#", [-90.9, -184.3, 8.7], "x"], ["Các gân cơ gấp các ngón chân dài", "#", [-80.8, -116, 9.6], "n"]],
-  "dauCo": [["c37717", [0, 1, 0, -103.475], 0, "n"], ["c37719", [0, 1, 0, -121.123], 0, "n"], ["c37485", [0, 1, 0, -119.773], 0, "n"], ["c37483", [0, 1, 0, -119.703], 0, "n"]],
+  "dauCo": [["c37717", [0.0, 1.0, 0.0, -103.475], 0, "n"], ["c37719", [0.0, 1.0, 0.0, -121.123], 0, "n"], ["c37485", [0.0, 1.0, 0.0, -119.773], 0, "n"], ["c37483", [0.0, 1.0, 0.0, -119.703], 0, "n"]],
   "nhin": {"n": [-86.2, -106.8, 11.1, -140, -40, 28.1], "x": [-109.6, -170.7, 5.7, 20, 40, 32.5]}
  },
  {
@@ -294,8 +295,9 @@
   "rg": [["ban", "n_knc@hop", "n"], ["ban", "n_knc@chemn", "n"], ["ban", "n_knc@b2,b3", "n"], ["ban", "b_knc", "x"]],
   "coSau": ["c46018", "c46020"],
   "moC": 0.3,
-  "lab": [["Xương hộp", "#", [-96, -107, 22.2], "n"], ["Xương chêm ngoài", "#", [-92, -106.5, 26.4], "n"], ["Các xương đốt bàn chân II, III", "#", [-100.7, -120.5, 24.9], "n"], ["Nền đốt gần ngón I", "#", [-81.5, -177.3, 1.3], "x"]],
-  "nhin": {"n": [-96, -114.9, 26.2, -180, -68, 19.3], "x": [-80.3, -177.4, 1.8, -140, -18, 16]}
+  "lab": [["Xương hộp", "#", [-96, -107, 22.2], "n"], ["Xương chêm ngoài", "#", [-92, -106.5, 26.4], "n"], ["Các xương đốt bàn chân II, III", "#", [-100.7, -120.5, 24.9], "n"], ["Nền đốt gần ngón I", "#", [-81.5, -177.3, 1.3], "x"], ["Khớp đốt bàn - đốt ngón III, IV, V (đầu ngang)", "#", [-118.3, -149.3, 1.8], "n"]],
+  "nhin": {"n": [-105.2, -128.4, 16.7, -162, -68, 38.9], "x": [-80.3, -177.4, 1.8, -140, -18, 16]},
+  "dauCo": [["c46020", [-1.0, 0.0, 0.0, 116.5], 0, "n"]]
  },
  {
   "vs": "Gấp đốt gần ngón út, giữ bờ ngoài bàn chân.",
@@ -410,7 +412,7 @@
   "nhin": {"n": [-98.7, -132.6, 23.4, -78, 0, 42.9], "x": [-107.8, -174.7, 6.5, -82, 22, 28.2]}
  },
  {
-  "vs": "Kéo các ngón III, IV, V về phía ngón II.",
+  "vs": "Ngón II là <b>trục</b> của bàn chân nên không cần cơ khép. Ngón cái đã có cơ khép riêng. Còn lại ba ngón III, IV, V, mỗi ngón có một cơ bám ở <b>mặt trong</b> để kéo về phía ngón II.",
   "ls": "(!!) Ba cơ gan chân, bốn cơ mu chân.",
   "s": "Sách YHN 2022 tr. 155, 461; Slide Cơ chi dưới tr. 59",
   "cam": [-112, -144.5, 14.6, 180, -68, 45.2],
@@ -425,10 +427,11 @@
   "coHoi": ["c37745", "c37743", "c37741"],
   "moC": 0.96,
   "lab": [["Các cơ gian cốt gan chân", "#", [-115.5, -136.4, 7.7]]],
-  "hotSau": ["gcn"]
+  "hotSau": ["gcn"],
+  "cb": "Sách tr. 155 ghi khép các ngón II, IV, V. Slide ghi III, IV, V. Đáp án dùng III, IV, V vì ngón II là trục."
  },
  {
-  "vs": "Kéo các ngón III, IV, V về phía ngón II.",
+  "vs": "Ngón II là <b>trục</b> của bàn chân nên không cần cơ khép. Ngón cái đã có cơ khép riêng. Còn lại ba ngón III, IV, V, mỗi ngón có một cơ bám ở <b>mặt trong</b> để kéo về phía ngón II.",
   "ls": "(!!) Ba cơ gan chân, bốn cơ mu chân.",
   "s": "Sách YHN 2022 tr. 155, 461; Slide Cơ chi dưới tr. 59",
   "cam": [-112, -144.5, 14.6, 180, -68, 45.2],

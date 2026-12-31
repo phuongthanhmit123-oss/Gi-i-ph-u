@@ -34,7 +34,7 @@
    },
    {
     "q": "Kể bốn mốc mặt dưới từ ngoài vào trong và thứ bám.",
-    "a": "<button class=\"lk\" data-the=\"tx9\">Đường thang</button> và <button class=\"lk\" data-the=\"tx10\">củ nón</button>: dây chằng quạ đòn. <button class=\"lk\" data-the=\"tx11\">rãnh cơ dưới đòn</button>: cơ dưới đòn. <button class=\"lk\" data-the=\"tx12\">ấn dây chằng sườn đòn</button>: xương sườn I."
+    "a": "<button class=\"lk\" data-the=\"tx9\">Đường thang</button> và <button class=\"lk\" data-the=\"tx10\">củ nón</button>: dây chằng quạ đòn. <button class=\"lk\" data-the=\"tx11\">rãnh cơ dưới đòn</button>: cơ dưới đòn. <button class=\"lk\" data-the=\"tx12\">ấn dây chằng sườn đòn</button>: dây chằng sườn đòn, buộc xuống xương sườn I."
    },
    {
     "q": "Gãy ở trong củ nón thì mảnh ngoài đi đâu?",
@@ -189,14 +189,14 @@
    },
    {
     "q": "Ba hố trên mặt khớp để làm gì?",
-    "a": "<button class=\"lk\" data-the=\"tx93\">Hố vẹt</button>, <button class=\"lk\" data-the=\"tx92\">hố quay</button> nhận mỏm khi <b>gấp</b>; <button class=\"lk\" data-the=\"tx94\">hố khuỷu</button> khi <b>duỗi</b>."
+    "a": "<button class=\"lk\" data-the=\"tx93\">Hố vẹt</button>, <button class=\"lk\" data-the=\"tx92\">hố quay</button> nhận mỏm vẹt và bờ chỏm xương quay khi <b>gấp</b>; <button class=\"lk\" data-the=\"tx94\">hố khuỷu</button> nhận mỏm khuỷu khi <b>duỗi</b>."
    },
    {
     "v": "6. Neo cơ cẳng tay"
    },
    {
     "q": "Nhóm gấp và nhóm duỗi cổ tay cần neo ở đâu?",
-    "a": "Hai bên khuỷu, <b>trên</b> trục gập."
+    "a": "Hai mấu xương ở <b>hai bên khuỷu</b>, sát trục gập, nên cơ kéo cổ tay mà ít làm gập khuỷu. (†)"
    },
    {
     "q": "Hai mỏm và nhóm cơ của từng mỏm?",
@@ -337,7 +337,7 @@
    },
    {
     "q": "Kể hai hàng từ phía ngón cái.",
-    "a": "<button class=\"lk\" data-the=\"tx184\">Hàng trên xương cổ tay</button>: thuyền, nguyệt, tháp, đậu. <button class=\"lk\" data-the=\"tx185\">hàng dưới xương cổ tay</button>: thang, thê, cả, móc."
+    "a": "<button class=\"lk\" data-the=\"tx184\">Hàng gần xương cổ tay</button>: thuyền, nguyệt, tháp, đậu. <button class=\"lk\" data-the=\"tx185\">hàng xa xương cổ tay</button>: thang, thê, cả, móc."
    },
    {
     "q": "Xương nào hay gãy khi ngã chống tay?",
@@ -367,7 +367,7 @@
    },
    {
     "q": "Năm xương đốt bàn đánh số từ đâu, mỗi xương ba phần gì?",
-    "a": "Từ <b>ngón cái</b>. <button class=\"lk\" data-the=\"tx200\">nền xương đốt bàn</button>, <button class=\"lk\" data-the=\"tx201\">thân xương đốt bàn</button>, <button class=\"lk\" data-the=\"tx202\">chỏm xương đốt bàn</button>."
+    "a": "Từ <b>ngón cái</b>. <button class=\"lk\" data-the=\"tx200\">nền xương đốt bàn tay</button>, <button class=\"lk\" data-the=\"tx201\">thân xương đốt bàn tay</button>, <button class=\"lk\" data-the=\"tx202\">chỏm xương đốt bàn tay</button>."
    },
    {
     "q": "Chỗ u lên ở mu tay khi nắm tay là gì?",
@@ -382,7 +382,7 @@
    },
    {
     "q": "Khớp yên giữa xương nào với xương nào?",
-    "a": "<button class=\"lk\" data-the=\"tx191\">Xương thang</button> với xương đốt bàn I. Xương này không khớp với xương đốt bàn II."
+    "a": "<button class=\"lk\" data-the=\"tx191\">Xương thang</button> với xương đốt bàn I. Xương đốt bàn I không khớp với xương đốt bàn II nên ngón cái giạng xa được."
    },
    {
     "q": "Mất ngón cái thì mất gì?",
@@ -397,11 +397,11 @@
    },
    {
     "q": "Kể các đốt và tổng số.",
-    "a": "<button class=\"lk\" data-the=\"tx196\">Đốt ngón gần</button>, <button class=\"lk\" data-the=\"tx197\">đốt ngón giữa</button>, <button class=\"lk\" data-the=\"tx198\">đốt ngón xa</button>. Ngón cái không có đốt ngón giữa. Tổng <b>14</b>."
+    "a": "<button class=\"lk\" data-the=\"tx196\">Xương đốt ngón gần</button>, <button class=\"lk\" data-the=\"tx197\">xương đốt ngón giữa</button>, <button class=\"lk\" data-the=\"tx198\">xương đốt ngón xa</button>. Ngón cái không có đốt ngón giữa. Tổng <b>14</b>."
    },
    {
     "q": "Khớp giữa các đốt chỉ gấp duỗi nhờ đâu?",
-    "a": "<button class=\"lk\" data-the=\"tx205\">Chỏm đốt ngón</button> hình <b>ròng rọc</b>, <button class=\"lk\" data-the=\"tx203\">nền đốt ngón</button> có sống giữa."
+    "a": "<button class=\"lk\" data-the=\"tx205\">Chỏm xương đốt ngón tay</button> hình <b>ròng rọc</b>, <button class=\"lk\" data-the=\"tx203\">nền xương đốt ngón tay</button> có sống giữa."
    }
   ],
   "meo": [
@@ -453,8 +453,8 @@
     "v": "3. Bao khớp"
    },
    {
-    "q": "Bao chùng ở phía nào thì cử động được về phía đó?",
-    "a": "Chùng ở <b>hướng cử động</b>."
+    "q": "Để khớp cử động rộng thì bao khớp phải chùng hay căng?",
+    "a": "Phải <b>chùng</b>. Bao căng sẽ cản xương lại."
    },
    {
     "q": "Bao khớp vai bám đâu, bao khớp khuỷu yếu ở đâu?",
@@ -514,8 +514,8 @@
     "v": "1. Bàn tay chạm đất"
    },
    {
-    "q": "Lực vào xương nào của cổ tay trước?",
-    "a": "Phía ngón cái và giữa."
+    "q": "Khi chống tay, lực dồn vào phía nào của cổ tay?",
+    "a": "Dồn vào <b>phía ngón cái và phần giữa</b> cổ tay."
    },
    {
     "q": "Hai xương cổ tay nào khớp với xương quay để truyền lực?",
@@ -602,7 +602,7 @@
    }
   ],
   "meo": [
-   "Một cú ngã chống tay có thể gãy ở sáu chỗ trên cùng một đường: thuyền, đầu xa quay, trên lồi cầu, cổ phẫu thuật, khớp vai, xương đòn."
+   "Một cú ngã chống tay có thể gây tổn thương ở sáu chỗ trên cùng một đường: gãy xương thuyền, gãy đầu xa xương quay, gãy trên lồi cầu, gãy cổ phẫu thuật, trật khớp vai, gãy xương đòn."
   ]
  }
 ]

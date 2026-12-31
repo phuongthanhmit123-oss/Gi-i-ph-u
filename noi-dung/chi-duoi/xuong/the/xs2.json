@@ -197,7 +197,7 @@
   "ten": "Mặt sau xương gót",
   "loai": "hoi",
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
-  "a": "<p><b>Mặt sau xương gót</b></p><p>Mặt sau của khối gót. <b>Gân gót</b> bám ở phần dưới, giữa.</p>",
+  "a": "<p><b>Mặt sau xương gót</b></p><p>Mặt sau của khối gót. <b>Gân gót</b> bám ở phần giữa. Phần trên lót túi hoạt dịch, phần dưới áp vào mỡ gót. (†)</p>",
   "vs": "Gân gót cần tay đòn dài ra sau để nhấc cả người lên. (†)",
   "ls": "Đứt gân gót: bóp bắp chân mà bàn chân không gấp xuống (nghiệm pháp Thompson). (†)",
   "s": "Sách YHN 2022 tr. 151; Netter H. 515",
@@ -356,7 +356,8 @@
   "xuong": ["sen"],
   "rg": [["ban", "dk_gt", "d"]],
   "lab": [["Mặt khớp gót trước", "#", [-75.6, -80.2, 39.4]]],
-  "tenKhac": "Diện khớp gót trước"
+  "tenKhac": "Diện khớp gót trước",
+  "cb": "Sách tr. 76 viết mặt khớp gót trước khớp với mỏm đỡ xương sên. Nhưng tr. 77, 78 đặt mặt khớp sên giữa ở trên mỏm này. Thẻ theo cách thứ hai."
  },
  {
   "id": "x347",
@@ -413,7 +414,7 @@
   "ten": "Mặt khớp sên trước",
   "loai": "hoi",
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
-  "a": "<p><b>Mặt khớp sên trước</b></p><p><b>Nhỏ</b>, ở phần trong đầu trước xương gót, liền với mặt khớp sên giữa.</p>",
+  "a": "<p><b>Mặt khớp sên trước</b></p><p><b>Nhỏ</b>, ở phần trong đầu trước xương gót, ngay trước mặt khớp sên giữa. Hai mặt này thường <b>cách nhau bằng một vùng không tiếp khớp</b>, đôi khi liền nhau (†).</p>",
   "vs": "Nâng thêm chỏm sên ở phía trước. (†)",
   "ls": "Diện này nằm sát dây chằng gan chân gót thuyền, dây chằng đỡ chỏm sên. Dây chằng này giãn thì vòm sụp. (†)",
   "s": "sách giải phẫu khác tr. 264; Sách YHN 2022 tr. 77",
@@ -446,7 +447,7 @@
   "ten": "Ròng rọc mác",
   "loai": "hoi",
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
-  "a": "<p><b>Ròng rọc mác</b></p><p>Lồi nhẹ ở <b>mặt ngoài</b>. Gân cơ mác ngắn đi trên, gân cơ mác dài đi dưới.</p>",
+  "a": "<p><b>Ròng rọc mác</b></p><p>Lồi nhẹ ở <b>mặt ngoài</b> xương gót, sách còn gọi là củ gót. Gân cơ mác ngắn đi trên, gân cơ mác dài đi dưới.</p>",
   "vs": "Ngăn hai gân cơ mác để chúng không cọ vào nhau.",
   "ls": "Ròng rọc mác to có thể cọ gân cơ mác dài, gây đau mặt ngoài gót. (†)",
   "s": "sách giải phẫu khác tr. 264; Sách YHN 2022 tr. 78",
@@ -521,7 +522,8 @@
   "cam": [-86.6, -72.1, 18.8, 180, -75, 42],
   "xuong": ["got"],
   "rg": [["ban", "cugot", "d"]],
-  "lab": [["Củ xương gót", "#", [-86.6, -72.1, 18.8]]]
+  "lab": [["Củ xương gót", "#", [-86.6, -72.1, 18.8]]],
+  "cb": "Sách YHN dùng tên gần giống cho chỗ khác: tr. 78 gọi ròng rọc mác ở mặt ngoài là \"củ gót\", còn bảng cơ tr. 154 gọi ụ gót là \"củ xương gót\". Củ xương gót ở thẻ này lấy theo sách của trường Y khác."
  },
  {
   "id": "x357",
@@ -548,7 +550,7 @@
   "a": "<p><b>Mặt trên – ngoài phần trước xương gót</b></p><p>Vùng <b>trước trong mắt cá ngoài</b>. Cơ duỗi các ngón chân ngắn bám.</p>",
   "vs": "Cơ duỗi ngón ngắn cần điểm bám trên mu chân, trước mắt cá ngoài. (†)",
   "ls": "Bụng cơ này tạo khối mềm trước mắt cá ngoài, dễ nhầm với sưng do bong gân. (†)",
-  "s": "Slide Cơ chi dưới tr. 47",
+  "s": "Sách YHN 2022 tr. 152; Slide Cơ chi dưới tr. 47",
   "go": ["mat tren ngoai phan truoc xuong got"],
   "mau": "Mặt trên – ngoài phần trước xương gót",
   "cam": [-96.1, -67.2, 40.2, -50, 40, 45],

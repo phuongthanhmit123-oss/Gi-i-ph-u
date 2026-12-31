@@ -3,9 +3,9 @@
   "id": "cdv-tm",
   "ten": "Bốn cơ trên móng",
   "loai": "hoi",
-  "q": "Bốn cơ nằm giữa xương hàm dưới, mỏm trâm và xương móng. Kể tên, việc chung và thần kinh?",
+  "q": "Bốn cơ nối xương móng lên xương hàm dưới và nền sọ. Kể tên, việc chung và thần kinh?",
   "a": "<table><tr><th>Cơ</th><th>Thần kinh</th></tr><tr><td><b>Hai bụng</b>, bụng trước</td><td>V3 (thần kinh hàm móng)</td></tr><tr><td><b>Hai bụng</b>, bụng sau</td><td>VII</td></tr><tr><td><b>Trâm móng</b></td><td>VII</td></tr><tr><td><b>Hàm móng</b></td><td>V3 (thần kinh hàm móng)</td></tr><tr><td><b>Cằm móng</b></td><td>C1 đi nhờ XII</td></tr></table><p>Việc chung: <b>nâng xương móng</b> khi nuốt, và hạ hàm dưới khi móng đã được giữ yên.</p>",
-  "vs": "Xương móng không khớp với xương nào, treo hoàn toàn bằng cơ. Nhờ vậy nó nâng được cả thanh quản lên nấp dưới gốc lưỡi khi nuốt.",
+  "vs": "Xương móng không khớp với xương nào, chỉ được treo bằng các cơ và dây chằng trâm móng. Nhờ vậy nó nâng được cả thanh quản lên nấp dưới gốc lưỡi khi nuốt.",
   "ls": "(!!) Ba dây khác nhau trong một nhóm bốn cơ. Cách nhớ theo vị trí: phía trước V3, phía sau VII, sát đường giữa C1.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 26; LAB 5",
   "cam": [-28, -122, 1460, -65, -22, 52],
@@ -56,7 +56,7 @@
   "nhin": {"n": [-30.2, -118.9, 1471.3, -100, -58, 75], "x": [-11.2, -130.6, 1440.9, -42, 0, 16]}
  },
  {
-  "vs": "Khi nuốt, xương móng phải lên và lùi để đẩy thức ăn xuống hầu. Mỏm trâm nằm đúng phía trên và phía sau.",
+  "vs": "Lúc bắt đầu nuốt, xương móng đi lên và hơi lùi để gốc lưỡi đẩy thức ăn vào hầu. Mỏm trâm nằm phía trên và phía sau xương móng nên cơ kéo đúng hướng đó. Sau đó cơ cằm móng mới kéo xương móng ra trước. (†)",
   "ls": "(!!) Gân cơ hai bụng <b>xuyên qua</b> chỗ bám của cơ này.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 26; sách của trường Y khác tr. 475; LAB 5",
   "xuong": ["so", "than"],
@@ -73,7 +73,7 @@
   "cam": [-25.4, -111.2, 1465.9, -85, -15, 56]
  },
  {
-  "vs": "Khi nuốt, xương móng phải lên và lùi để đẩy thức ăn xuống hầu. Mỏm trâm nằm đúng phía trên và phía sau.",
+  "vs": "Lúc bắt đầu nuốt, xương móng đi lên và hơi lùi để gốc lưỡi đẩy thức ăn vào hầu. Mỏm trâm nằm phía trên và phía sau xương móng nên cơ kéo đúng hướng đó. Sau đó cơ cằm móng mới kéo xương móng ra trước. (†)",
   "ls": "(!!) Gân cơ hai bụng <b>xuyên qua</b> chỗ bám của cơ này.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 26; sách của trường Y khác tr. 475; LAB 5",
   "xuong": ["so", "than"],
@@ -130,13 +130,13 @@
  {
   "vs": "Kéo móng ra trước thì hầu mở rộng để đón thức ăn. Cơ nằm sát đường giữa, ngay trên cơ hàm móng.",
   "ls": "(!!) Thần kinh là <b>C1 đi nhờ XII</b>, không phải XII thật. Giống cơ giáp móng.",
-  "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 26; sách của trường Y khác tr. 475; LAB 5",
+  "s": "Sách YHN 2022 tr. 115, 163; Slide Cơ đầu mặt cổ tr. 24, 26; sách của trường Y khác tr. 475; LAB 5",
   "xuong": ["so"],
   "id": "cd36a",
   "ten": "Cơ cằm móng",
   "loai": "hoi",
   "q": "Cơ đang sáng tên là gì? Co lại thì làm động tác gì, và do thần kinh nào chi phối?",
-  "a": "<p><b>Cơ cằm móng</b></p><ul><li>Động tác: <b>kéo xương móng ra trước và lên trên</b></li><li>Thần kinh: <b>nhánh của C1, đi nhờ thần kinh hạ thiệt (XII)</b></li></ul>",
+  "a": "<p><b>Cơ cằm móng</b></p><ul><li>Động tác: <b>kéo xương móng ra trước và lên trên. Khi xương móng được giữ yên thì giúp hạ xương hàm dưới</b></li><li>Thần kinh: <b>nhánh của C1, đi nhờ thần kinh hạ thiệt (XII)</b></li></ul>",
   "go": ["cam mong", "c1"],
   "mau": "Cơ cằm móng; Kéo xương móng ra trước và lên trên; Nhánh của C1, đi nhờ thần kinh hạ thiệt (XII)",
   "coHoi": ["h_cm"],

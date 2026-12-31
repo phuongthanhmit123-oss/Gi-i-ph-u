@@ -74,7 +74,7 @@
   "nhin": {"n": [-95.9, -110.3, 859.8, -42, 0, 25.5], "x": [-84.2, -104.8, 396.9, -10, 0, 53.1]}
  },
  {
-  "vs": "Là đầu lớn của cơ tứ đầu, cho lực duỗi gối chính ở phía ngoài. Mất cơ tứ đầu thì gối <b>khuỵu xuống khi đi</b>.",
+  "vs": "Duỗi gối cần lực lớn khi đứng dậy và leo dốc. Đây là đầu to nhất của cơ tứ đầu, bám dài dọc mép ngoài đường ráp nên kéo rất khỏe. (†) Mất cơ tứ đầu thì gối <b>khuỵu xuống khi đi</b>.",
   "ls": "Là chỗ tiêm bắp ở đùi cho trẻ nhỏ: giữa mặt ngoài đùi. (†)",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 16",
   "cam": [-119, -101.4, 579.7, -60, 0, 294.7],
@@ -92,7 +92,7 @@
   "hotSau": ["dui"]
  },
  {
-  "vs": "Là đầu lớn của cơ tứ đầu, cho lực duỗi gối chính ở phía ngoài. Mất cơ tứ đầu thì gối <b>khuỵu xuống khi đi</b>.",
+  "vs": "Duỗi gối cần lực lớn khi đứng dậy và leo dốc. Đây là đầu to nhất của cơ tứ đầu, bám dài dọc mép ngoài đường ráp nên kéo rất khỏe. (†) Mất cơ tứ đầu thì gối <b>khuỵu xuống khi đi</b>.",
   "ls": "Là chỗ tiêm bắp ở đùi cho trẻ nhỏ: giữa mặt ngoài đùi. (†)",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 16",
   "cam": [-119, -101.4, 579.7, -60, 0, 294.7],
@@ -201,7 +201,8 @@
   "mauCo": {"c22322": "#e0a43a"},
   "moC": 0.96,
   "hotSau": ["dui", "dui_l2", "dui_l4", "r_l1", "r_l2", "r_l3", "r_l4"],
-  "lab": [["Cơ thắt lưng lớn", "@c22342", [-48, -115, 960]], ["Cơ chậu", "@c22322", [-100, -95, 900]]]
+  "lab": [["Cơ thắt lưng lớn", "@c22342", [-48, -115, 960]], ["Cơ chậu", "@c22322", [-100, -95, 900]]],
+  "cb": "Sách tr. 144 nói gộp các cơ nhóm trước do thần kinh đùi. Sách tr. 455 ghi cơ thắt lưng lớn nhận <b>nhánh trực tiếp từ đám rối thắt lưng</b>; cơ chậu nhận cả nhánh này lẫn nhánh của thần kinh đùi (tr. 456)."
  },
  {
   "vs": "Nhấc chân để bước và ngồi dậy từ tư thế nằm đều cần gập đùi vào thân. Cơ phải đi từ cột sống qua trước khớp hông tới mấu chuyển bé. Mất nó thì <b>không nhấc được đùi</b>.",

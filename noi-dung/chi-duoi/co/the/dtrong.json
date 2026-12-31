@@ -1,6 +1,6 @@
 [
  {
-  "vs": "Nằm chỗ chuyển tiếp giữa ngăn trước và ngăn trong, nên vừa khép vừa gấp đùi.",
+  "vs": "Cơ đi từ xương mu ra phần trên xương đùi, vừa ở phía trong vừa ở phía trước khớp hông. Ở phía trong thì kéo đùi <b>khép</b> lại, ở phía trước thì kéo đùi <b>gấp</b> lên.",
   "ls": "(!!) <b>Ngoại lệ</b>: nằm ở nhóm trong nhưng do <b>thần kinh đùi</b>.",
   "s": "Sách YHN 2022 tr. 144-145; Slide Cơ chi dưới tr. 17",
   "cam": [-56.2, -122.8, 760.3, 15, 3, 84.3],
@@ -18,7 +18,7 @@
   "hotSau": ["dui", "vd_luoc"]
  },
  {
-  "vs": "Nằm chỗ chuyển tiếp giữa ngăn trước và ngăn trong, nên vừa khép vừa gấp đùi.",
+  "vs": "Cơ đi từ xương mu ra phần trên xương đùi, vừa ở phía trong vừa ở phía trước khớp hông. Ở phía trong thì kéo đùi <b>khép</b> lại, ở phía trước thì kéo đùi <b>gấp</b> lên.",
   "ls": "(!!) <b>Ngoại lệ</b>: nằm ở nhóm trong nhưng do <b>thần kinh đùi</b>.",
   "s": "Sách YHN 2022 tr. 144-145; Slide Cơ chi dưới tr. 17",
   "cam": [-56.2, -122.8, 760.3, 15, 3, 84.3],
@@ -74,7 +74,7 @@
   "nhin": {"n": [-15.1, -148.5, 803.4, 20, -22, 16], "x": [-90.1, -80.4, 591.8, 158, 0, 46.8]}
  },
  {
-  "vs": "Ngắn, nằm sâu, kéo gần khớp hông để khép đùi.",
+  "vs": "Cơ đi từ xương mu tới phần <b>trên</b> xương đùi nên ngắn, nằm sâu sau cơ khép dài. Co lại thì kéo đùi về đường giữa.",
   "ls": "(!!) Hai nhánh của thần kinh bịt <b>kẹp cơ này ở giữa</b>.",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 19",
   "cam": [-57.7, -112.4, 716.4, 15, 0, 113.6],
@@ -92,7 +92,7 @@
   "hotSau": ["bit"]
  },
  {
-  "vs": "Ngắn, nằm sâu, kéo gần khớp hông để khép đùi.",
+  "vs": "Cơ đi từ xương mu tới phần <b>trên</b> xương đùi nên ngắn, nằm sâu sau cơ khép dài. Co lại thì kéo đùi về đường giữa.",
   "ls": "(!!) Hai nhánh của thần kinh bịt <b>kẹp cơ này ở giữa</b>.",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 19",
   "cam": [-57.7, -112.4, 716.4, 15, 0, 113.6],
@@ -112,7 +112,7 @@
  },
  {
   "vs": "Phần từ ngành ngồi mu chạy ngang để khép. Phần từ ụ ngồi chạy dọc như cơ đùi sau để duỗi. Hai việc nên có hai dây.",
-  "ls": "(!!) <b>Hai thần kinh</b>: bịt và ngồi. Vòng gân cơ khép là chỗ động mạch đùi đổi tên thành động mạch khoeo.",
+  "ls": "(!!) <b>Hai thần kinh</b>: bịt và ngồi. <b>Lỗ gân cơ khép</b> là chỗ động mạch đùi đổi tên thành động mạch khoeo.",
   "s": "Sách YHN 2022 tr. 145, 456, 460; Slide Cơ chi dưới tr. 20",
   "cam": [-60.2, -93.9, 612.3, 165, 0, 236.5],
   "xuong": ["chau", "cung", "dui"],
@@ -130,7 +130,7 @@
  },
  {
   "vs": "Phần từ ngành ngồi mu chạy ngang để khép. Phần từ ụ ngồi chạy dọc như cơ đùi sau để duỗi. Hai việc nên có hai dây.",
-  "ls": "(!!) <b>Hai thần kinh</b>: bịt và ngồi. Vòng gân cơ khép là chỗ động mạch đùi đổi tên thành động mạch khoeo.",
+  "ls": "(!!) <b>Hai thần kinh</b>: bịt và ngồi. <b>Lỗ gân cơ khép</b> là chỗ động mạch đùi đổi tên thành động mạch khoeo.",
   "s": "Sách YHN 2022 tr. 145, 456, 460; Slide Cơ chi dưới tr. 20",
   "cam": [-60.2, -93.9, 612.3, 165, 0, 236.5],
   "xuong": ["chau", "cung", "dui"],
@@ -144,7 +144,7 @@
   "rg": [["chau", "n_kl", "n"], ["dui", "b_kl", "x"]],
   "coSau": ["c22459", "c43886"],
   "moC": 0.3,
-  "lab": [["Ngành dưới xương mu", "#", [-37.4, -75.4, 763.4], "n"], ["Đường ráp tới củ cơ khép", "#", [-102.2, -82.2, 647.6], "x"]],
+  "lab": [["Ngành dưới xương mu, ngành xương ngồi và ụ ngồi", "#", [-37.4, -75.4, 763.4], "n"], ["Đường ráp tới củ cơ khép", "#", [-102.2, -82.2, 647.6], "x"]],
   "nhin": {"n": [-40.1, -78.5, 763.7, -38, -40, 33.2], "x": [-80.1, -74.5, 599.1, -177, 18, 166.8]}
  },
  {

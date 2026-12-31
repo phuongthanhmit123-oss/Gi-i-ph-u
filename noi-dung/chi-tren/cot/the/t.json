@@ -73,7 +73,7 @@
  },
  {
   "vs": "Cầm nắm làm da gan tay bị xô lệch. Cơ kéo căng cân gan tay để da bám chắc. Việc này không nặng nên cơ nhỏ, có người không có.",
-  "ls": "Chụm ngón cái với ngón út rồi gấp cổ tay thì gân nổi rõ nhất. Khoảng một phần bảy số người thiếu cơ này, nên gân hay được lấy để <b>ghép gân</b>. (†)",
+  "ls": "Chụm ngón cái với ngón út rồi gấp cổ tay thì gân nổi rõ nhất. Một số người không có cơ này mà bàn tay vẫn khỏe (người châu Á ít gặp hơn người da trắng), nên gân hay được lấy để <b>ghép gân</b>. (†)",
   "s": "Sách YHN 2022 tr. 134–135; Slide Cơ cẳng tay – bàn tay tr. 14–15; sách của trường Y khác tr. 113; LAB 5",
   "xuong": ["ctay", "quay", "tru", "tay"],
   "id": "ct28a",
@@ -93,7 +93,7 @@
  },
  {
   "vs": "Cầm nắm làm da gan tay bị xô lệch. Cơ kéo căng cân gan tay để da bám chắc. Việc này không nặng nên cơ nhỏ, có người không có.",
-  "ls": "Chụm ngón cái với ngón út rồi gấp cổ tay thì gân nổi rõ nhất. Khoảng một phần bảy số người thiếu cơ này, nên gân hay được lấy để <b>ghép gân</b>. (†)",
+  "ls": "Chụm ngón cái với ngón út rồi gấp cổ tay thì gân nổi rõ nhất. Một số người không có cơ này mà bàn tay vẫn khỏe (người châu Á ít gặp hơn người da trắng), nên gân hay được lấy để <b>ghép gân</b>. (†)",
   "s": "Sách YHN 2022 tr. 134–135; Slide Cơ cẳng tay – bàn tay tr. 14–15; sách của trường Y khác tr. 113; LAB 5",
   "xuong": ["ctay", "quay", "tru", "tay"],
   "id": "ct28b",
@@ -112,10 +112,10 @@
   "mo": {"t_hamgap": 0.9},
   "mauCo": {"t_hamgap": "#2f7de8"},
   "nhin": {"n": [-182.2, -66.1, 1056, 38, -18, 16], "x": [-259.4, -139.7, 770.5, 0, 8, 48.9]},
-  "dauCo": [["t_gtd", [0, 0, -1, -798], 0, "x"]]
+  "dauCo": [["t_gtd", [0.0, 0.0, -1.0, -798.0], 0, "x"]]
  },
  {
-  "vs": "Bổ củi, đóng đinh cần gấp cổ tay kèm nghiêng về phía xương trụ. Cơ nằm trong cùng của lớp nông nên kéo được hướng này.",
+  "vs": "Bổ củi, đóng đinh cần gấp cổ tay kèm nghiêng về phía xương trụ. Cơ nằm ở <b>phía trong nhất</b> của lớp nông, dọc theo xương trụ, nên kéo được bàn tay về hướng này.",
   "ls": "Do <b>thần kinh trụ</b>, khác ba cơ cùng lớp. Dây trụ chui giữa hai đầu cơ ở khuỷu nên có thể bị ép tại đó. (!!) (†)",
   "s": "Sách YHN 2022 tr. 134–135; Slide Cơ cẳng tay – bàn tay tr. 16–17; sách của trường Y khác tr. 113–114; LAB 5",
   "xuong": ["ctay", "quay", "tru", "tay"],
@@ -132,7 +132,7 @@
   "cam": [-212.8, -88.3, 916, 35, 3, 186.8]
  },
  {
-  "vs": "Bổ củi, đóng đinh cần gấp cổ tay kèm nghiêng về phía xương trụ. Cơ nằm trong cùng của lớp nông nên kéo được hướng này.",
+  "vs": "Bổ củi, đóng đinh cần gấp cổ tay kèm nghiêng về phía xương trụ. Cơ nằm ở <b>phía trong nhất</b> của lớp nông, dọc theo xương trụ, nên kéo được bàn tay về hướng này.",
   "ls": "Do <b>thần kinh trụ</b>, khác ba cơ cùng lớp. Dây trụ chui giữa hai đầu cơ ở khuỷu nên có thể bị ép tại đó. (!!) (†)",
   "s": "Sách YHN 2022 tr. 134–135; Slide Cơ cẳng tay – bàn tay tr. 16–17; sách của trường Y khác tr. 113–114; LAB 5",
   "xuong": ["ctay", "quay", "tru", "tay"],
@@ -270,8 +270,8 @@
  },
  {
   "vs": "Sấp nhẹ nhàng khi viết, gõ phím cần một cơ ngắn nối ngang hai xương ngay gần cổ tay. Cơ vừa sấp vừa giữ hai đầu xa không tách nhau.",
-  "ls": "Do nhánh <b>gian cốt trước</b> của thần kinh giữa, dây này đi sau hết và tận ở đây. (†)",
-  "s": "Sách YHN 2022 tr. 134, 136; Slide Cơ cẳng tay – bàn tay tr. 24–25; sách của trường Y khác tr. 118; LAB 5",
+  "ls": "Cơ do <b>thần kinh gian cốt trước</b> chi phối. Đây là một nhánh của thần kinh giữa, chạy xuống ở trước màng gian cốt. Nhánh này còn cho cơ gấp ngón cái dài và phần ngoài cơ gấp các ngón tay sâu.",
+  "s": "Sách YHN 2022 tr. 134, 136, 447; Slide Cơ cẳng tay – bàn tay tr. 24–25; sách của trường Y khác tr. 118; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct33a",
   "ten": "Cơ sấp vuông",
@@ -287,8 +287,8 @@
  },
  {
   "vs": "Sấp nhẹ nhàng khi viết, gõ phím cần một cơ ngắn nối ngang hai xương ngay gần cổ tay. Cơ vừa sấp vừa giữ hai đầu xa không tách nhau.",
-  "ls": "Do nhánh <b>gian cốt trước</b> của thần kinh giữa, dây này đi sau hết và tận ở đây. (†)",
-  "s": "Sách YHN 2022 tr. 134, 136; Slide Cơ cẳng tay – bàn tay tr. 24–25; sách của trường Y khác tr. 118; LAB 5",
+  "ls": "Cơ do <b>thần kinh gian cốt trước</b> chi phối. Đây là một nhánh của thần kinh giữa, chạy xuống ở trước màng gian cốt. Nhánh này còn cho cơ gấp ngón cái dài và phần ngoài cơ gấp các ngón tay sâu.",
+  "s": "Sách YHN 2022 tr. 134, 136, 447; Slide Cơ cẳng tay – bàn tay tr. 24–25; sách của trường Y khác tr. 118; LAB 5",
   "xuong": ["tay", "quay", "tru"],
   "id": "ct33b",
   "ten": "Cơ sấp vuông: bám ở đâu",

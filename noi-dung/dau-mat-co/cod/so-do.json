@@ -30,7 +30,7 @@
    },
    {
     "q": "Vì sao cần hai bụng cơ?",
-    "a": "Bụng trước kéo ra trước, bụng sau kéo trả lại."
+    "a": "<b>Bụng trán</b> kéo da đầu ra trước, <b>bụng chẩm</b> kéo trả lại phía sau."
    },
    {
     "q": "Hai bụng nối nhau bằng gì?",
@@ -144,7 +144,7 @@
     "a": "<b>Sợi sau</b> cơ thái dương và <b>phần sâu</b> cơ cắn."
    },
    {
-    "q": "Teo cơ này nhìn thấy ở đâu?",
+    "q": "Teo cơ thái dương nhìn thấy ở đâu?",
     "a": "<b>Hõm thái dương</b> lõm xuống (†)."
    },
    {
@@ -155,7 +155,7 @@
     "a": "Răng hàm <b>trượt lên nhau</b> mới nghiền nát được."
    },
    {
-    "q": "Một bên nào co thì cằm đi về đâu?",
+    "q": "Cơ nào co một bên thì hàm xoay, và cằm đi về đâu?",
     "a": "<button class=\"lk\" data-the=\"cdv-nghien\">Chân bướm trong và ngoài một bên</button>, cằm sang <b>bên đối diện</b>."
    },
    {
@@ -198,7 +198,7 @@
    },
    {
     "q": "Vì sao cơ này do VII?",
-    "a": "Bám vào <b>da</b>, nằm trong mạc nông, giống cơ mặt (†)."
+    "a": "Cùng <b>nguồn gốc phôi</b> với cơ mặt (cung mang 2), nên cũng nằm trong mạc nông và bám da (†)."
    },
    {
     "q": "Cơ nào, bám tận đâu?",
@@ -319,7 +319,7 @@
    },
    {
     "q": "Các bờ là gì?",
-    "a": "<button class=\"lk\" data-the=\"cdv-tgdc\">Hai bụng trước</button> và <b>thân xương móng</b>."
+    "a": "<button class=\"lk\" data-the=\"cdv-tgdc\">Bụng trước cơ hai bụng ở hai bên</button> và <b>thân xương móng</b>."
    },
    {
     "q": "Chứa gì?",
@@ -361,7 +361,7 @@
    }
   ],
   "meo": [
-   "(!!) Hai cơ chia tam giác cổ trước: hai bụng và bụng trên vai móng."
+   "(!!) Hai cơ chia tam giác cổ trước: cơ hai bụng và bụng trên cơ vai móng."
   ]
  },
  {

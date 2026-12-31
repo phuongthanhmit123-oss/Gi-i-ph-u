@@ -27,9 +27,9 @@
   "ten": "Cơ bán gân: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ bán gân</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>ụ ngồi</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt trong đầu gần xương chày, sau chỗ bám của cơ thon và cơ may</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ duỗi đùi, gấp cẳng chân; cùng cơ bán màng xoay xương chày vào trong.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>ụ ngồi</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt trong đầu trên xương chày, sau chỗ bám của cơ thon và cơ may</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ duỗi đùi, gấp cẳng chân; cùng cơ bán màng xoay xương chày vào trong.</p>",
   "go": ["co may", "co thon", "u ngoi"],
-  "mau": "nguyên ủy ụ ngồi; bám tận mặt trong đầu gần xương chày, sau chỗ bám của cơ thon và cơ may",
+  "mau": "nguyên ủy ụ ngồi; bám tận mặt trong đầu trên xương chày, sau chỗ bám của cơ thon và cơ may",
   "rg": [["chau", "n_bg", "n"], ["chay", "b_bg", "x"]],
   "coSau": ["c22358"],
   "moC": 0.3,
@@ -74,8 +74,8 @@
   "nhin": {"n": [-64.8, -46.8, 795.7, -140, 0, 22.4], "x": [-48.9, -52.8, 387, 122, -40, 24.4]}
  },
  {
-  "vs": "Bám ở chỏm mác phía ngoài nên khi gối gấp, cơ kéo cẳng chân xoay ngoài. Mất nó thì cẳng chân lệch vào trong khi gấp.",
-  "ls": "Slide ghi đầu dài “gấp đùi”. Sách ghi <b>duỗi đùi</b>, đúng với chỗ bám ụ ngồi. Gân cơ này dẫn tới thần kinh mác chung.",
+  "vs": "Bám ở chỏm mác phía ngoài nên khi gối gấp, cơ kéo cẳng chân xoay ngoài. Mất nó thì khi gấp gối, cẳng chân dễ bị cơ bán gân và cơ bán màng kéo xoay vào trong. (†)",
+  "ls": "Gân cơ này là mốc tìm <b>thần kinh mác chung</b>: thần kinh chạy dọc bờ trong gân xuống chỏm xương mác.",
   "s": "Sách YHN 2022 tr. 146, 460; Slide Cơ chi dưới tr. 27",
   "cam": [-87, -54, 575.1, 190, 0, 273.6],
   "xuong": ["chau", "cung", "dui", "chay", "mac", "bche"],
@@ -93,8 +93,8 @@
   "cb": "Slide và ghi chú viết đầu dài <b>gấp đùi</b>. Sách tr. 146: đầu dài <b>duỗi đùi</b>, vì cơ bám ụ ngồi ở sau khớp hông."
  },
  {
-  "vs": "Bám ở chỏm mác phía ngoài nên khi gối gấp, cơ kéo cẳng chân xoay ngoài. Mất nó thì cẳng chân lệch vào trong khi gấp.",
-  "ls": "Slide ghi đầu dài “gấp đùi”. Sách ghi <b>duỗi đùi</b>, đúng với chỗ bám ụ ngồi. Gân cơ này dẫn tới thần kinh mác chung.",
+  "vs": "Bám ở chỏm mác phía ngoài nên khi gối gấp, cơ kéo cẳng chân xoay ngoài. Mất nó thì khi gấp gối, cẳng chân dễ bị cơ bán gân và cơ bán màng kéo xoay vào trong. (†)",
+  "ls": "Gân cơ này là mốc tìm <b>thần kinh mác chung</b>: thần kinh chạy dọc bờ trong gân xuống chỏm xương mác.",
   "s": "Sách YHN 2022 tr. 146, 460; Slide Cơ chi dưới tr. 27",
   "cam": [-87, -54, 575.1, 190, 0, 273.6],
   "xuong": ["chau", "cung", "dui", "chay", "mac", "bche"],
@@ -102,13 +102,14 @@
   "ten": "Cơ nhị đầu đùi: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ nhị đầu đùi</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu dài: ụ ngồi. Đầu ngắn: mép ngoài đường ráp và đường trên lồi cầu ngoài</b></li><li><i class=\"bt\"></i>Bám tận: <b>chỏm xương mác</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ đầu dài duỗi đùi; cả hai đầu gấp và xoay ngoài cẳng chân.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu dài: ụ ngồi. Đầu ngắn: mép ngoài đường ráp và đường trên lồi cầu ngoài</b></li><li><i class=\"bt\"></i>Bám tận: <b>chỏm xương mác</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên đầu dài duỗi đùi, còn cả hai đầu cùng gấp và xoay ngoài cẳng chân.</p>",
   "go": ["chom", "mao tren loi cau ngoai", "mep ngoai duong rap", "u ngoi"],
   "mau": "nguyên ủy đầu dài: ụ ngồi. Đầu ngắn: mép ngoài đường ráp và đường trên lồi cầu ngoài; bám tận chỏm xương mác",
   "rg": [["chau", "n_bg", "n"], ["dui", "n_nd", "n"], ["mac", "b_nd", "x"]],
   "coSau": ["c45888", "c45891"],
   "moC": 0.3,
   "lab": [["Ụ ngồi", "#", [-54.8, -45.7, 795.9], "n"], ["Chỏm xương mác", "#", [-122.2, -54.7, 384], "x"], ["Đầu ngắn: mép ngoài đường ráp", "#", [-97.2, -81, 586.2], "n"]],
-  "nhin": {"n": [-77.9, -62.9, 667, -170, 0, 158.7], "x": [-121.4, -54.9, 383.3, -100, 22, 16]}
+  "nhin": {"n": [-77.9, -62.9, 667, -170, 0, 158.7], "x": [-121.4, -54.9, 383.3, -100, 22, 16]},
+  "cb": "Slide và ghi chú viết đầu dài <b>gấp đùi</b>. Sách tr. 146: đầu dài <b>duỗi đùi</b>, vì cơ bám ụ ngồi ở sau khớp hông."
  }
 ]

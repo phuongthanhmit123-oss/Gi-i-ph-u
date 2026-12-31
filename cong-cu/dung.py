@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Gộp nội dung và mô hình thành trang chạy được trong thư mục dist/.
 Chạy: python3 cong-cu/dung.py     Xem thử: python3 -m http.server -d dist 8000"""
-import json, pathlib, shutil
+import json, pathlib, shutil, subprocess, sys
 KHO = pathlib.Path(__file__).resolve().parent.parent
 def doc(p): return json.loads(p.read_text(encoding='utf-8'))
 def gop(goc=KHO / 'noi-dung'):
@@ -21,6 +21,8 @@ if __name__ == '__main__':
     if out.exists(): shutil.rmtree(out)
     shutil.copytree(KHO / 'web', out)
     (out / 'noi-dung.json').write_text(json.dumps(D, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    # liên kết chéo giữa các thẻ sinh tự động, không ghi trong noi-dung/
+    subprocess.run([sys.executable, KHO / 'cong-cu/lien_ket.py', out / 'noi-dung.json'], check=True)
     (out / '.nojekyll').touch()
     n = sum(len(D[p['k']]['the']) for v in D['phan'] for p in v['ds'])
     print(f'Đã dựng dist/: {n} thẻ, {len(D["sodo"])} sơ đồ')

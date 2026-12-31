@@ -18,8 +18,8 @@
     "a": "Một động tác cần <b>nhiều rễ</b>; hỏng một rễ thì cơ chỉ <b>yếu</b> chứ không liệt hẳn (†)"
    },
    {
-    "q": "Đám rối nằm ở đâu, do những rễ nào? Ngành sau và ngành trước cho dây nào?",
-    "a": "Trong <b>cơ thắt lưng lớn</b>. <button class=\"lk\" data-the=\"drtl\">đám rối thắt lưng</button>: TL1-3 và phần lớn TL4, thêm một nhánh từ N12. Ngành <b>sau</b>: chậu hạ vị, chậu bẹn, bì đùi ngoài, đùi. Ngành <b>trước</b>: sinh dục đùi, bịt"
+    "q": "Đám rối nằm ở đâu, do những rễ nào? Các rễ chia ra những dây nào?",
+    "a": "Trong <b>cơ thắt lưng lớn</b>. <button class=\"lk\" data-the=\"drtl\">đám rối thắt lưng</button>: TL1-3 và phần lớn TL4, thêm một nhánh từ N12. <b>TL1</b>: chậu hạ vị, chậu bẹn, góp với TL2 thành sinh dục đùi. TL2-4, nhánh <b>sau</b>: bì đùi ngoài, đùi; nhánh <b>trước</b>: bịt"
    },
    {
     "q": "Áp-xe hay khối u ở cơ thắt lưng chậu dọa dây nào?",
@@ -75,7 +75,7 @@
    },
    {
     "q": "Muốn vào ngăn trong đùi thì dây đi lối nào?",
-    "a": "Lối ngắn nhất: thành bên chậu hông → <b>lỗ bịt</b>"
+    "a": "Lối ngắn nhất: đi dọc thành bên chậu hông rồi qua <b>lỗ bịt</b>"
    },
    {
     "q": "Dây nào? Hai nhánh kẹp cơ nào, cho cơ gì?",
@@ -87,7 +87,7 @@
    }
   ],
   "meo": [
-   "Ba dây ra ở ba phía cơ thắt lưng lớn: bờ NGOÀI (chậu hạ vị, chậu bẹn, bì đùi ngoài, đùi), mặt TRƯỚC (sinh dục đùi), bờ TRONG (bịt)."
+   "Sáu dây ra ở ba phía cơ thắt lưng lớn: bờ NGOÀI (chậu hạ vị, chậu bẹn, bì đùi ngoài, đùi), mặt TRƯỚC (sinh dục đùi), bờ TRONG (bịt)."
   ]
  },
  {
@@ -322,7 +322,7 @@
    },
    {
     "q": "Dây nào, vòng ở đâu, chia thành gì?",
-    "a": "<button class=\"lk\" data-the=\"mc\">TK mác chung</button> vòng <b>cổ xương mác</b> → mác nông, mác sâu"
+    "a": "<button class=\"lk\" data-the=\"mc\">TK mác chung</button> vòng <b>cổ xương mác</b>, rồi chia thành mác nông và mác sâu"
    },
    {
     "q": "Bó bột chặt gây gì, phản xạ gân gót thế nào?",
@@ -337,7 +337,7 @@
    },
    {
     "q": "Cơ và da của từng dây?",
-    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>: chày trước, duỗi ngón dài, mác ba, duỗi ngón ngắn; da <b>kẽ ngón I-II</b>. <button class=\"lk\" data-the=\"mn\">TK mác nông</button>: mác dài, mác ngắn; da <b>gần hết mu chân</b>"
+    "a": "<button class=\"lk\" data-the=\"ms\">TK mác sâu</button>: chày trước, duỗi các ngón chân dài, duỗi ngón cái dài, mác ba, duỗi các ngón chân ngắn; da <b>kẽ ngón I-II</b>. <button class=\"lk\" data-the=\"mn\">TK mác nông</button>: mác dài, mác ngắn; da <b>gần hết mu chân</b>"
    },
    {
     "q": "Tê riêng kẽ ngón I-II thì hỏng dây nào?",
@@ -451,7 +451,7 @@
    },
    {
     "q": "Hay bị ở đâu?",
-    "a": "Hố khoeo hoặc <b>ống cổ chân</b> (†)"
+    "a": "<b>Hố khoeo</b> hoặc phần trên cẳng chân sau (†)"
    },
    {
     "v": "KHÔNG KIỄNG GÓT, tê gan chân"

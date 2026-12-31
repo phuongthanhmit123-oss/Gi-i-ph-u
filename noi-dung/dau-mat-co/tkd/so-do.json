@@ -1,0 +1,460 @@
+[
+ {
+  "id": "nd1",
+  "t": "Mười hai dây thần kinh sọ",
+  "s": "Mỗi giác quan và mỗi động tác của đầu có dây riêng",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Thu tin từ giác quan"
+   },
+   {
+    "q": "Ba dây nào chỉ có cảm giác?",
+    "a": "<button class=\"lk\" data-the=\"tkd-i\">I</button>, <button class=\"lk\" data-the=\"tkd-ii\">II</button>, <button class=\"lk\" data-the=\"tkd-viii\">VIII</button>."
+   },
+   {
+    "q": "Vì sao dây I phải chui qua xương có nhiều lỗ?",
+    "a": "Mùi chỉ bắt được ở trần ổ mũi, não nằm ngay trên, nên sợi chui thẳng qua <b>mảnh sàng</b>."
+   },
+   {
+    "q": "U tuyến yên lớn lên đè vào đâu?",
+    "a": "<button class=\"lk\" data-the=\"tkd-giaothoa\">Giao thoa thị giác</button>, mất phía thái dương của hai mắt (†)."
+   },
+   {
+    "v": "2. Đưa mắt nhìn"
+   },
+   {
+    "q": "Dây nào cho cơ nào?",
+    "a": "VI: <b>thẳng ngoài</b>. IV: <b>chéo trên</b>. III: <button class=\"lk\" data-the=\"tkd-comat\">các cơ còn lại và nâng mí</button>."
+   },
+   {
+    "q": "Các dây cho cơ mắt cùng đi qua hai nơi nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-hang\">Xoang hang</button> rồi <b>khe ổ mắt trên</b>."
+   },
+   {
+    "q": "Sụp mí, đồng tử giãn là hỏng dây nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-iii\">Dây III</button> (†)."
+   },
+   {
+    "v": "3. Nhai, biểu lộ nét mặt"
+   },
+   {
+    "q": "Dây nào nhai, dây nào cười?",
+    "a": "Nhai là <button class=\"lk\" data-the=\"tkd-conhai\">V3</button>, cười là <button class=\"lk\" data-the=\"tkd-vii5\">VII</button>."
+   },
+   {
+    "q": "Vì sao mặt có hai dây?",
+    "a": "V lo <b>cảm giác</b> cả mặt và nhai, VII lo <b>cơ nét mặt</b>."
+   },
+   {
+    "q": "Liệt nửa mặt mà trán vẫn nhăn được là hỏng ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"tkd-lietmat\">Ở não</button>, bên đối diện."
+   },
+   {
+    "v": "4. Nói, nuốt, cử động lưỡi và vai"
+   },
+   {
+    "q": "Ba dây nào qua lỗ tĩnh mạch cảnh?",
+    "a": "<button class=\"lk\" data-the=\"tkd-lotmc\">IX, X, XI</button>."
+   },
+   {
+    "q": "Dây nào cho cơ lưỡi, ra lỗ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-xii\">XII</button>, qua <b>ống thần kinh hạ thiệt</b>."
+   },
+   {
+    "q": "Thè lưỡi lệch về bên nào?",
+    "a": "<b>Bên liệt</b>."
+   }
+  ],
+  "meo": [
+   "Lỗ của V: V1 <b>khe ổ mắt trên</b>, V2 <b>lỗ tròn</b>, V3 <b>lỗ bầu dục</b>.",
+   "Đối giao cảm: <b>3, 7, 9, 10</b>."
+  ]
+ },
+ {
+  "id": "nd2",
+  "t": "Thần kinh sinh ba (V)",
+  "s": "Ba tầng mặt, ba nhánh, riêng tầng dưới biết nhai",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Bảo vệ mắt, cảm giác vùng trán"
+   },
+   {
+    "q": "Nhánh nào, qua lỗ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-v1\">V1</button>, qua <b>khe ổ mắt trên</b>."
+   },
+   {
+    "q": "Ba nhánh chính của V1?",
+    "a": "<b>Lệ, trán, mũi mi</b>."
+   },
+   {
+    "q": "Phản xạ giác mạc dùng hai dây nào?",
+    "a": "Vào <b>V1</b>, ra <b>VII</b> (†)."
+   },
+   {
+    "v": "2. Cảm giác tầng giữa mặt"
+   },
+   {
+    "q": "Nhánh nào, qua lỗ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-v2\">V2</button>, qua <b>lỗ tròn</b> vào hố chân bướm khẩu cái."
+   },
+   {
+    "q": "Ra mặt ở đâu, đổi tên là gì?",
+    "a": "Lỗ dưới ổ mắt, thành <button class=\"lk\" data-the=\"tkd-duoiom\">thần kinh dưới ổ mắt</button>."
+   },
+   {
+    "q": "Vì sao vỡ sàn ổ mắt gây tê má?",
+    "a": "Dây nằm ngay trong sàn ổ mắt."
+   },
+   {
+    "v": "3. Nhai và cảm giác tầng dưới"
+   },
+   {
+    "q": "Nhánh nào, qua lỗ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-v3\">V3</button>, qua <b>lỗ bầu dục</b>. Nhánh duy nhất có sợi vận động."
+   },
+   {
+    "q": "Ba nhánh lớn của thân sau?",
+    "a": "<button class=\"lk\" data-the=\"tkd-taitd\">Tai thái dương</button>, <button class=\"lk\" data-the=\"tkd-luoi\">lưỡi</button>, <button class=\"lk\" data-the=\"tkd-hrd\">huyệt răng dưới</button>."
+   },
+   {
+    "q": "Há miệng hàm lệch về bên nào?",
+    "a": "<b>Bên liệt</b> (†)."
+   },
+   {
+    "v": "4. Răng hàm dưới và lưỡi"
+   },
+   {
+    "q": "Dây huyệt răng dưới vào và ra xương ở đâu?",
+    "a": "Vào <b>lỗ hàm dưới</b>, ra <b>lỗ cằm</b> thành thần kinh cằm."
+   },
+   {
+    "q": "Thần kinh lưỡi nhận thêm dây nào?",
+    "a": "<b>Thừng nhĩ</b> của VII."
+   },
+   {
+    "q": "Nhổ răng khôn dễ chạm dây nào?",
+    "a": "<b>Thần kinh lưỡi</b> và thần kinh huyệt răng dưới."
+   }
+  ],
+  "meo": [
+   "Góc hàm <b>không</b> thuộc dây V mà thuộc <button class=\"lk\" data-the=\"tkd-tailon\">thần kinh tai lớn</button>.",
+   "Hai dây cùng tên má: V3 cảm giác, VII vận động."
+  ]
+ },
+ {
+  "id": "nd3",
+  "t": "Thần kinh mặt (VII)",
+  "s": "Đi xuyên xương đá, thả nhánh cho mắt, tai, lưỡi rồi mới ra mặt",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Làm ướt mắt"
+   },
+   {
+    "q": "Nhánh nào tới tuyến lệ?",
+    "a": "<b>Thần kinh đá lớn</b>, tách ở <b>hạch gối</b>."
+   },
+   {
+    "q": "Chuyển tiếp ở hạch nào?",
+    "a": "Hạch <b>chân bướm khẩu cái</b>."
+   },
+   {
+    "q": "Liệt mặt kèm khô mắt thì hỏng ở đâu?",
+    "a": "Ở hạch gối hoặc trước đó (†)."
+   },
+   {
+    "v": "2. Bảo vệ tai khỏi tiếng quá to"
+   },
+   {
+    "q": "Nhánh nào, cho cơ nào?",
+    "a": "Thần kinh <b>cơ bàn đạp</b>."
+   },
+   {
+    "q": "Vì sao cần ghìm xương bàn đạp?",
+    "a": "Để tai trong không bị rung quá mạnh (†)."
+   },
+   {
+    "q": "Hỏng thì thấy gì?",
+    "a": "Nghe tiếng thường cũng <b>chói tai</b> (†)."
+   },
+   {
+    "v": "3. Nếm và tiết nước bọt"
+   },
+   {
+    "q": "Nhánh nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-viida\">Thừng nhĩ</button>, nhập vào thần kinh lưỡi."
+   },
+   {
+    "q": "Mang hai loại sợi nào?",
+    "a": "<b>Vị giác 2/3 trước lưỡi</b> và đối giao cảm tới <b>hạch dưới hàm</b>."
+   },
+   {
+    "q": "Bốn dây của lưỡi là gì?",
+    "a": "<button class=\"lk\" data-the=\"tkd-camluoi\">V3, VII, IX, XII</button>."
+   },
+   {
+    "v": "4. Biểu lộ nét mặt"
+   },
+   {
+    "q": "Ra khỏi sọ ở đâu, chia nhánh ở đâu?",
+    "a": "<b>Lỗ trâm chũm</b>, chia trong <b>tuyến mang tai</b>."
+   },
+   {
+    "q": "Năm nhánh tận?",
+    "a": "<button class=\"lk\" data-the=\"tkd-vii5\">Thái dương, gò má, má, bờ hàm dưới, cổ</button>."
+   },
+   {
+    "q": "Trán không nhăn được, mắt không nhắm được là hỏng gì?",
+    "a": "Chính <b>dây VII cùng bên</b>."
+   }
+  ],
+  "meo": [
+   "Dây VII đi <b>xuyên</b> tuyến mang tai nhưng <b>IX</b> mới là dây làm tuyến tiết nước bọt."
+  ]
+ },
+ {
+  "id": "nd4",
+  "t": "Lưỡi hầu, lang thang, phụ, hạ thiệt",
+  "s": "Bốn dây lo họng, tạng, vai và lưỡi",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Canh cửa họng, đo huyết áp"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-ix\">IX</button>, chỉ vận động <b>cơ trâm hầu</b>."
+   },
+   {
+    "q": "Vì sao có nhánh tới xoang cảnh?",
+    "a": "Để <button class=\"lk\" data-the=\"tkd-xoangcanh\">đo áp lực và khí</button> của máu lên não."
+   },
+   {
+    "q": "Mất phản xạ nôn là hỏng dây nào?",
+    "a": "<b>IX</b>, hoặc X là đường ra (†)."
+   },
+   {
+    "v": "2. Nuốt, phát âm"
+   },
+   {
+    "q": "Hai dây thanh quản của X?",
+    "a": "<button class=\"lk\" data-the=\"tkd-tqt\">Thanh quản trên</button> và <button class=\"lk\" data-the=\"tkd-tqqn\">quặt ngược</button>."
+   },
+   {
+    "q": "Vì sao dây quặt ngược phải vòng xuống ngực?",
+    "a": "Tim và mạch tụt xuống kéo dây theo (†)."
+   },
+   {
+    "q": "Khàn tiếng sau mổ tuyến giáp do dây nào?",
+    "a": "<b>Quặt ngược</b>."
+   },
+   {
+    "v": "3. Điều khiển tim, phổi, ruột"
+   },
+   {
+    "q": "X đi trước hay sau cuống phổi?",
+    "a": "<button class=\"lk\" data-the=\"tkd-xnguc\">Sau</button>. Thần kinh hoành đi trước."
+   },
+   {
+    "q": "Thân trước ở bụng chủ yếu từ bên nào?",
+    "a": "<b>Bên trái</b>."
+   },
+   {
+    "q": "X nuôi ruột tới đâu?",
+    "a": "Gần hết <b>đại tràng ngang</b>."
+   },
+   {
+    "v": "4. Vai và lưỡi"
+   },
+   {
+    "q": "XI cho hai cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-xi\">Ức đòn chũm và thang</button>."
+   },
+   {
+    "q": "XII cho C1 đi nhờ để tới đâu?",
+    "a": "<button class=\"lk\" data-the=\"tkd-quaico\">Rễ trên quai cổ</button>, cơ giáp móng, cơ cằm móng."
+   },
+   {
+    "q": "Vai sệ sau sinh thiết hạch cổ là hỏng gì?",
+    "a": "<b>XI</b> ở tam giác cổ sau."
+   }
+  ],
+  "meo": [
+   "Lưỡi lệch về bên <b>liệt</b>, lưỡi gà lệch về bên <b>lành</b> (†)."
+  ]
+ },
+ {
+  "id": "nd5",
+  "t": "Đám rối cổ và thần kinh hoành",
+  "s": "Da cổ ở nông, cơ và cơ hoành ở sâu",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Cảm giác da cổ"
+   },
+   {
+    "q": "Bốn dây da là gì?",
+    "a": "<button class=\"lk\" data-the=\"tkd-chamnho\">Chẩm nhỏ</button>, <button class=\"lk\" data-the=\"tkd-tailon\">tai lớn</button>, <button class=\"lk\" data-the=\"tkd-ngangco\">ngang cổ</button>, <button class=\"lk\" data-the=\"tkd-trendon\">trên đòn</button>."
+   },
+   {
+    "q": "Vì sao cả bốn ló ra ở một chỗ?",
+    "a": "Cơ ức đòn chũm che kín, chỉ vòng ra được ở <button class=\"lk\" data-the=\"tkd-diemco\">giữa bờ sau</button> của cơ."
+   },
+   {
+    "q": "Tê dái tai sau mổ tuyến mang tai do dây nào?",
+    "a": "<b>Tai lớn</b> (†)."
+   },
+   {
+    "v": "2. Kéo xương móng xuống sau khi nuốt"
+   },
+   {
+    "q": "Cấu trúc nào cho cơ dưới móng?",
+    "a": "<button class=\"lk\" data-the=\"tkd-quaico\">Quai cổ</button>, trừ <b>cơ giáp móng</b>."
+   },
+   {
+    "q": "Hai rễ của quai cổ?",
+    "a": "Trên <b>C1</b> đi nhờ XII, dưới <b>C2, C3</b>."
+   },
+   {
+    "q": "Cơ giáp móng nhận sợi nào?",
+    "a": "<b>C1</b> đi nhờ XII."
+   },
+   {
+    "v": "3. Thở"
+   },
+   {
+    "q": "Dây nào, rễ nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-hoanh\">Thần kinh hoành</button>, <b>C3, C4, C5</b>."
+   },
+   {
+    "q": "Vì sao dây thở lại từ cổ?",
+    "a": "Cơ hoành sinh ra ở cổ rồi tụt xuống (†)."
+   },
+   {
+    "q": "Đứt một dây hoành thì sao?",
+    "a": "Liệt <b>nửa cơ hoành</b>."
+   },
+   {
+    "v": "4. Da sau đầu"
+   },
+   {
+    "q": "Hai dây chẩm khác nhau thế nào?",
+    "a": "Lớn là <button class=\"lk\" data-the=\"tkd-chamlon\">nhánh sau C2</button>, nhỏ là nhánh trước C2."
+   },
+   {
+    "q": "Vì sao da gáy do nhánh sau?",
+    "a": "Gáy thuộc phía lưng của cơ thể."
+   },
+   {
+    "q": "Đau từ gáy lan lên đỉnh gợi ý dây nào?",
+    "a": "<b>Chẩm lớn</b> (†)."
+   }
+  ],
+  "meo": [
+   "Rễ của đám rối cổ: <b>C1 tới C4</b>. C5 chỉ góp vào thần kinh hoành."
+  ]
+ },
+ {
+  "id": "nd6",
+  "t": "Gian sườn và thần kinh tự chủ",
+  "s": "Thân mình xếp theo đốt, tạng chạy theo hai hệ đối nhau",
+  "cot": [
+   "Chức năng cần gì",
+   "Cấu trúc cần nhớ",
+   "Hiểu thêm",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Nuôi thành ngực, thành bụng"
+   },
+   {
+    "q": "Dây nào?",
+    "a": "<button class=\"lk\" data-the=\"tkd-gs\">Các thần kinh gian sườn</button>, nhánh trước N2 tới N11, và <b>thần kinh dưới sườn</b> N12."
+   },
+   {
+    "q": "Vì sao không cần đám rối?",
+    "a": "Mỗi đốt lo một khoang, không cần trộn sợi."
+   },
+   {
+    "q": "Rạch bụng đường nào không cắt dây?",
+    "a": "<button class=\"lk\" data-the=\"tkd-gsbung\">Đường giữa</button>."
+   },
+   {
+    "v": "2. Che chở bó mạch thần kinh"
+   },
+   {
+    "q": "Thứ tự trong rãnh sườn?",
+    "a": "<button class=\"lk\" data-the=\"tkd-gsbo\">Tĩnh mạch, động mạch, thần kinh</button>, từ trên xuống."
+   },
+   {
+    "q": "Nằm giữa hai lớp cơ nào?",
+    "a": "<b>Gian sườn trong</b> và <b>gian sườn trong cùng</b>."
+   },
+   {
+    "q": "Chọc màng phổi ở bờ nào?",
+    "a": "<b>Bờ trên xương sườn dưới</b> (†)."
+   },
+   {
+    "v": "3. Chiến đấu hay bỏ chạy"
+   },
+   {
+    "q": "Hệ nào, nơron ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"tkd-gc\">Giao cảm</button>, tủy <b>N1 tới TL2 hoặc TL3</b>."
+   },
+   {
+    "q": "Vì sao có chuỗi hạch?",
+    "a": "Để một tín hiệu lan khắp cơ thể cùng lúc."
+   },
+   {
+    "q": "U đỉnh phổi đè hạch sao gây gì?",
+    "a": "<button class=\"lk\" data-the=\"tkd-gcco\">Hội chứng Horner</button> (†)."
+   },
+   {
+    "v": "4. Nghỉ và tiêu hóa"
+   },
+   {
+    "q": "Hệ nào, từ đâu ra?",
+    "a": "<button class=\"lk\" data-the=\"tkd-sosanh\">Đối giao cảm</button>: III, VII, IX, X và Cg2 tới Cg4."
+   },
+   {
+    "q": "Vì sao hạch nằm sát cơ quan?",
+    "a": "Để tác dụng chỉ ở <b>tại chỗ</b>."
+   },
+   {
+    "q": "Hệ nào làm đồng tử co, hệ nào làm giãn?",
+    "a": "Đối giao cảm làm <b>co</b>, giao cảm làm <b>giãn</b>."
+   }
+  ],
+  "meo": [
+   "Thần kinh tạng lớn từ hạch ngực <b>5 tới 9</b>, tạng bé từ <b>9 tới 10</b>."
+  ]
+ }
+]

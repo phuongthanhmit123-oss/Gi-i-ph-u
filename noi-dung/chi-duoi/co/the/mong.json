@@ -1,7 +1,7 @@
 [
  {
   "vs": "Đứng dậy từ ghế, leo dốc, chạy cần kéo đùi ra sau thật mạnh. Cơ phải to, nằm sau khớp hông và bám rộng. Mất nó thì <b>khó đứng dậy và lên cầu thang</b>, đi đường bằng gần như bình thường.",
-  "ls": "Tiêm mông tránh phần dưới trong, vì thần kinh ngồi nằm ngay dưới cơ này.",
+  "ls": "Tiêm mông tránh phần dưới trong, vì thần kinh ngồi nằm ngay ở mặt sâu của cơ này.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 4",
   "cam": [-72.3, -36.4, 804.4, 150, 3, 174.1],
   "xuong": ["chau", "cung", "dui"],
@@ -16,11 +16,11 @@
   "moC": 0.96,
   "lab": [["Cơ mông lớn", "@c22328"]],
   "hotSau": ["md"],
-  "cb": "Ghi chú viết cơ này giạng và duỗi đùi. Sách tr. 142 chỉ ghi duỗi đùi."
+  "cb": "Ghi chú viết cơ này giạng và duỗi đùi. Bảng ở sách tr. 142 chỉ ghi duỗi đùi cho cơ này. Lời văn cùng trang nói gộp cả ba cơ mông là duỗi và giạng đùi."
  },
  {
   "vs": "Đứng dậy từ ghế, leo dốc, chạy cần kéo đùi ra sau thật mạnh. Cơ phải to, nằm sau khớp hông và bám rộng. Mất nó thì <b>khó đứng dậy và lên cầu thang</b>, đi đường bằng gần như bình thường.",
-  "ls": "Tiêm mông tránh phần dưới trong, vì thần kinh ngồi nằm ngay dưới cơ này.",
+  "ls": "Tiêm mông tránh phần dưới trong, vì thần kinh ngồi nằm ngay ở mặt sâu của cơ này.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 4",
   "cam": [-72.3, -36.4, 804.4, 150, 3, 174.1],
   "xuong": ["chau", "cung", "dui"],
@@ -55,7 +55,8 @@
   "coHoi": ["c22425"],
   "moC": 0.96,
   "lab": [["Cơ căng mạc đùi", "@c22425"]],
-  "hotSau": ["mtr"]
+  "hotSau": ["mtr"],
+  "cb": "Bảng cơ tr. 142 ghi giạng và gấp đùi. Phần khớp hông tr. 79 còn xếp cơ này vào nhóm <b>xoay trong đùi</b>."
  },
  {
   "vs": "Khi đứng một chân, gối cần được khóa thẳng từ phía ngoài. Cơ nhỏ này căng cả dải chậu chày chạy qua mặt ngoài gối. Mất nó thì gối kém vững khi đứng lâu. (†)",
@@ -73,14 +74,14 @@
   "rg": [["chau", "n_cmd", "n"]],
   "coSau": ["c22425"],
   "moC": 0.3,
-  "lab": [["Gai chậu trước trên", "#", [-122.5, -142.8, 910.3], "n"], ["Dải chậu chày", "#", [-151.4, -97.3, 836.5], "x"]],
+  "lab": [["Gai chậu trước trên và mép ngoài mào chậu", "#", [-122.5, -142.8, 910.3], "n"], ["Dải chậu chày", "#", [-151.4, -97.3, 836.5], "x"]],
   "tam": ["itb"],
   "tamMau": "x",
   "nhin": {"n": [-122.1, -142.7, 907, -82, 0, 20.8], "x": [-122.1, -85.7, 659.9, -100, 0, 314.7]}
  },
  {
   "vs": "Mỗi bước đi có lúc chỉ một chân chạm đất, thân muốn đổ về bên kia. Cơ này nằm ở mặt bên, kéo chậu lại. Mất nó thì <b>sụp hông</b> bên chân nhấc.",
-  "ls": "<b>Dấu Trendelenburg.</b> Đây cũng là cơ nhận mũi tiêm mông ở vùng trên ngoài.",
+  "ls": "Sụp hông như vậy gọi là <b>dấu Trendelenburg</b> (†). Đây cũng là cơ nhận mũi tiêm mông ở vùng trên ngoài.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 6",
   "cam": [-102.6, -74.8, 871.4, -110, 5, 107.8],
   "xuong": ["chau", "cung", "dui"],
@@ -98,7 +99,7 @@
  },
  {
   "vs": "Mỗi bước đi có lúc chỉ một chân chạm đất, thân muốn đổ về bên kia. Cơ này nằm ở mặt bên, kéo chậu lại. Mất nó thì <b>sụp hông</b> bên chân nhấc.",
-  "ls": "<b>Dấu Trendelenburg.</b> Đây cũng là cơ nhận mũi tiêm mông ở vùng trên ngoài.",
+  "ls": "Sụp hông như vậy gọi là <b>dấu Trendelenburg</b> (†). Đây cũng là cơ nhận mũi tiêm mông ở vùng trên ngoài.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 6",
   "cam": [-102.6, -74.8, 871.4, -110, 5, 107.8],
   "xuong": ["chau", "cung", "dui"],
@@ -228,7 +229,7 @@
  },
  {
   "vs": "Kẹp phía dưới gân cơ bịt trong, cùng xoay ngoài đùi và giữ chỏm áp vào ổ cối. (†)",
-  "ls": "(!!) Trên bám gai ngồi, dưới bám ụ ngồi.",
+  "ls": "(!!) Cơ sinh đôi <b>trên</b> bám <b>gai ngồi</b>, cơ sinh đôi <b>dưới</b> bám <b>ụ ngồi</b>.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 9",
   "cam": [-88.1, -62.7, 801.5, 165, 8, 51],
   "xuong": ["chau", "cung", "dui"],
@@ -245,7 +246,7 @@
  },
  {
   "vs": "Kẹp phía dưới gân cơ bịt trong, cùng xoay ngoài đùi và giữ chỏm áp vào ổ cối. (†)",
-  "ls": "(!!) Trên bám gai ngồi, dưới bám ụ ngồi.",
+  "ls": "(!!) Cơ sinh đôi <b>trên</b> bám <b>gai ngồi</b>, cơ sinh đôi <b>dưới</b> bám <b>ụ ngồi</b>.",
   "s": "Sách YHN 2022 tr. 142, 458; Slide Cơ chi dưới tr. 9",
   "cam": [-88.1, -62.7, 801.5, 165, 8, 51],
   "xuong": ["chau", "cung", "dui"],
@@ -297,7 +298,7 @@
   "moC": 0.3,
   "lab": [["Màng bịt", "#", [-48.1, -83.2, 807], "n"], ["Mặt trong mấu chuyển lớn", "#", [-114.2, -65.7, 806.3], "x"]],
   "mang": "n",
-  "cb": "Ghi chú viết cơ bám tận ở hố mấu chuyển. Sách tr. 142: <b>mặt trong mấu chuyển lớn</b>.",
+  "cb": "Ghi chú viết cơ bám tận ở hố mấu chuyển. Sách tr. 142: <b>mặt trong mấu chuyển lớn</b>. Về nguyên ủy, slide ghi \"các cơ\" quanh màng bịt, sách ghi <b>các xương</b> quanh màng bịt.",
   "nhin": {"n": [-31.2, -89.1, 805.7, 100, 18, 53.6], "x": [-115, -66, 806.3, 122, 5, 16]}
  },
  {

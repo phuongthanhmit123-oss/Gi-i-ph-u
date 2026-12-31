@@ -118,7 +118,7 @@ def chinh():
         tron(v['ten'], 'trang.json, tên vùng')
         for k in v['phan']:
             if not re.fullmatch('[a-z0-9-]+', k): loi(f'trang.json: khoá phần "{k}" chỉ gồm chữ thường không dấu, số, gạch nối')
-            if k in dung or k in ('kho', 'phan', 'sodo', 'mda', 'tda', 'tenCo', 'them', 'tu'): loi(f'Khoá phần "{k}" bị trùng, hãy đặt khoá khác')
+            if k in dung or k in ('kho', 'phan', 'sodo', 'mda', 'tda', 'tenCo', 'tenDay', 'them', 'tu', 'tl', 'tn'): loi(f'Khoá phần "{k}" bị trùng, hãy đặt khoá khác')
             VUNG[0] = v['thu_muc']; dung.add(k); f = G / v['thu_muc'] / k; P = doc(f / 'phan.json')
             if P is None: continue
             for a in ('ten', 'tieu_de', 'mt', 'sd'): tron(P.get(a), f'{k}/phan.json, {a}')
@@ -158,7 +158,7 @@ def chinh():
             if x in da_co: loi(f'{noi}: "{x}" đã có ở từ {da_co[x]}')
             da_co[x] = t['dang'][0]
     TC = doc(G / 'ten-chung.json') or {}
-    for a in ('mda', 'tda', 'tenCo'):
+    for a in ('mda', 'tda', 'tenCo', 'tenDay'):
         for k, v in TC.get(a, {}).items(): tron(v, f'ten-chung.json, {a}.{k}')
     for noi, i in LK:
         if i not in IDS: loi(f'{noi}: liên kết tới thẻ "{i}" không tồn tại')

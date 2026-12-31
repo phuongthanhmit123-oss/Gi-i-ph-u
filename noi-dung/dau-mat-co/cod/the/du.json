@@ -18,7 +18,7 @@
   "mauCo": {"h_um": "#e0a43a", "h_vm": "#d8574a", "h_ug": "#5b8fd0", "h_gm": "#5fae6b"}
  },
  {
-  "vs": "Nuốt xong thì móng và thanh quản phải trở về chỗ cũ để thở và nói. Cơ thẳng như dải băng nằm ngoài cùng, sát đường giữa.",
+  "vs": "Nuốt xong thì móng và thanh quản phải trở về chỗ cũ để thở và nói. Cơ thẳng như dải băng nằm ở lớp nông, sát đường giữa.",
   "ls": "Mổ tuyến giáp và mở khí quản tách <b>giữa hai cơ này</b> theo đường giữa, ít chảy máu. (†)",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 475; LAB 5",
   "xuong": ["so", "than", "don"],
@@ -35,7 +35,7 @@
   "cam": [-15.6, -124.5, 1380.9, -20, 0, 75]
  },
  {
-  "vs": "Nuốt xong thì móng và thanh quản phải trở về chỗ cũ để thở và nói. Cơ thẳng như dải băng nằm ngoài cùng, sát đường giữa.",
+  "vs": "Nuốt xong thì móng và thanh quản phải trở về chỗ cũ để thở và nói. Cơ thẳng như dải băng nằm ở lớp nông, sát đường giữa.",
   "ls": "Mổ tuyến giáp và mở khí quản tách <b>giữa hai cơ này</b> theo đường giữa, ít chảy máu. (†)",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 475; LAB 5",
   "xuong": ["so", "than", "don"],
@@ -43,13 +43,13 @@
   "ten": "Cơ ức móng: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ ức móng</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mặt sau cán ức, đầu trong xương đòn và dây chằng ức đòn sau</b></li><li><i class=\"bt\"></i>Bám tận: <b>bờ dưới thân xương móng</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ hạ xương móng và thanh quản.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mặt sau cán ức, mặt sau đầu trong xương đòn và dây chằng ức đòn sau</b></li><li><i class=\"bt\"></i>Bám tận: <b>bờ dưới thân xương móng</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ hạ xương móng và thanh quản.</p>",
   "go": ["mat sau can uc", "dau trong xuong don", "bo duoi than"],
-  "mau": "nguyên ủy mặt sau cán ức, đầu trong xương đòn và dây chằng ức đòn sau; bám tận bờ dưới thân xương móng",
+  "mau": "nguyên ủy mặt sau cán ức, mặt sau đầu trong xương đòn và dây chằng ức đòn sau; bám tận bờ dưới thân xương móng",
   "rg": [["than", "n_um", "n"], ["don", "n_um", "n"], ["so", "b_um", "x"]],
   "coSau": ["h_um"],
   "moC": 0.35,
-  "lab": [["Mặt sau cán ức", "#", [-9, -129.2, 1336.3], "n"], ["Bờ dưới thân xương móng", "#", [-10.6, -131.1, 1434.8], "x"], ["Đầu trong xương đòn", "#", [-16.9, -124.3, 1344.7], "n"]],
+  "lab": [["Mặt sau cán ức", "#", [-9, -129.2, 1336.3], "n"], ["Bờ dưới thân xương móng", "#", [-10.6, -131.1, 1434.8], "x"], ["Mặt sau đầu trong xương đòn", "#", [-16.9, -124.3, 1344.7], "n"]],
   "cam": [-15.6, -124.5, 1380.9, -20, 0, 75],
   "nhin": {"n": [-11.5, -128.8, 1338.5, 140, 0, 20.9], "x": [-8.9, -127.8, 1435.9, -42, -18, 17.7]}
  },
@@ -90,7 +90,7 @@
   "nhin": {"n": [-12.1, -134, 1328.1, -140, 0, 22.2], "x": [-13.6, -110, 1414.2, -60, 0, 17.7]}
  },
  {
-  "vs": "Cơ ngắn, như phần nối tiếp của cơ ức giáp. Khi móng được giữ yên thì nó nâng thanh quản lên nấp dưới nắp thanh môn lúc nuốt.",
+  "vs": "Cơ ngắn, như phần nối tiếp của cơ ức giáp. Khi móng được giữ yên thì nó nâng thanh quản lên nấp dưới gốc lưỡi lúc nuốt.",
   "ls": "(!!) Là cơ dưới móng duy nhất <b>nâng được</b> thanh quản. Thần kinh cũng là C1 đi nhờ XII.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 477; LAB 5",
   "xuong": ["so", "than"],
@@ -107,7 +107,7 @@
   "cam": [-13.8, -117, 1419.7, -55, 0, 42]
  },
  {
-  "vs": "Cơ ngắn, như phần nối tiếp của cơ ức giáp. Khi móng được giữ yên thì nó nâng thanh quản lên nấp dưới nắp thanh môn lúc nuốt.",
+  "vs": "Cơ ngắn, như phần nối tiếp của cơ ức giáp. Khi móng được giữ yên thì nó nâng thanh quản lên nấp dưới gốc lưỡi lúc nuốt.",
   "ls": "(!!) Là cơ dưới móng duy nhất <b>nâng được</b> thanh quản. Thần kinh cũng là C1 đi nhờ XII.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 477; LAB 5",
   "xuong": ["so", "than"],
@@ -126,7 +126,7 @@
   "nhin": {"n": [-12.2, -113.3, 1414.5, -60, 0, 21.2], "x": [-11.9, -123.2, 1435.6, -60, -22, 17.4]}
  },
  {
-  "vs": "Cơ dài có hai bụng, bẻ góc ở sau cơ ức đòn chũm nhờ gân trung gian. Khi co nó căng mạc cổ, giữ cho tĩnh mạch cảnh trong không xẹp khi hít sâu. (†)",
+  "vs": "Cơ đi từ xương vai ở phía sau lên xương móng, nên kéo xương móng xuống và ra sau. Cơ có hai bụng, bẻ góc ở sau cơ ức đòn chũm nhờ gân trung gian. Khi co nó căng mạc cổ, giữ cho tĩnh mạch cảnh trong không xẹp khi hít sâu. (†)",
   "ls": "Hai bụng là mốc chia tam giác cổ: bụng trên chia <b>tam giác cảnh và tam giác cơ</b>, bụng dưới bắt chéo tam giác cổ sau.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 476; LAB 5",
   "xuong": ["so", "than", "don", "vai"],
@@ -143,7 +143,7 @@
   "cam": [-55, -85, 1385, -62, 28, 84]
  },
  {
-  "vs": "Cơ dài có hai bụng, bẻ góc ở sau cơ ức đòn chũm nhờ gân trung gian. Khi co nó căng mạc cổ, giữ cho tĩnh mạch cảnh trong không xẹp khi hít sâu. (†)",
+  "vs": "Cơ đi từ xương vai ở phía sau lên xương móng, nên kéo xương móng xuống và ra sau. Cơ có hai bụng, bẻ góc ở sau cơ ức đòn chũm nhờ gân trung gian. Khi co nó căng mạc cổ, giữ cho tĩnh mạch cảnh trong không xẹp khi hít sâu. (†)",
   "ls": "Hai bụng là mốc chia tam giác cổ: bụng trên chia <b>tam giác cảnh và tam giác cơ</b>, bụng dưới bắt chéo tam giác cổ sau.",
   "s": "Sách YHN 2022 tr. 163; Slide Cơ đầu mặt cổ tr. 24, 27; sách của trường Y khác tr. 476; LAB 5",
   "xuong": ["so", "than", "don", "vai"],
@@ -154,11 +154,11 @@
   "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: Bụng dưới: <b>bờ trên xương vai gần khuyết vai</b></li><li><i class=\"bt\"></i>Bám tận: Bụng trên: <b>bờ dưới thân xương móng</b>. Gân trung gian nằm sau cơ ức đòn chũm</li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ hạ và kéo xương móng ra sau, căng mạc cổ.</p>",
   "go": ["bo tren xuong vai", "bo duoi than"],
   "mau": "nguyên ủy Bụng dưới: bờ trên xương vai gần khuyết vai; bám tận Bụng trên: bờ dưới thân xương móng. Gân trung gian nằm sau cơ ức đòn chũm",
-  "rg": [["vai", "khuyet", "n"], ["so", "b_vm", "x"]],
+  "rg": [["vai", "n_vaimong", "n"], ["so", "b_vm", "x"]],
   "coSau": ["h_vm"],
   "moC": 0.35,
   "lab": [["Bờ trên xương vai", "#", [-113.17, -49.65, 1329.68], "n"], ["Bờ dưới thân xương móng", "#", [-14.7, -126.6, 1435.9], "x"]],
   "cam": [-55, -85, 1385, -62, 28, 84],
-  "nhin": {"n": [-110.4, -52, 1331.7, -140, 58, 16.2], "x": [-13.5, -125.8, 1436.2, -60, 0, 16]}
+  "nhin": {"n": [-105.5, -47, 1333.3, -20, -22, 16], "x": [-13.5, -125.8, 1436.2, -60, 0, 16]}
  }
 ]

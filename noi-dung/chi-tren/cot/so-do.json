@@ -49,7 +49,7 @@
    },
    {
     "q": "Hai cơ trám đi từ đâu tới đâu?",
-    "a": "Mỏm gai <b>C7 – T1</b> và <b>T2 – T5</b> tới <b>bờ trong</b> xương vai."
+    "a": "Mỏm gai <b>C7 – N1</b> và <b>N2 – N5</b> tới <b>bờ trong</b> xương vai."
    },
    {
     "q": "Cơ nào chung dây với hai cơ trám?",
@@ -83,7 +83,7 @@
    },
    {
     "q": "Vì sao cơ ngực bé là mốc khi mổ nách?",
-    "a": "Động mạch nách chia <b>ba đoạn</b> theo cơ này (†)."
+    "a": "Cơ bắt chéo trước động mạch nách, chia mạch thành <b>ba đoạn</b>: trên, sau và dưới cơ."
    }
   ],
   "meo": [
@@ -307,7 +307,7 @@
     "a": "Ở <b>cẳng tay</b>, chỉ gửi gân xuống."
    },
    {
-    "q": "Gốc chung của cơ gấp ở đâu?",
+    "q": "Gốc chung của các cơ gấp lớp 1 và lớp 2 ở đâu?",
     "a": "<button class=\"lk\" data-the=\"ctv-goc\">Mỏm trên lồi cầu trong</button>."
    },
    {
@@ -436,7 +436,7 @@
     "a": "<b>Bàn tay rủ</b>, nắm yếu (†)."
    },
    {
-    "v": "3. Hai cơ không xuống bàn tay"
+    "v": "3. Hai cơ lớp nông không xuống bàn tay"
    },
    {
     "q": "Cơ nào ở ngăn duỗi mà lại gấp khuỷu?",
@@ -531,7 +531,7 @@
    },
    {
     "q": "Kẹp cần kéo ngón cái về trục bàn tay. Cơ nào, bám đâu?",
-    "a": "<b>Khép ngón cái</b>, đầu ngang bám xương đốt bàn <b>III</b>."
+    "a": "<b>Cơ khép ngón cái</b>. Đầu ngang bám xương đốt bàn tay <b>III</b>, đầu chéo bám xương cả và xương thê."
    },
    {
     "q": "Vì sao cơ này lại do dây trụ?",
@@ -655,7 +655,7 @@
     "a": "<button class=\"lk\" data-the=\"ct30a\">Cơ gấp các ngón tay nông</button>, <button class=\"lk\" data-the=\"ct32a\">cơ gấp các ngón tay sâu</button>, dây <b>giữa</b> và <b>trụ</b>."
    },
    {
-    "q": "Ngón cái áp vào đối diện?",
+    "q": "Ngón cái quay sang đối diện các ngón kia nhờ cơ nào?",
     "a": "<button class=\"lk\" data-the=\"ct48a\">Cơ đối chiếu ngón cái</button>, dây <b>giữa</b>."
    },
    {
@@ -670,7 +670,7 @@
     "a": "<button class=\"lk\" data-the=\"ct17a\">Cơ cánh tay</button>, <button class=\"lk\" data-the=\"ct16a\">cơ nhị đầu cánh tay</button>, dây <b>cơ bì</b>."
    },
    {
-    "q": "Ngửa để cốc hướng vào miệng?",
+    "q": "Nếu đưa thìa thức ăn lên miệng thì phải ngửa cẳng tay. Nhờ cơ nào?",
     "a": "Nhị đầu, <button class=\"lk\" data-the=\"ct45a\">cơ ngửa</button>."
    },
    {

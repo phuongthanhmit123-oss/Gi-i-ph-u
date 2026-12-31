@@ -31,7 +31,7 @@ noi-dung/<vùng>/<phần>/so-do.json  sơ đồ tư duy
 noi-dung/tu-kho.json             giải thích từ khó, dùng chung cho mọi thẻ và sơ đồ
 noi-dung/ten-chung.json          tên và màu hiện khi chạm vào vùng da, cơ
 web/                             mã trang và mô hình 3D
-cong-cu/                         kiem_tra.py, thuat_ngu.py, dung.py, doi_obj.py, tach.py
+cong-cu/                         kiem_tra.py, thuat_ngu.py, dung.py, lien_ket.py, doi_obj.py, tach.py
 ```
 
 ## Thẻ
@@ -79,6 +79,9 @@ Khoá hợp lệ nằm trong `web/mo-hinh/`. Cách nhanh nhất là chép phần
 
 ## Từ khó
 Trang tự tìm các từ có trong `noi-dung/tu-kho.json` ở mọi thẻ và sơ đồ, rồi hiện mục "Từ khó: nó là gì, ở đâu". Mỗi từ là `{"dang": ["từ", "cách viết khác"], "nghia": "một hai câu dễ hiểu", "loai": 0}`. `loai` 0 là từ khó, 1 là từ cơ bản, 2 là tên cơ. `dang` viết thường. Thẻ mới có từ khó chưa có trong file thì thêm vào.
+
+## Liên kết giữa các thẻ
+Khi dựng trang, `cong-cu/lien_ket.py` tự biến tên cấu trúc trong thẻ thành chữ bấm được và thêm khối "Liên kết". Đừng viết thẻ `<a>` hay trường `lq` trong `noi-dung/`. Liên kết nào trỏ sai thì thêm vào `cong-cu/lk_sua.json`.
 
 ## Sơ đồ tư duy
 Mỗi sơ đồ có `id`, `t` tên, `s` một câu tóm tắt, `cot` tên các cột, `o` các ô theo từng hàng từ trái sang phải, `meo` mẹo nhớ. Ô là `{"v": "tên nhánh hiện sẵn"}` hoặc `{"q": "câu hỏi", "a": "trả lời ngắn"}`. Số ô phải chia hết cho số cột. Cột thường dùng: Chức năng cần gì, Vì sao phải như vậy, Cấu trúc cần nhớ, Nếu không có hoặc bị hỏng. Nối tới thẻ 3D bằng `<button class="lk" data-the="id thẻ">chữ</button>`.

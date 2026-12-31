@@ -64,7 +64,7 @@
    },
    {
     "q": "Kể các mốc neo từ mào chậu ra tới củ mu. Cơ nào nằm trong hố chậu?",
-    "a": "<button class=\"lk\" data-the=\"x14\">mào chậu</button> (3 đường), <button class=\"lk\" data-the=\"x28\">gai chậu trước trên</button>, <button class=\"lk\" data-the=\"x32\">gai chậu sau trên</button>, <button class=\"lk\" data-the=\"x30\">lồi chậu mu</button>, <b>LƯỢC XƯƠNG MU</b>, <button class=\"lk\" data-the=\"x31\">củ mu</button>. <button class=\"lk\" data-the=\"x13\">hố chậu</button>: cơ chậu"
+    "a": "<button class=\"lk\" data-the=\"x14\">mào chậu</button> (3 đường), <button class=\"lk\" data-the=\"x28\">gai chậu trước trên</button>, <button class=\"lk\" data-the=\"x29\">gai chậu trước dưới</button>, <button class=\"lk\" data-the=\"x30\">lồi chậu mu</button>, <b>LƯỢC XƯƠNG MU</b>, <button class=\"lk\" data-the=\"x31\">củ mu</button>. <button class=\"lk\" data-the=\"x13\">hố chậu</button>: cơ chậu"
    },
    {
     "q": "Không có các mỏm này thì mất gì?",
@@ -75,7 +75,7 @@
    },
    {
     "q": "Muốn đi ra sau và đi ra trước thì khoét xương ở đâu?",
-    "a": "Ra sau: khoét <b>bờ sau</b>. Ra trước: khoét <b>dưới ngành mu</b>"
+    "a": "Ra sau: khoét <b>bờ sau</b>. Ra trước: khoét <b>dưới ngành trên xương mu</b>"
    },
    {
     "q": "Kể các cửa và thứ đi qua mỗi cửa.",
@@ -246,7 +246,7 @@
    },
    {
     "q": "Ba chỗ bám đó tên gì, cơ nào bám?",
-    "a": "<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button> (mông nhỡ, mông bé, quả lê, bịt trong), <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button> (bịt ngoài), <button class=\"lk\" data-the=\"x108\">mấu chuyển nhỏ</button> (thắt lưng - chậu)"
+    "a": "<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button> (mông nhỡ, mông bé, quả lê, bịt trong), <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button> (bịt ngoài), <button class=\"lk\" data-the=\"x108\">mấu chuyển bé</button> (thắt lưng - chậu)"
    },
    {
     "q": "Mất mấu chuyển lớn thì dáng đi ra sao?",
@@ -276,7 +276,7 @@
    },
    {
     "q": "Gờ đó tên gì? Đi lên và đi xuống nó nối với gì?",
-    "a": "<button class=\"lk\" data-the=\"x121\">đường ráp</button>: <button class=\"lk\" data-the=\"x25\">mép trong</button>, <button class=\"lk\" data-the=\"x26\">mép ngoài</button>. Lên: <button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>, <button class=\"lk\" data-the=\"x130\">đường lược</button>. Xuống: <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
+    "a": "<button class=\"lk\" data-the=\"x121\">đường ráp</button>: <button class=\"lk\" data-the=\"x128\">mép trong</button>, <button class=\"lk\" data-the=\"x129\">mép ngoài</button>. Lên: <button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>, <button class=\"lk\" data-the=\"x130\">đường lược</button>. Xuống: <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
    },
    {
     "q": "Gãy 1/3 dưới xương đùi nguy hiểm ở điểm nào?",
@@ -587,7 +587,7 @@
    }
   ],
   "meo": [
-   "Dãy trong: sên, thuyền, chêm, I-II-III. Dãy ngoài: gót, hộp, IV-V. Xương nghe trong ghi chú là xương thuyền, cũng là xương thuyền."
+   "Dãy trong: sên, thuyền, chêm, I-II-III. Dãy ngoài: gót, hộp, IV-V. Xương ghe trong ghi chú chính là xương thuyền."
   ]
  },
  {
@@ -648,7 +648,7 @@
    },
    {
     "q": "Cơ nào bám hai mấu chuyển?",
-    "a": "Mông nhỡ, mông bé, xoay ngoài (<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button>, <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button>). Thắt lưng - chậu (<button class=\"lk\" data-the=\"x108\">mấu chuyển nhỏ</button>)"
+    "a": "Mông nhỡ, mông bé, xoay ngoài (<button class=\"lk\" data-the=\"x107\">mấu chuyển lớn</button>, <button class=\"lk\" data-the=\"x124\">hố mấu chuyển</button>). Thắt lưng - chậu (<button class=\"lk\" data-the=\"x108\">mấu chuyển bé</button>)"
    },
    {
     "v": "CHỎM → CỔ XƯƠNG ĐÙI (135°)"
@@ -693,7 +693,7 @@
    },
    {
     "q": "Cơ dép và màng gian cốt bám ở đâu?",
-    "a": "Cơ dép (<button class=\"lk\" data-the=\"x203\">đường cơ dép</button>, <button class=\"lk\" data-the=\"x139\">bờ trong</button>). Màng gian cốt (<button class=\"lk\" data-the=\"x190\">bờ gian cốt</button>)"
+    "a": "Cơ dép (<button class=\"lk\" data-the=\"x203\">đường cơ dép</button>, <button class=\"lk\" data-the=\"x213\">bờ trong</button>). Màng gian cốt (<button class=\"lk\" data-the=\"x190\">bờ gian cốt</button>)"
    },
    {
     "v": "THÂN XƯƠNG CHÀY, xương mác giằng bên ngoài"

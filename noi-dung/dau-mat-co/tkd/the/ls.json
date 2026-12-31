@@ -1,0 +1,41 @@
+[
+ {
+  "id": "tkd-kham",
+  "ten": "Khám nhanh 12 dây sọ",
+  "q": "Mỗi dây sọ thử bằng động tác nào? Hỏng thì thấy gì?",
+  "a": "<table><tr><th>Dây</th><th>Thử</th><th>Hỏng</th></tr><tr><td>I</td><td>ngửi cà phê từng mũi</td><td>mất ngửi</td></tr><tr><td>II</td><td>đọc chữ, thị trường</td><td>mù, mất một phần nhìn</td></tr><tr><td>III, IV, VI</td><td>nhìn theo ngón tay</td><td>nhìn đôi, lác</td></tr><tr><td>V</td><td>chạm mặt, cắn chặt</td><td>tê mặt, hàm lệch bên liệt</td></tr><tr><td>VII</td><td>nhăn trán, nhắm mắt, nhe răng</td><td>méo miệng</td></tr><tr><td>VIII</td><td>cọ ngón tay cạnh tai</td><td>giảm nghe, chóng mặt</td></tr><tr><td>IX, X</td><td>nói A, phản xạ nôn</td><td>lưỡi gà lệch bên lành, khàn tiếng</td></tr><tr><td>XI</td><td>nhún vai, quay đầu</td><td>vai sệ</td></tr><tr><td>XII</td><td>thè lưỡi</td><td>lệch về bên liệt</td></tr></table><p>Bảng này soạn theo chức năng từng dây, cách khám là kiến thức lâm sàng ngoài sách. (†)</p>",
+  "vs": "Biết dây làm việc gì thì chỉ cần bảo người bệnh làm đúng việc đó. Không cần học thuộc bảng nếu đã nhớ chức năng.",
+  "ls": "Quy tắc lệch: <b>lưỡi và hàm lệch về bên liệt</b>, <b>lưỡi gà và miệng lệch về bên lành</b>. (†)",
+  "s": "Sách YHN 2022 tr. 395–439",
+  "go": ["ngui", "nhan tran", "the luoi", "nhun vai"],
+  "hot": ["k_i", "k_i_h", "k_i_2", "k_i_3", "k_i_4", "k_i_5", "k_i_6", "k_i_7", "k_i_8", "k_i_9", "k_i_10", "k_i_11", "k_i_12", "k_i_13", "k_i_14", "k_i_15", "k_i_16", "k_i_17", "k_i_18", "k_i_19", "k_i_20", "k_i_21", "k_i_22", "k_ii", "k_iii", "k_iii_t", "k_iii_d", "k_iii_n", "k_iii_n2", "k_iv", "k_v", "k_v_hach", "k_v1", "k_v1_a", "k_v1_b", "k_v1_c", "k_v1_d", "k_v2", "k_v2_1", "k_v2_2", "k_v2_3", "k_v2_4", "k_v3", "k_v3_s", "k_v3_t", "k_v3_ma", "k_v3_ma2", "k_v3_luoi", "k_v3_hr", "k_v3_hr1", "k_v3_r2", "k_v3_r3", "k_v3_r4", "k_v3_r5", "k_v3_r6", "k_v3_r7", "k_v3_r8", "k_v3_r9", "k_v3_r10", "k_v3_c0", "k_v3_c1", "k_v3_c2", "k_v3_c3", "k_v3_hm", "k_v3_hm2", "k_v3_tt", "k_v3_thung", "k_vi", "k_vi_n", "k_vii", "k_vii_h", "k_vii_h2", "k_vii_co", "k_vii_gm", "k_vii_gm2", "k_vii_ma", "k_vii_ma2", "k_vii_td", "k_vii_td2", "k_vii_x", "k_vii_da", "k_vii_tg", "k_viii", "k_viii_0", "k_viii_1", "k_viii_2", "k_viii_3", "k_ix", "k_ix_xc", "k_ix_l", "k_ix_r2", "k_ix_r3", "k_ix_r4", "k_ix_r5", "k_ix_r6", "k_x", "k_xi", "k_xi_udc", "k_xi_th", "k_xi_tuy", "k_xi_t4", "k_xi_t5", "k_xii", "k_xii_1", "k_xii_2", "k_xii_r3", "k_xii_r4", "k_xii_r5", "k_xii_r6", "k_xii_r7"],
+  "cam": [-26, -118, 1500, -62, 8, 74],
+  "lab": [["V", "#", [-12.5, -101.2, 1535.4], ""], ["VII", "#", [-45.2, -84.4, 1500.1], ""], ["X", "#", [-24.5, -99.4, 1447.0], ""], ["XII", "#", [-22.4, -116.4, 1466.3], ""]],
+  "loai": "hoi",
+  "ctx": [],
+  "xuong": ["so"],
+  "xuongMo": {"s_dinhp": 0.06, "s_tran": 0.14, "s_tdp": 0.16, "s_gmp": 0.15, "s_htp": 0.35, "s_hamduoi": 0.3, "s_buom": 0.4, "s_dinht": 0.35, "s_cham": 0.5},
+  "mauR": 1,
+  "mau": "Dây Thử Hỏng I ngửi cà phê từng mũi mất ngửi II đọc chữ, thị trường mù, mất một phần nhìn III, IV, VI nhìn theo ngón tay nhìn đôi, lác V chạm mặt, cắn chặt tê mặt, hàm lệch bên liệt VII nhăn trán, nhắm mắt, nhe răng méo miệng VIII cọ ngón tay cạnh tai giảm nghe, chóng mặt IX, X nói A, phản xạ nôn lư"
+ },
+ {
+  "id": "tkd-nham",
+  "ten": "Cặp dây dễ nhầm ở đầu cổ, ngực",
+  "q": "Phân biệt: hoành và X, quặt ngược phải và trái, chẩm lớn và nhỏ, thừng nhĩ và thần kinh lưỡi.",
+  "a": "<table><tr><th>Cặp</th><th>Khác nhau</th></tr><tr><td>Hoành, X</td><td>hoành đi <b>trước</b> cuống phổi, X đi <b>sau</b></td></tr><tr><td>Quặt ngược phải, trái</td><td>phải vòng dưới <b>động mạch dưới đòn</b>, trái vòng dưới <b>cung động mạch chủ</b></td></tr><tr><td>Chẩm lớn, nhỏ</td><td>lớn là <b>nhánh sau C2</b>, nhỏ là <b>nhánh trước C2</b></td></tr><tr><td>Thừng nhĩ, thần kinh lưỡi</td><td>thừng nhĩ (VII) mang <b>vị giác</b>, thần kinh lưỡi (V3) mang <b>đau, sờ, nóng lạnh</b></td></tr><tr><td>Má của V3, má của VII</td><td>V3 <b>cảm giác</b>, VII <b>vận động</b></td></tr></table>",
+  "vs": "Các cặp này dễ lẫn vì đi cạnh nhau hoặc trùng tên. Hỏi lại mỗi dây phục vụ việc gì thì tự tách ra được.",
+  "ls": "Trên phim hay khi mổ, vị trí so với cuống phổi và mạch lớn là cách nhận ra dây nhanh nhất.",
+  "s": "Sách YHN 2022 tr. 413, 422, 431–433, 440–443",
+  "go": ["truoc", "sau", "duoi don", "cung dong mach chu"],
+  "hot": ["k_x", "k_c_ho", "k_x_qn", "k_xt", "k_xt_qn"],
+  "ctx": ["a_kcung", "a_kdd", "a_kcanh"],
+  "cam": [-6, -108, 1345, -30, 4, 95],
+  "xuong": ["so", "than"],
+  "mauDay": {"k_c_ho": "#7ee081", "k_x_qn": "#ff9f43", "k_xt_qn": "#ff9f43"},
+  "lab": [["Thần kinh hoành", "#", [-27.3, -108.9, 1316.8], ""], ["X phải", "#", [-18.5, -100.9, 1396.5], ""], ["Quặt ngược phải", "#", [-11.5, -100.0, 1380.3], ""], ["Quặt ngược trái", "#", [8.8, -96.7, 1364.0], ""]],
+  "loai": "hoi",
+  "xuongMo": {"d_s1": 0.16, "d_s2": 0.16, "d_s3": 0.16, "d_s4": 0.16, "d_s5": 0.16, "d_s6": 0.16, "d_s7": 0.16, "d_s8": 0.16, "d_s9": 0.16, "d_s10": 0.16, "d_s11": 0.16, "d_s12": 0.16, "d_can": 0.16, "d_than": 0.16, "d_kiem": 0.16, "d_sun": 0.16},
+  "mauR": 1,
+  "mau": "Cặp Khác nhau Hoành, X hoành đi trước cuống phổi, X đi sau Quặt ngược phải, trái phải vòng dưới động mạch dưới đòn , trái vòng dưới cung động mạch chủ Chẩm lớn, nhỏ lớn là nhánh sau C2 , nhỏ là nhánh trước C2 Thừng nhĩ, thần kinh lưỡi thừng nhĩ (VII) mang vị giác , thần kinh lưỡi (V3) mang đau, sờ, "
+ }
+]

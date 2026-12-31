@@ -163,7 +163,8 @@
   "mau": "Cơ hình quả lê; nhánh riêng của đám rối cùng (Cg2)",
   "coHoi": ["c22340"],
   "moC": 0.96,
-  "lab": [["Cơ hình quả lê", "@c22340"]]
+  "lab": [["Cơ hình quả lê", "@c22340"]],
+  "tenKhac": "cơ hình lê (LAB 4)"
  },
  {
   "vs": "Khi bước, bàn chân cần được giữ hướng ra trước. Các cơ nằm ngang sau khớp hông kéo mấu chuyển lớn ra sau để xoay ngoài đùi. Mất riêng cơ này ít ảnh hưởng, vì còn năm cơ cùng việc. (†)",
@@ -181,7 +182,8 @@
   "rg": [["phu", "n_le", "n"], ["dui", "b_le", "x"]],
   "coSau": ["c22340"],
   "moC": 0.3,
-  "lab": [["Mặt trước xương cùng", "#", [-32.2, -36.5, 869.9], "n"]]
+  "lab": [["Mặt trước xương cùng", "#", [-32.2, -36.5, 869.9], "n"]],
+  "tenKhac": "cơ hình lê (LAB 4)"
  },
  {
   "vs": "Kẹp phía trên gân cơ bịt trong, giúp gân này trượt quanh khuyết ngồi bé và cùng xoay ngoài đùi. (†)",

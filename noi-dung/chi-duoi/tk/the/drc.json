@@ -94,7 +94,8 @@
   "mo": {"c22340": 0.5},
   "da": ["bds"],
   "moDa": 0.35,
-  "lab": [["TK bì đùi sau", "bds", 0.35], ["Nhánh bì mông dưới", "bds_m", 0.7], ["Nhánh đáy chậu", "bds_dc", 0.6], ["TK ngồi", "ng_mc", 0.6]]
+  "lab": [["TK bì đùi sau", "bds", 0.35], ["Nhánh bì mông dưới", "bds_m", 0.7], ["Nhánh đáy chậu", "bds_dc", 0.6], ["TK ngồi", "ng_mc", 0.6]],
+  "tenKhac": "thần kinh đùi bì sau (LAB 4)"
  },
  {
   "id": "then",

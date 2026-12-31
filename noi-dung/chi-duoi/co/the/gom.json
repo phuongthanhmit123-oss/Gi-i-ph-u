@@ -149,6 +149,24 @@
   "lab": [["Cơ giạng ngón cái", "@c37459"], ["Cơ gấp các ngón ngắn", "@c37461"], ["Cơ giạng ngón út", "@c37463"]]
  },
  {
+  "id": "cg-bamo",
+  "ten": "Cơ mô cái, mô út và mô gan chân",
+  "loai": "hoi",
+  "q": "LAB 4 chia cơ gan chân theo vùng từ trong ra ngoài, mỗi màu là một vùng. Kể tên ba vùng và các cơ của từng vùng.",
+  "a": "<table><tr><th>Vùng</th><th>Cơ</th></tr><tr><td><b>Mô cái</b> (phía trong)</td><td>giạng ngón cái, gấp ngón cái ngắn, khép ngón cái</td></tr><tr><td><b>Mô gan chân</b> (giữa)</td><td>gấp các ngón chân ngắn, vuông gan chân, các cơ giun</td></tr><tr><td><b>Mô út</b> (phía ngoài)</td><td>giạng ngón út, gấp ngón út ngắn, đối chiếu ngón út</td></tr></table><p>Sâu nhất là <b>các cơ gian cốt</b>, nằm giữa các xương đốt bàn. Sách xếp theo <b>bốn lớp</b> từ nông vào sâu, slide và LAB chia theo vùng (†).</p>",
+  "vs": "Bàn chân đẩy đất bằng ngón cái và giữ thăng bằng bằng bờ ngoài. Mỗi bờ có một nhóm cơ riêng, còn nhóm giữa gấp các ngón còn lại để bám đất. (†)",
+  "ls": "(!!) Khi tìm trên xác, lật cân gan chân ra là gặp ngay ba cơ lớp nông, mỗi cơ thuộc một vùng: <b>giạng ngón cái, gấp các ngón chân ngắn, giạng ngón út</b>. (†)",
+  "s": "Sách tr. 152–155; LAB 4",
+  "cam": [-85, -90, 20, 180, -88, 120],
+  "xuong": ["ban", "chay", "mac"],
+  "coHoi": ["c37459", "c45971", "c45973", "c46018", "c46020", "c37461", "c37465", "c37717", "c37719", "c37485", "c37483", "c37463", "c37471", "c86034"],
+  "mauCo": {"c37459": "#d8574a", "c45971": "#d8574a", "c45973": "#d8574a", "c46018": "#d8574a", "c46020": "#d8574a", "c37461": "#e0a43a", "c37465": "#e0a43a", "c37717": "#e0a43a", "c37719": "#e0a43a", "c37485": "#e0a43a", "c37483": "#e0a43a", "c37463": "#5b8fd0", "c37471": "#5b8fd0", "c86034": "#5b8fd0"},
+  "moC": 0.95,
+  "go": ["giang ngon cai", "gap cac ngon chan ngan", "giang ngon ut"],
+  "mau": "mô cái: giạng, gấp ngắn, khép ngón cái; mô gan chân: gấp các ngón chân ngắn, vuông gan chân, giun; mô út: giạng, gấp ngắn, đối chiếu ngón út",
+  "lab": [["Mô cái", "@c37459"], ["Mô gan chân", "@c37461"], ["Mô út", "@c37463"]]
+ },
+ {
   "id": "cg-lech1",
   "ten": "Slide và sách khác nhau (hông, đùi)",
   "loai": "hoi",

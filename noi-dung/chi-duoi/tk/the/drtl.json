@@ -120,6 +120,25 @@
   "lab": [["TL2, TL3, TL4", "r_l3", 0.4], ["TK đùi", "dui", 0.86], ["ĐM đùi", "a_dui", 0.35], ["TK hiển", "hien", 0.6], ["Cơ may", "@c22354", [-95, -140, 800]], ["Cơ lược", "@c22450"], ["Cơ thẳng đùi", "@c38928", [-112, -150, 650]], ["Cơ rộng ngoài", "@c38930", [-140, -115, 620]], ["Cơ rộng trong", "@c38932", [-62, -125, 540]]]
  },
  {
+  "id": "dui-bt",
+  "ten": "Các nhánh bì trước của thần kinh đùi",
+  "loai": "hoi",
+  "q": "Các nhánh đang sáng tách từ phần trước thần kinh đùi rồi ra da. Tên các nhánh, và cho da vùng nào?",
+  "a": "<p><b>Các nhánh bì trước</b> của thần kinh đùi.</p><ul><li>Hai nhánh tới da <b>mặt trước đùi</b>, có khi chung một thân gọi là <b>thần kinh bì đùi trung gian</b>; nhánh ngoài thường xuyên qua <b>cơ may</b></li><li>Một nhánh tới da <b>mặt trong đùi</b>, gọi là <b>thần kinh bì đùi trong</b></li></ul>",
+  "vs": "Thần kinh đùi đã nằm sẵn ở mặt trước đùi để nuôi cơ tứ đầu, nên da ngay phía trước dùng luôn nhánh của nó. Mặt ngoài đùi ở xa hơn thì có dây bì đùi ngoài riêng. (†)",
+  "ls": "Tê mặt trước đùi <b>kèm yếu duỗi gối</b> là hỏng thần kinh đùi. Tê mặt ngoài đùi mà cơ không yếu là hỏng <b>thần kinh bì đùi ngoài</b>. (†)",
+  "s": "Sách tr. 456; LAB 4",
+  "cam": [-85, -125, 700, -12, 3, 230],
+  "hot": ["bdt1", "bdt2", "bdtr"],
+  "ctx": ["dui", "a_dui"],
+  "xuong": ["chau", "cung", "dui", "bche"],
+  "coSau": ["c22354"],
+  "moC": 0.3,
+  "go": ["nhanh bi truoc", "mat truoc dui", "mat trong dui"],
+  "mau": "các nhánh bì trước, da mặt trước đùi và mặt trong đùi",
+  "lab": [["Bì đùi trung gian", "bdt1", 0.6], ["Bì đùi trong", "bdtr", 0.6]]
+ },
+ {
   "id": "hien",
   "ten": "Thần kinh hiển",
   "loai": "khuyet",

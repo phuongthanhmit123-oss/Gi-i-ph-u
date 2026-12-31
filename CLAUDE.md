@@ -80,7 +80,7 @@ Mỗi sơ đồ có `id`, `t` tên, `s` một câu tóm tắt, `cot` tên các c
 3. Thêm khoá phần vào đúng vùng trong `noi-dung/trang.json`. Không cần sửa mã trang.
 
 ## Thêm mô hình 3D
-Trang hiện có mô hình chi dưới bên phải. Cấu trúc mới thêm từ file `.obj`:
+Trang có sẵn mô hình trong `web/mo-hinh/`, đều là bên phải cơ thể. Cấu trúc mới thêm từ file `.obj`:
 ```
 python3 cong-cu/doi_obj.py canh-tay.obj canh-tay --ten "Xương cánh tay" --loai xuong --nguon "BodyParts3D, © The Database Center for Life Science" --giay-phep "CC BY 4.0"
 ```

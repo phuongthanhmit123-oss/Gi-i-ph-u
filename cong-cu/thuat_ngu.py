@@ -29,7 +29,7 @@ M=[
  (r'xương đốt bàn I, II, 3'+W,'xương đốt bàn I, II, III'),(r'lược xương mu(</b>)? \(lược xương mu\)',r'lược xương mu\1'),(r'Tên theo Mẫu LAB 2\. Sách gọi là xương thuyền, Sách của trường Y khác dùng cả hai tên\.','Mẫu LAB 2 gọi là xương ghe. Đó là cùng một xương.'),
  (r'nhánh trước(?= của (?:<b>)?TL)','ngành trước'),
  (r'(?<!lồi )(?<!mấu )củ ngồi'+W,'ụ ngồi'),(r'lồi củ ngồi'+W,'ụ ngồi'),
- (r'uỷ','ủy'),(r'([hk])oá'+W,r'\1óa'),
+ (r'uỷ(?!u)','ủy'),(r'([hk])oá'+W,r'\1óa'),
 ]
 C=[(re.compile(a,re.I),b) for a,b in M]
 def hoa(m,b):

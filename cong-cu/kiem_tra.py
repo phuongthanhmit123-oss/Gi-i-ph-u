@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -56,7 +56,7 @@ def so(v, n=None): return isinstance(v, list) and (n is None or len(v) == n) and
 def mo_hinh():
     M = KHO / 'web/mo-hinh'; J = lambda f: doc(M / f) or {}
     R, X = {}, {'l5'} | set(BAN)
-    for f in ('chau', 'dui', 'chay', 'mac', 'phu', 'ban'):
+    for f in sorted(p.stem[6:] for p in M.glob('xuong-*.json')):
         o = J(f'xuong-{f}.json'); R[f] = set(o.get('R', {})) | set(o.get('L', {})) | {'*'}
         X |= set(o.get('G') or {f: 0})
     D = J('them/danh-muc.json')
@@ -81,7 +81,7 @@ def the(t, noi, M):
     if t.get('loai') == 'khuyet' and '{{' not in str(t.get('q')): loi(f'{noi}: thẻ khuyet cần chỗ trống {{{{...}}}}')
     tron(t.get('ten'), f'{noi}, ten')
     if isinstance(t.get('ten'), str): nhac_ten(t['ten'], f'{noi}, ten')
-    if 'tenKhac' in t: tron(t['tenKhac'], f'{noi}, tenKhac')
+    if 'tenKhac mauR' in t: tron(t['tenKhac mauR'], f'{noi}, tenKhac mauR')
     for k in ('q', 'a', 'vs', 'ls', 's', 'cb', 'mau'):
         if k in t: chu(t[k], f'{noi}, {k}')
     for g in t.get('go', []):

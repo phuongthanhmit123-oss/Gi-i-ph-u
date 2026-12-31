@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -72,7 +72,7 @@ def mo_hinh():
         if v.get('loai') not in ('xuong', 'co', 'than-kinh', 'dong-mach', 'tinh-mach', 'khac'): loi(f'Mô hình thêm {k}: loai không hợp lệ')
         o = J(f'them/{k}.json')
         if o and not {'lo', 'sc', 'v', 'f'} <= set(o): loi(f'Mô hình thêm {k}: file lưới thiếu lo, sc, v hoặc f')
-    return dict(R=R, xuong=X, co={o['id'] for p in M.glob('co*.json') for o in J(p.name)}, day=set(J('day.json')), da=set(J('da.json').get('g', {})),
+    return dict(R=R, xuong=X, co={o['id'] for p in M.glob('co*.json') for o in J(p.name)}, day={k for p in M.glob('day*.json') for k in J(p.name)}, da={k for p in M.glob('da*.json') if not p.name.startswith('day') for k in J(p.name).get('g', {})},
                 khop=set(J('khop.json')), tam={o['id'] for o in J('tam.json').get('tam', [])}, them=set(D))
 def the(t, noi, M):
     if not isinstance(t, dict): return loi(f'{noi}: phải là một mục {{...}}')
@@ -85,7 +85,7 @@ def the(t, noi, M):
     if t.get('loai') == 'khuyet' and '{{' not in str(t.get('q')): loi(f'{noi}: thẻ khuyet cần chỗ trống {{{{...}}}}')
     tron(t.get('ten'), f'{noi}, ten')
     if isinstance(t.get('ten'), str): nhac_ten(t['ten'], f'{noi}, ten')
-    if 'tenKhac mauR' in t: tron(t['tenKhac mauR'], f'{noi}, tenKhac mauR')
+    if 'tenKhac mauR mauDay' in t: tron(t['tenKhac mauR mauDay'], f'{noi}, tenKhac mauR mauDay')
     for k in ('q', 'a', 'vs', 'ls', 's', 'cb', 'mau'):
         if k in t: chu(t[k], f'{noi}, {k}')
     for g in t.get('go', []):

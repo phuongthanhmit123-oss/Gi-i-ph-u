@@ -67,6 +67,7 @@ Phần hiển thị trên mô hình, đều không bắt buộc:
 | `da`, `daHoi`, `moDa` | Vùng da ở mặt sau, bản đồ da ở mặt hỏi, độ mờ |
 | `them`, `themHoi`, `themSau` | Mô hình thêm: hiện sẵn, đỏ (đang hỏi), chỉ hiện ở mặt sau |
 | `mo`, `moC` | Độ mờ từng cấu trúc, độ mờ chung của cơ |
+| `mauDay` | Màu riêng cho từng dây thần kinh |
 | `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
 
 Khoá hợp lệ nằm trong `web/mo-hinh/`. Cách nhanh nhất là chép phần hiển thị của một thẻ gần đó rồi chỉnh. `kiem_tra.py` báo mọi khoá không tồn tại.

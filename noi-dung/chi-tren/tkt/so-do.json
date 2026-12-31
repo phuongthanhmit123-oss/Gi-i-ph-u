@@ -1,0 +1,459 @@
+[
+ {
+  "id": "nt1",
+  "t": "Đám rối cánh tay",
+  "s": "Trộn sợi ở cổ để một rễ hỏng thì cơ chưa liệt hẳn",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đưa sợi từ tủy sống vào tay"
+   },
+   {
+    "q": "Tay cần sợi từ những rễ nào?",
+    "a": "<b>C5, C6, C7, C8, N1</b>, đều là nhánh trước."
+   },
+   {
+    "q": "Năm rễ hợp thành ba thân nào?",
+    "a": "<button class=\"lk\" data-the=\"tkt-re\">Ba thân</button>: trên <b>C5 + C6</b>, giữa <b>C7</b>, dưới <b>C8 + N1</b>."
+   },
+   {
+    "q": "Kéo cổ xa vai thì hỏng thân nào?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lstren\">Thân trên</button>: mất giạng vai, xoay ngoài, gấp khuỷu."
+   },
+   {
+    "v": "2. Tách sợi gấp và sợi duỗi"
+   },
+   {
+    "q": "Vì sao mỗi thân tách hai phần?",
+    "a": "Phần <b>trước</b> cho cơ gấp, phần <b>sau</b> cho cơ duỗi."
+   },
+   {
+    "q": "Sáu phần tạo ba bó thế nào?",
+    "a": "Ba phần sau thành <b>bó sau</b>. Phần trước thân trên và giữa thành <b>bó ngoài</b>, thân dưới thành <b>bó trong</b>."
+   },
+   {
+    "q": "Hỏng bó sau thì mất gì?",
+    "a": "Mất cả delta và các cơ duỗi (†)."
+   },
+   {
+    "v": "3. Đi cùng động mạch qua nách"
+   },
+   {
+    "q": "Ba bó gọi tên theo cái gì?",
+    "a": "Theo vị trí quanh <b>động mạch nách</b>, đúng nhất ở <button class=\"lk\" data-the=\"tkt-duoidon\">sau cơ ngực bé</button>."
+   },
+   {
+    "q": "Đám rối chui ra từ khe nào ở cổ?",
+    "a": "Giữa <b>cơ bậc thang trước và giữa</b>."
+   },
+   {
+    "q": "Xương sườn cổ ép vào đâu?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lsduoi\">Thân dưới</button>: yếu bàn tay, tê mặt trong cẳng tay."
+   },
+   {
+    "v": "4. Chia về từng vùng"
+   },
+   {
+    "q": "Mỗi bó cho nhánh tận nào?",
+    "a": "Ngoài: <b>cơ bì</b>, rễ ngoài dây giữa. Trong: <b>trụ</b>, rễ trong dây giữa. Sau: <b>nách, quay</b>."
+   },
+   {
+    "q": "Nhánh bên của từng bó?",
+    "a": "Ngoài 1: ngực ngoài. Trong 3: ngực trong, hai dây bì trong. Sau 3: dưới vai trên, ngực lưng, dưới vai dưới."
+   },
+   {
+    "q": "Tổn thương ở rễ khác ở dây chỗ nào?",
+    "a": "Ở rễ thì yếu nhiều cơ rải rác, ở dây thì mất gọn một nhóm (†)."
+   }
+  ],
+  "meo": [
+   "Đếm từ gốc tới ngọn: <b>5 rễ, 3 thân, 6 phần, 3 bó, 5 nhánh tận</b>.",
+   "Slide đếm 7 nhánh tận vì thêm hai dây bì trong."
+  ]
+ },
+ {
+  "id": "nt2",
+  "t": "Các nhánh bên quanh vai",
+  "s": "Cơ nào giữ và xoay vai thì lấy dây ngay từ gốc đám rối",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Kéo vai về sau"
+   },
+   {
+    "q": "Dây nào cho cơ trám và nâng vai?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lungvai\">Thần kinh lưng vai</button>, từ rễ <b>C5</b>."
+   },
+   {
+    "q": "Vì sao một dây lo được cả ba cơ?",
+    "a": "Ba cơ xếp dọc bờ trong xương vai, dây chạy dọc theo đó."
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Kéo vai về sau yếu (†)."
+   },
+   {
+    "v": "2. Đẩy vai ra trước"
+   },
+   {
+    "q": "Dây nào cho cơ răng trước?",
+    "a": "<button class=\"lk\" data-the=\"tkt-ngucdai\">Thần kinh ngực dài</button>, từ rễ <b>C5, C6, C7</b>."
+   },
+   {
+    "q": "Vì sao dây dài và dễ hỏng?",
+    "a": "Phải chạy dọc mặt nông của cơ trên thành ngực."
+   },
+   {
+    "q": "Hỏng thì thấy gì?",
+    "a": "<b>Xương vai cánh</b> khi chống tay vào tường (†)."
+   },
+   {
+    "v": "3. Khởi động giạng và xoay ngoài"
+   },
+   {
+    "q": "Dây nào cho trên gai và dưới gai?",
+    "a": "<button class=\"lk\" data-the=\"tkt-trenvai\">Thần kinh trên vai</button>, từ <b>thân trên</b>."
+   },
+   {
+    "q": "Dây ra sau xương vai bằng lối nào?",
+    "a": "Qua <b>khuyết trên vai</b>."
+   },
+   {
+    "q": "Kẹt ở đó thì mất gì?",
+    "a": "Khởi động giạng và xoay ngoài yếu (†)."
+   },
+   {
+    "v": "4. Khép và xoay trong"
+   },
+   {
+    "q": "Cơ ngực lớn nhận mấy dây?",
+    "a": "Hai: <button class=\"lk\" data-the=\"tkt-ngucngoai\">ngực ngoài</button> và <button class=\"lk\" data-the=\"tkt-nguctrong\">ngực trong</button>."
+   },
+   {
+    "q": "Ba nhánh bên của bó sau cho cơ nào?",
+    "a": "Dưới vai trên và dưới cho <b>cơ dưới vai</b>, dây dưới thêm <b>tròn lớn</b>, ngực lưng cho <b>lưng rộng</b>."
+   },
+   {
+    "q": "Vét hạch nách dễ chạm dây nào?",
+    "a": "<b>Ngực dài</b> và <b>ngực lưng</b> (†)."
+   }
+  ],
+  "meo": [
+   "Từ rễ có hai dây có tên: lưng vai, ngực dài. Từ thân trên có hai dây: trên vai, cơ dưới đòn."
+  ]
+ },
+ {
+  "id": "nt3",
+  "t": "Thần kinh giữa",
+  "s": "Dây của động tác nhón và cầm",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đi từ nách tới giữa cẳng tay"
+   },
+   {
+    "q": "Dây có mấy rễ, từ bó nào?",
+    "a": "Hai: từ <b>bó ngoài</b> và <b>bó trong</b>, hợp ở ngoài động mạch nách."
+   },
+   {
+    "q": "Dây đổi bên với động mạch cánh tay ra sao?",
+    "a": "<button class=\"lk\" data-the=\"tkt-giuact\">Ngoài, bắt chéo trước, rồi trong</button>."
+   },
+   {
+    "q": "Ở cánh tay dây có cho nhánh không?",
+    "a": "Không (sách của trường Y khác)."
+   },
+   {
+    "v": "2. Gấp ngón và sấp"
+   },
+   {
+    "q": "Dây chui giữa hai đầu cơ nào?",
+    "a": "<b>Cơ sấp tròn</b>, rồi giữa cơ gấp các ngón tay nông và sâu."
+   },
+   {
+    "q": "Nhánh nào lo lớp sâu?",
+    "a": "<button class=\"lk\" data-the=\"tkt-gct\">Thần kinh gian cốt trước</button>: gấp ngón cái dài, phần ngoài gấp sâu, sấp vuông."
+   },
+   {
+    "q": "Ép ở cơ sấp tròn thì khác gì ở cổ tay?",
+    "a": "Yếu <b>mọi</b> cơ của dây và tê cả <b>gan tay</b>."
+   },
+   {
+    "v": "3. Đối chiếu ngón cái"
+   },
+   {
+    "q": "Nhánh cơ ở gan tay cho cơ nào?",
+    "a": "Giạng ngón cái ngắn, đối chiếu, đầu nông gấp ngón cái ngắn."
+   },
+   {
+    "q": "Còn hai cơ nào ở bàn tay?",
+    "a": "Cơ giun <b>I, II</b>."
+   },
+   {
+    "q": "Đứt ở cổ tay thì bàn tay ra sao?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lsgiua\">Bàn tay khỉ</button>, mô cái teo."
+   },
+   {
+    "v": "4. Sờ bằng ba đầu ngón"
+   },
+   {
+    "q": "Vùng da ở gan tay?",
+    "a": "<b>Ba ngón rưỡi</b> phía ngoài."
+   },
+   {
+    "q": "Vì sao dây dễ bị ép ở cổ tay?",
+    "a": "Ống cổ tay thành cứng, chung với gân gấp."
+   },
+   {
+    "q": "Vì sao ống cổ tay hẹp mà gan tay không tê?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lsoct\">Nhánh gan tay</button> tách trên hãm gân gấp, không qua ống."
+   }
+  ],
+  "meo": [
+   "Ra nông ở trên hãm gân gấp khoảng <b>5 cm</b>, nên vết cắt cổ tay dễ đứt dây."
+  ]
+ },
+ {
+  "id": "nt4",
+  "t": "Thần kinh trụ",
+  "s": "Dây của nắm chặt và xòe, khép ngón",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Đi dọc phía trong tới ngón út"
+   },
+   {
+    "q": "Từ bó nào?",
+    "a": "<b>Bó trong</b>."
+   },
+   {
+    "q": "Ở giữa cánh tay dây ra sau bằng cách nào?",
+    "a": "Xuyên <b>vách gian cơ trong</b> cùng động mạch bên trụ trên."
+   },
+   {
+    "q": "Va khuỷu bị tê ngón út vì sao?",
+    "a": "Dây nằm nông trong <button class=\"lk\" data-the=\"tkt-trukh\">rãnh thần kinh trụ</button>."
+   },
+   {
+    "v": "2. Giữ cổ tay khi nắm"
+   },
+   {
+    "q": "Ở cẳng tay dây cho cơ nào?",
+    "a": "<b>Một cơ rưỡi</b>: gấp cổ tay trụ, phần trong gấp các ngón tay sâu."
+   },
+   {
+    "q": "Dây vào cẳng tay qua đâu?",
+    "a": "Giữa hai đầu <b>cơ gấp cổ tay trụ</b>."
+   },
+   {
+    "q": "Ở cổ tay, dây nằm trước hay sau hãm gân gấp?",
+    "a": "<b>Trước</b>, ngoài xương đậu, nên không bị ép trong ống cổ tay."
+   },
+   {
+    "v": "3. Xòe, khép và giữ ngón thẳng"
+   },
+   {
+    "q": "Nhánh nào lo cơ gian cốt?",
+    "a": "<button class=\"lk\" data-the=\"tkt-trusau\">Nhánh sâu</button>, đi theo cung động mạch gan tay sâu."
+   },
+   {
+    "q": "Kể đủ cơ của nhánh này.",
+    "a": "Mô út, gian cốt, giun <b>III, IV</b>, khép ngón cái, đầu sâu gấp ngón cái ngắn."
+   },
+   {
+    "q": "Mất thì ngón IV, V ra sao?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lstru\">Bàn tay vuốt</button>: gốc ngón ngửa, đầu ngón cong."
+   },
+   {
+    "v": "4. Cảm giác phía ngón út"
+   },
+   {
+    "q": "Mặt gan do nhánh nào?",
+    "a": "<b>Nhánh nông</b>: một ngón rưỡi. Nhánh gan tay: da mô út."
+   },
+   {
+    "q": "Mu tay do nhánh nào, tách ở đâu?",
+    "a": "<b>Nhánh mu tay</b>, trên cổ tay khoảng <b>5 cm</b>."
+   },
+   {
+    "q": "Mu tay còn cảm giác thì hỏng ở đâu?",
+    "a": "Ở cổ tay, dưới chỗ tách nhánh mu tay (†)."
+   }
+  ],
+  "meo": [
+   "Thử nhanh: xòe và khép các ngón."
+  ]
+ },
+ {
+  "id": "nt5",
+  "t": "Thần kinh quay",
+  "s": "Một dây lo mọi động tác duỗi",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Từ nách ra sau cánh tay"
+   },
+   {
+    "q": "Từ bó nào, ở phía nào động mạch nách?",
+    "a": "<b>Bó sau</b>, ở <b>sau</b> động mạch."
+   },
+   {
+    "q": "Dây đi cùng mạch nào, trong rãnh nào?",
+    "a": "<b>Động mạch cánh tay sâu</b>, <button class=\"lk\" data-the=\"tkt-quayranh\">rãnh thần kinh quay</button>."
+   },
+   {
+    "q": "Gãy thân xương cánh tay thì sao?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lsquay\">Bàn tay rơi</button>, tam đầu thường còn."
+   },
+   {
+    "v": "2. Duỗi khuỷu"
+   },
+   {
+    "q": "Cơ tam đầu nhận nhánh ở đâu?",
+    "a": "Từ cao, trước khi dây vào sâu trong rãnh (†)."
+   },
+   {
+    "q": "Khi nào tam đầu mới liệt?",
+    "a": "Khi hỏng ở <b>nách</b>, như đi nạng lâu."
+   },
+   {
+    "q": "Cơ gấp khuỷu nào lại do dây quay?",
+    "a": "<b>Cánh tay quay</b>, thêm phần ngoài cơ cánh tay."
+   },
+   {
+    "v": "3. Duỗi cổ tay và ngón"
+   },
+   {
+    "q": "Dây ra trước khuỷu bằng cách nào?",
+    "a": "Xuyên <b>vách gian cơ ngoài</b>."
+   },
+   {
+    "q": "Nhánh nào ra sau cẳng tay?",
+    "a": "<button class=\"lk\" data-the=\"tkt-quaysau\">Nhánh sâu</button>, giữa hai lớp <b>cơ ngửa</b>, rồi thành <b>gian cốt sau</b>."
+   },
+   {
+    "q": "Kẹt trong cơ ngửa thì sao?",
+    "a": "Không duỗi được ngón mà <b>không tê</b> (†)."
+   },
+   {
+    "v": "4. Cảm giác mặt sau"
+   },
+   {
+    "q": "Ba nhánh bì ở cánh tay?",
+    "a": "Bì cánh tay sau, bì cánh tay dưới ngoài, bì cẳng tay sau."
+   },
+   {
+    "q": "Nhánh nông đi dưới cơ nào?",
+    "a": "<b>Cánh tay quay</b>, ở ngoài động mạch quay."
+   },
+   {
+    "q": "Đeo vòng chặt ép nhánh nông thì sao?",
+    "a": "Tê mu tay phía ngón cái, không yếu cơ (†)."
+   }
+  ],
+  "meo": [
+   "Nắm chặt cần cổ tay duỗi, nên hỏng dây quay thì tay nắm cũng yếu."
+  ]
+ },
+ {
+  "id": "nt6",
+  "t": "Nách, cơ bì và cách tìm dây hỏng",
+  "s": "Từ động tác mất suy ra dây, từ chỗ gãy suy ra dây",
+  "cot": [
+   "Chức năng cần gì",
+   "Vì sao phải như vậy",
+   "Cấu trúc cần nhớ",
+   "Nếu bị hỏng"
+  ],
+  "o": [
+   {
+    "v": "1. Giạng vai"
+   },
+   {
+    "q": "Dây nào cho delta và tròn bé?",
+    "a": "<button class=\"lk\" data-the=\"tkt-nach\">Thần kinh nách</button>, từ <b>bó sau</b>."
+   },
+   {
+    "q": "Dây ra sau vai qua đâu?",
+    "a": "<b>Lỗ tứ giác</b>, cùng mạch mũ cánh tay sau, vòng quanh cổ phẫu thuật."
+   },
+   {
+    "q": "Gãy cổ phẫu thuật thì thấy gì?",
+    "a": "<button class=\"lk\" data-the=\"tkt-lsnach\">Vai xẹp</button>, tê mặt ngoài vai."
+   },
+   {
+    "v": "2. Gấp khuỷu"
+   },
+   {
+    "q": "Dây nào cho nhị đầu và cơ cánh tay?",
+    "a": "<button class=\"lk\" data-the=\"tkt-cobi\">Thần kinh cơ bì</button>, từ <b>bó ngoài</b>."
+   },
+   {
+    "q": "Dây xuyên cơ nào?",
+    "a": "<b>Cơ quạ cánh tay</b>."
+   },
+   {
+    "q": "Xuống cẳng tay thành gì, hỏng thì tê đâu?",
+    "a": "<b>Bì cẳng tay ngoài</b>, tê mặt ngoài cẳng tay."
+   },
+   {
+    "v": "3. Cảm giác mặt trong"
+   },
+   {
+    "q": "Hai dây da của bó trong?",
+    "a": "<button class=\"lk\" data-the=\"tkt-bict\">Bì cánh tay trong</button> và <button class=\"lk\" data-the=\"tkt-bicg\">bì cẳng tay trong</button>."
+   },
+   {
+    "q": "Dây nào ra nông cùng tĩnh mạch nền?",
+    "a": "<b>Bì cẳng tay trong</b>."
+   },
+   {
+    "q": "Chạm dây khi lấy máu thì sao?",
+    "a": "Buốt dọc phía trong cẳng tay (†)."
+   },
+   {
+    "v": "4. Nhìn bàn tay đoán dây"
+   },
+   {
+    "q": "Bàn tay rơi, khỉ, vuốt là dây nào?",
+    "a": "<b>Quay, giữa, trụ</b>."
+   },
+   {
+    "q": "Vì sao mỗi dây một dáng?",
+    "a": "Nhóm cơ đối lại còn khỏe kéo bàn tay về phía nó."
+   },
+   {
+    "q": "Gãy xương cánh tay ở ba mức hỏng dây nào?",
+    "a": "Cổ phẫu thuật: <b>nách</b>. Thân: <b>quay</b>. Mỏm trên lồi cầu trong: <b>trụ</b>."
+   }
+  ],
+  "meo": [
+   "Xem lại bảng: <button class=\"lk\" data-the=\"tkt-cap\">năm dây, nhìn một bảng</button>."
+  ]
+ }
+]

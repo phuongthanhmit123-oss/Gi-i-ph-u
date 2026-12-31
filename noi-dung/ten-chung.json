@@ -16,7 +16,18 @@
   "gct": "#b57ad0",
   "gcn": "#4c9be0",
   "k": "#cdbba6",
-  "bdt": "#5a8fd6"
+  "bdt": "#5a8fd6",
+  "u_k": "#cfc3b6",
+  "u_nach": "#7f8fd0",
+  "u_cts": "#5b8fd6",
+  "u_ctnd": "#c4574a",
+  "u_ctays": "#8d9a63",
+  "u_ctt": "#f2a25c",
+  "u_ctayt": "#a98bd8",
+  "u_ctayn": "#5fbf8f",
+  "u_qn": "#f08aa5",
+  "u_giua": "#e8c33c",
+  "u_tru": "#4fb7d9"
  },
  "tda": {
   "chv": "TK chậu – hạ vị",
@@ -33,7 +44,18 @@
   "bds": "TK bì đùi sau",
   "got": "Nhánh gót trong (TK chày)",
   "gct": "TK gan chân trong",
-  "gcn": "TK gan chân ngoài"
+  "gcn": "TK gan chân ngoài",
+  "u_k": "Vùng của các thần kinh trên đòn (đám rối cổ)",
+  "u_nach": "TK nách",
+  "u_cts": "TK bì cánh tay sau (quay)",
+  "u_ctnd": "TK bì cánh tay dưới ngoài (quay)",
+  "u_ctays": "TK bì cẳng tay sau (quay)",
+  "u_ctt": "TK bì cánh tay trong",
+  "u_ctayt": "TK bì cẳng tay trong",
+  "u_ctayn": "TK bì cẳng tay ngoài (cơ bì)",
+  "u_qn": "Nhánh nông TK quay",
+  "u_giua": "TK giữa",
+  "u_tru": "TK trụ"
  },
  "tenCo": {
   "c22328": "Cơ mông lớn",
@@ -164,6 +186,9 @@
   "t_gcgan": "Các cơ gian cốt gan tay",
   "t_gcmu": "Các cơ gian cốt mu tay",
   "t_hamgap": "Hãm gân gấp",
-  "t_mang": "Màng gian cốt cẳng tay"
+  "t_mang": "Màng gian cốt cẳng tay",
+  "t_vm": "Cơ vai móng",
+  "t_btg": "Cơ bậc thang giữa",
+  "t_btt": "Cơ bậc thang trước"
  }
 }

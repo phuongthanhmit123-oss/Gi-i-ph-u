@@ -15,7 +15,8 @@
   "co": ["t_ngucbe", "t_rang", "t_duoivai", "t_tronlon", "t_tam_dai", "t_qua", "t_duoidon"],
   "moC": 0.92,
   "lab": [["Cơ ngực bé", "#", [-114, -146.8, 1267.1]], ["Cơ răng trước", "#", [-140.2, -112, 1225.4]], ["Cơ dưới vai", "#", [-149.7, -89.4, 1319.5]], ["Cơ tròn lớn", "#", [-128, -19.1, 1225.6]], ["Đầu dài cơ tam đầu", "#", [-170.8, -48.8, 1168.6]], ["Cơ quạ cánh tay", "#", [-164.1, -83.6, 1257.3]], ["Cơ dưới đòn", "#", [-56, -137.2, 1336.2]]],
-  "mauR": 1
+  "mauR": 1,
+  "hotSau": ["u_bo_ngoai", "u_bo_trong", "u_bo_sau", "a_unach"]
  },
  {
   "id": "ctv-lo",
@@ -34,7 +35,8 @@
   "moC": 0.55,
   "lab": [["Cơ tròn bé", "#", [-144.4, -16.5, 1290.7]], ["Cơ tròn lớn", "#", [-102.9, 7.5, 1226.4]], ["Đầu dài cơ tam đầu", "#", [-173.6, -22.3, 1226]]],
   "mauR": 1,
-  "khop": ["lotugiac"]
+  "khop": ["lotugiac"],
+  "hotSau": ["u_nachtk", "u_n_truoc"]
  },
  {
   "id": "ctv-tgvai",
@@ -74,7 +76,8 @@
   "lab": [["Cơ tròn bé", "#", [-144.4, -16.5, 1290.7]], ["Cơ tròn lớn", "#", [-102.9, 7.5, 1226.4]], ["Đầu dài cơ tam đầu", "#", [-173.6, -22.3, 1226]]],
   "mauR": 1,
   "khop": ["khetamgiac"],
-  "tenKhac": "tam giác cánh tay tam đầu (sách của trường Y khác)"
+  "tenKhac": "tam giác cánh tay tam đầu (sách của trường Y khác)",
+  "hotSau": ["u_quay"]
  },
  {
   "id": "ctv-dai",
@@ -112,7 +115,8 @@
   "moC": 0.4,
   "lab": [["Cơ cánh tay", "@t_canhtay", [-195, -85, 1110]], ["Đầu trong cơ tam đầu", "@t_tam_tr", [-185, -45, 1110]], ["Vách gian cơ trong", "#", [-176.8, -62.8, 1136.6]]],
   "mauR": 1,
-  "khop": ["vachtrong"]
+  "khop": ["vachtrong"],
+  "hotSau": ["u_tru"]
  },
  {
   "id": "ctv-vn",
@@ -131,7 +135,8 @@
   "moC": 0.4,
   "lab": [["Cơ cánh tay", "@t_canhtay", [-225, -75, 1110]], ["Đầu ngoài cơ tam đầu", "@t_tam_ng", [-222, -35, 1160]], ["Vách gian cơ ngoài", "#", [-226.6, -51.8, 1136.6]]],
   "mauR": 1,
-  "khop": ["vachngoai"]
+  "khop": ["vachngoai"],
+  "hotSau": ["u_quay"]
  },
  {
   "id": "ctv-ong",
@@ -150,7 +155,8 @@
   "moC": 0.7,
   "lab": [["Cơ nhị đầu cánh tay", "#", [-163.2, -91.6, 1196.7]], ["Cơ quạ cánh tay", "#", [-145.4, -88.3, 1284.7]], ["Cơ cánh tay", "#", [-181.4, -73.7, 1099.4]], ["Đầu trong cơ tam đầu", "#", [-171.5, -55.3, 1119.3]]],
   "mauR": 1,
-  "khop": ["vachtrong"]
+  "khop": ["vachtrong"],
+  "hotSau": ["u_giua", "u_tru", "a_ucanhtay"]
  },
  {
   "id": "ctv-mnguc",
@@ -205,7 +211,8 @@
   "moC": 0.92,
   "lab": [["Hãm gân gấp", "#", [-252.3, -136.4, 807]], ["Gân cơ gấp các ngón tay nông", "#", [-257.1, -130.3, 787]], ["Gân cơ gấp các ngón tay sâu", "#", [-253.3, -122.9, 835.6]], ["Gân cơ gấp ngón cái dài", "#", [-285, -134.8, 791.6]]],
   "mauR": 1,
-  "mauCo": {"t_hamgap": "#e6d9bd"}
+  "mauCo": {"t_hamgap": "#e6d9bd"},
+  "hotSau": ["u_giua", "u_tru"]
  },
  {
   "id": "ctv-hduoi",

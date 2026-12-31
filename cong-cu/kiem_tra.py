@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -63,6 +63,8 @@ def mo_hinh():
     for f in sorted(p.stem[6:] for p in M.glob('xuong-*.json')):
         o = J(f'xuong-{f}.json'); R[f] = set(o.get('R', {})) | set(o.get('L', {})) | {'*'}
         X |= set(o.get('G') or {f: 0})
+    m = re.search(r'const NHOMX=\{(.*?)\};', (KHO / 'web/khung3d.js').read_text(encoding='utf-8'))
+    X |= set(re.findall(r'(?:^|,)(\w+):', m[1])) if m else set()  # tên nhóm xương: ban, so, than...
     D = J('them/danh-muc.json')
     for k, v in D.items():
         if not re.fullmatch('[a-z0-9-]+', k): loi(f'Mô hình thêm "{k}": tên chỉ gồm chữ thường không dấu, số, gạch nối')
@@ -85,11 +87,12 @@ def the(t, noi, M):
     if t.get('loai') == 'khuyet' and '{{' not in str(t.get('q')): loi(f'{noi}: thẻ khuyet cần chỗ trống {{{{...}}}}')
     tron(t.get('ten'), f'{noi}, ten')
     if isinstance(t.get('ten'), str): nhac_ten(t['ten'], f'{noi}, ten')
-    if 'tenKhac mauR mauDay' in t: tron(t['tenKhac mauR mauDay'], f'{noi}, tenKhac mauR mauDay')
+    if 'tenKhac mauR mauDay cat' in t: tron(t['tenKhac mauR mauDay cat'], f'{noi}, tenKhac mauR mauDay cat')
     for k in ('q', 'a', 'vs', 'ls', 's', 'cb', 'mau'):
         if k in t: chu(t[k], f'{noi}, {k}')
     for g in t.get('go', []):
         if not isinstance(g, str) or g != g.lower() or not g.isascii(): loi(f'{noi}: go "{g}" phải viết thường, không dấu')
+    if 'cat' in t and not so(t['cat'], 4): loi(f'{noi}: cat phải là 4 số')
     if not so(t.get('cam'), 6): loi(f'{noi}: cam phải là 6 số [x, y, z, yaw, pitch, nửa chiều cao]')
     for k, kho in dict(xuong='xuong', co='co', coHoi='co', coSau='co', hot='day', hotSau='day', ctx='day', da='da', khop='khop', tam='tam', them='them', themHoi='them', themSau='them').items():
         for x in t.get(k, []):

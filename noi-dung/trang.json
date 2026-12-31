@@ -20,9 +20,11 @@
    ]
   },
   {
-   "ten": "Đầu mặt cổ",
+   "ten": "Đầu mặt cổ, thân mình",
    "thu_muc": "dau-mat-co",
-   "phan": []
+   "phan": [
+    "xuongd"
+   ]
   }
  ]
 }

@@ -1,0 +1,549 @@
+[
+ {
+  "id": "xs1",
+  "t": "Hộp sọ và đường khớp",
+  "s": "Một cái hộp vừa cứng để che não, vừa lớn lên được theo não",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Che não ở mọi phía"
+   },
+   {
+    "q": "Hộp sọ gồm mấy xương, kể tên?",
+    "a": "<button class=\"lk\" data-the=\"xs-khoi\">8 xương</button>: trán, chẩm, bướm, sàng, <b>2 đỉnh, 2 thái dương</b>."
+   },
+   {
+    "q": "Phần mặt gồm mấy xương?",
+    "a": "<b>14 xương</b>, chỉ <button class=\"lk\" data-the=\"xs-hd\">hàm dưới</button> cử động được."
+   },
+   {
+    "q": "Đập vào thái dương nguy hiểm vì sao?",
+    "a": "<button class=\"lk\" data-the=\"xs-pterion\">Điểm thóp trước bên</button> mỏng và có <b>động mạch màng não giữa</b> ở mặt trong (†)."
+   },
+   {
+    "v": "2. Ghép các xương mà không cử động"
+   },
+   {
+    "q": "Ba đường khớp nào ở vòm sọ?",
+    "a": "<button class=\"lk\" data-the=\"xs-vanh\">Vành</button> (trán, đỉnh), <button class=\"lk\" data-the=\"xs-doc\">dọc</button> (hai đỉnh), <button class=\"lk\" data-the=\"xs-lambda\">lambda</button> (chẩm, đỉnh)."
+   },
+   {
+    "q": "Đường khớp trai nối gì với gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-trai\">Bờ dưới xương đỉnh</button> với phần trai <b>thái dương</b>."
+   },
+   {
+    "q": "Khớp liền quá sớm thì sao?",
+    "a": "Đầu biến dạng, vì não chỉ lớn được theo hướng còn mở (†)."
+   },
+   {
+    "v": "3. Co lại khi sinh, lớn theo não"
+   },
+   {
+    "q": "Thóp trước ở đâu, đóng khi nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-thoptr\">Vành gặp dọc</button>, <b>12 đến 18 tháng</b> (†)."
+   },
+   {
+    "q": "Thóp sau ở đâu, đóng khi nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-thops\">Dọc gặp lambda</button>, <b>2 đến 3 tháng</b> (†)."
+   },
+   {
+    "q": "Thóp phồng và trũng nói lên gì?",
+    "a": "Phồng: <b>tăng áp lực nội sọ</b>. Trũng: <b>mất nước</b> (†)."
+   },
+   {
+    "v": "4. Đỡ đáy não có ba bậc"
+   },
+   {
+    "q": "Ba hố nền sọ chứa gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-nen\">Trước</button>: thùy trán. Giữa: thùy thái dương. Sau: tiểu não, thân não."
+   },
+   {
+    "q": "Ranh giới giữa các hố là gì?",
+    "a": "Trước và giữa: <b>cánh nhỏ xương bướm</b>. Giữa và sau: <b>bờ trên phần đá</b>."
+   },
+   {
+    "q": "Vỡ nền sọ trước có dấu hiệu gì?",
+    "a": "Bầm quanh hai mắt, <b>chảy dịch não tủy qua mũi</b> (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Hai cặp dễ lẫn: glabella nằm giữa hai cung mày, nasion là chỗ xương mũi gặp xương trán."
+  ]
+ },
+ {
+  "id": "xs2",
+  "t": "Lỗ nền sọ và các dây sọ",
+  "s": "Biết lỗ thì suy ra dây, biết dây thì suy ra triệu chứng",
+  "cot": [
+   "Đi tới đâu",
+   "Qua lỗ nào",
+   "Xương nào",
+   "Hỏng thì sao"
+  ],
+  "o": [
+   {
+    "v": "1. Mũi và mắt"
+   },
+   {
+    "q": "Dây I và dây II qua đâu?",
+    "a": "I: <button class=\"lk\" data-the=\"xs-sang\">các lỗ sàng</button>. II: <button class=\"lk\" data-the=\"xs-thigiac\">ống thị giác</button>."
+   },
+   {
+    "q": "Xương nào chứa hai chỗ đó?",
+    "a": "Xương <b>sàng</b>, và <b>cánh nhỏ xương bướm</b>."
+   },
+   {
+    "q": "Hỏng thì mất gì?",
+    "a": "Mất <b>ngửi</b>, mất <b>nhìn</b> một bên (†)."
+   },
+   {
+    "v": "2. Vận nhãn và trán"
+   },
+   {
+    "q": "III, IV, V1, VI qua đâu?",
+    "a": "<button class=\"lk\" data-the=\"xs-omtr\">Khe ổ mắt trên</button>."
+   },
+   {
+    "q": "Khe nằm giữa phần nào?",
+    "a": "Giữa <b>cánh lớn, cánh nhỏ và thân</b> xương bướm."
+   },
+   {
+    "q": "Hội chứng khe này có gì?",
+    "a": "<b>Sụp mi, mắt đứng yên</b>, tê trán (†)."
+   },
+   {
+    "v": "3. Mặt và hàm"
+   },
+   {
+    "q": "V2 và V3 qua đâu?",
+    "a": "V2: <button class=\"lk\" data-the=\"xs-lotron\">lỗ tròn</button>. V3: <button class=\"lk\" data-the=\"xs-lobd\">lỗ bầu dục</button>. Sau ngoài đó là <button class=\"lk\" data-the=\"xs-logai\">lỗ gai</button>."
+   },
+   {
+    "q": "Ba lỗ này nằm trên phần nào?",
+    "a": "<b>Cánh lớn</b> xương bướm."
+   },
+   {
+    "q": "Hỏng V3 khác hỏng V2 thế nào?",
+    "a": "V3 có vận động: <b>hàm lệch về bên liệt</b> khi há miệng (†)."
+   },
+   {
+    "v": "4. Nghe và cơ mặt"
+   },
+   {
+    "q": "VII, VIII vào đâu? VII ra đâu?",
+    "a": "Vào <button class=\"lk\" data-the=\"xs-taitr\">lỗ tai trong</button>. VII ra ở <button class=\"lk\" data-the=\"xs-lotc\">lỗ trâm chũm</button>."
+   },
+   {
+    "q": "Xương nào?",
+    "a": "<b>Phần đá</b> xương thái dương."
+   },
+   {
+    "q": "Liệt VII ngoại biên thấy gì?",
+    "a": "Méo miệng, <b>mắt nhắm không kín</b> cùng bên (†)."
+   },
+   {
+    "v": "5. Hầu, tim, cổ, lưỡi"
+   },
+   {
+    "q": "IX, X, XI, XII qua đâu?",
+    "a": "IX, X, XI: <button class=\"lk\" data-the=\"xs-tmc\">lỗ tĩnh mạch cảnh</button>. XII: <button class=\"lk\" data-the=\"xs-hathiet\">ống hạ thiệt</button>."
+   },
+   {
+    "q": "Xương nào tạo hai lỗ đó?",
+    "a": "Lỗ cảnh: <b>phần đá và chẩm</b>. Ống hạ thiệt: <b>chẩm</b>."
+   },
+   {
+    "q": "Hỏng XII thì lưỡi ra sao?",
+    "a": "Thè lưỡi <b>lệch về bên liệt</b> (†)."
+   },
+   {
+    "v": "6. Tủy sống"
+   },
+   {
+    "q": "Hành não nối tủy ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"xs-lolon\">Lỗ lớn</button>."
+   },
+   {
+    "q": "Trước, bên, sau lỗ là phần nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-ch\">Phần nền, phần bên, trai chẩm</button>."
+   },
+   {
+    "q": "Tụt kẹt hạnh nhân gây gì?",
+    "a": "Ép hành não, <b>ngừng thở</b> (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Động mạch cảnh trong vào sọ qua ống động mạch cảnh, không chui qua lỗ rách (†).",
+   "Trên cánh lớn, từ trước ra sau: tròn, bầu dục, gai."
+  ]
+ },
+ {
+  "id": "xs3",
+  "t": "Xương hàm dưới và khớp thái dương hàm dưới",
+  "s": "Hàm phải vừa há như bản lề vừa trượt ra trước",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Tựa vào sọ"
+   },
+   {
+    "q": "Hai phía mặt khớp là gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-tmj\">Củ khớp, hố hàm dưới</button> với <b>chỏm hàm dưới</b>."
+   },
+   {
+    "q": "Vì sao cần đĩa khớp?",
+    "a": "Hai mặt đều lồi, <button class=\"lk\" data-the=\"xs-tmjdia\">đĩa</button> làm khít và <b>tách hai động tác</b>."
+   },
+   {
+    "q": "Đĩa lệch thì sao?",
+    "a": "Tiếng lục cục, nặng thì <b>kẹt hàm</b> (†)."
+   },
+   {
+    "v": "2. Há miệng"
+   },
+   {
+    "q": "Khoang nào xoay, khoang nào trượt?",
+    "a": "Khoang <b>dưới</b> xoay, khoang <b>trên</b> trượt."
+   },
+   {
+    "q": "Há to thì chỏm đi tới đâu?",
+    "a": "Trượt ra trước, tới dưới <button class=\"lk\" data-the=\"xs-cukhop\">củ khớp</button>."
+   },
+   {
+    "q": "Trượt quá củ khớp thì sao?",
+    "a": "<b>Trật khớp</b>, miệng há không khép lại được (†)."
+   },
+   {
+    "v": "3. Không lùi vào ống tai"
+   },
+   {
+    "q": "Dây nào chặn hàm lùi ra sau?",
+    "a": "<button class=\"lk\" data-the=\"xs-tmjdc\">Dây chằng ngoài</button>, từ củ khớp chạy xuống và ra sau."
+   },
+   {
+    "q": "Hai dây ở mặt trong là gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-tmjdc2\">Bướm hàm dưới, trâm hàm dưới</button>."
+   },
+   {
+    "q": "Ngã đập cằm hay gãy ở đâu?",
+    "a": "<b>Cổ lồi cầu</b>, hàm lệch về bên gãy (†)."
+   },
+   {
+    "v": "4. Cho cơ nhai bám"
+   },
+   {
+    "q": "Cơ thái dương và cơ cắn bám đâu?",
+    "a": "Thái dương: <button class=\"lk\" data-the=\"xs-vet\">mỏm vẹt</button>. Cắn: mặt ngoài <button class=\"lk\" data-the=\"xs-goc\">góc hàm</button>."
+   },
+   {
+    "q": "Cơ bám mặt trong góc hàm?",
+    "a": "<b>Chân bướm trong</b>."
+   },
+   {
+    "q": "Giữa mỏm vẹt và lồi cầu là gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-khuyethd\">Khuyết hàm dưới</button>, có mạch và thần kinh cơ cắn đi qua (†)."
+   },
+   {
+    "v": "5. Dẫn thần kinh tới răng"
+   },
+   {
+    "q": "Dây vào xương ở đâu, ra ở đâu?",
+    "a": "Vào <button class=\"lk\" data-the=\"xs-lohd\">lỗ hàm dưới</button>, ra <button class=\"lk\" data-the=\"xs-loicam\">lỗ cằm</button>."
+   },
+   {
+    "q": "Gây tê ở lỗ hàm dưới mất gì?",
+    "a": "Tê <b>nửa hàm dưới, môi dưới, cằm</b> cùng bên (†)."
+   },
+   {
+    "q": "Đường hàm móng ngăn gì với gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-hammong\">Trên</button>: hố dưới lưỡi. Dưới: hố dưới hàm."
+   }
+  ],
+  "meo": [
+   "Trật khớp thái dương hàm dưới: ấn xuống dưới trước, rồi đẩy ra sau (†)."
+  ]
+ },
+ {
+  "id": "xs4",
+  "t": "Xương hàm trên, ổ mắt và ổ mũi",
+  "s": "Tầng giữa mặt phải nhẹ, rỗng, mà vẫn chịu lực nhai",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Truyền lực nhai lên sọ"
+   },
+   {
+    "q": "Bốn mỏm xương hàm trên là gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-ht\">Trán, gò má, huyệt răng, khẩu cái</button>."
+   },
+   {
+    "q": "Xương gò má tựa vào những xương nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-goma\">Trán, hàm trên, bướm, thái dương</button>."
+   },
+   {
+    "q": "Gãy cung gò má gây gì?",
+    "a": "Lõm má, <b>khó há miệng</b> (†)."
+   },
+   {
+    "v": "2. Làm sàn đỡ nhãn cầu"
+   },
+   {
+    "q": "Dây nào chạy trong sàn ổ mắt?",
+    "a": "V2 vào <button class=\"lk\" data-the=\"xs-omduoi\">khe ổ mắt dưới</button>, <button class=\"lk\" data-the=\"xs-ranhom\">rãnh</button>, ra <button class=\"lk\" data-the=\"xs-duoiom\">lỗ dưới ổ mắt</button>."
+   },
+   {
+    "q": "Vì sao sàn dễ vỡ?",
+    "a": "Mỏng, có rãnh, bên dưới là <b>xoang rỗng</b>."
+   },
+   {
+    "q": "Vỡ sàn thì sao?",
+    "a": "<b>Tê má</b>, nhìn lên thấy đôi (†)."
+   },
+   {
+    "v": "3. Thoát nước mắt"
+   },
+   {
+    "q": "Tuyến lệ ở đâu, túi lệ ở đâu?",
+    "a": "Tuyến: <button class=\"lk\" data-the=\"xs-tuyenle\">trên ngoài</button>. Túi: <b>thành trong</b>, giữa hàm trên và <button class=\"lk\" data-the=\"xs-le\">xương lệ</button>."
+   },
+   {
+    "q": "Nước mắt xuống đâu?",
+    "a": "Theo <button class=\"lk\" data-the=\"xs-ranhle\">rãnh lệ</button> vào <b>ngách mũi dưới</b> (†)."
+   },
+   {
+    "q": "Tắc ống ở trẻ sơ sinh?",
+    "a": "Chảy nước mắt sống (†)."
+   },
+   {
+    "v": "4. Làm ấm và ẩm không khí"
+   },
+   {
+    "q": "Xoăn mũi nào là xương riêng?",
+    "a": "Chỉ <button class=\"lk\" data-the=\"xs-xoan\">xoăn mũi dưới</button>. Trên và giữa thuộc <b>xương sàng</b>."
+   },
+   {
+    "q": "Vách mũi do gì tạo nên?",
+    "a": "<button class=\"lk\" data-the=\"xs-mthang\">Mảnh thẳng đứng</button>, <button class=\"lk\" data-the=\"xs-lamia\">lá mía</button> và sụn (†)."
+   },
+   {
+    "q": "Xoang hàm trên đổ vào đâu, vì sao hay ứ mủ?",
+    "a": "<b>Ngách mũi giữa</b>. <button class=\"lk\" data-the=\"xs-xoangh\">Lỗ</button> nằm <b>cao</b> hơn đáy xoang (†)."
+   },
+   {
+    "v": "5. Ngăn miệng với mũi"
+   },
+   {
+    "q": "Khẩu cái cứng gồm gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-kc\">3/4 trước</button> là mỏm khẩu cái hàm trên, sau là <b>xương khẩu cái</b>."
+   },
+   {
+    "q": "Móc chân bướm để làm gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-moc\">Ròng rọc</button> cho cơ căng màn khẩu cái (†)."
+   },
+   {
+    "q": "Hai bên không dính nhau?",
+    "a": "<b>Hở hàm ếch</b>, bú sặc lên mũi (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Trong trần ổ mắt: hõm ròng rọc ở trong, hố tuyến lệ ở ngoài."
+  ]
+ },
+ {
+  "id": "xs5",
+  "t": "Cột sống",
+  "s": "Chịu tải, che tủy và cử động, mỗi đoạn ưu tiên một việc",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Chịu trọng lượng"
+   },
+   {
+    "q": "Phần nào chịu lực?",
+    "a": "<button class=\"lk\" data-the=\"xs-than\">Thân</button>, <b>to dần</b> từ cổ xuống thắt lưng."
+   },
+   {
+    "q": "Cột sống có mấy chiều cong?",
+    "a": "<button class=\"lk\" data-the=\"xs-cs\">4</button>: cổ và thắt lưng lồi trước, ngực lồi sau, cùng cụt lõm trước."
+   },
+   {
+    "q": "Loãng xương hay gây gì ở thân đốt?",
+    "a": "<b>Lún xẹp</b>, lưng còng (†)."
+   },
+   {
+    "v": "2. Che tủy, cho dây ra"
+   },
+   {
+    "q": "Lỗ đốt sống do gì tạo?",
+    "a": "<b>Thân</b> ở trước, <button class=\"lk\" data-the=\"xs-cuong\">cuống và mảnh</button> ở sau."
+   },
+   {
+    "q": "Thần kinh sống ra ở đâu?",
+    "a": "Lỗ gian đốt sống, do <button class=\"lk\" data-the=\"xs-khuyets\">khuyết dưới và khuyết trên</button> ghép lại."
+   },
+   {
+    "q": "Ống sống đoạn nào hẹp nhất?",
+    "a": "<b>Ngực</b>, nên u nhỏ cũng ép tủy (†)."
+   },
+   {
+    "v": "3. Gật và lắc đầu"
+   },
+   {
+    "q": "Gật ở khớp nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-loicau\">Đội chẩm</button>: lồi cầu với mặt khớp trên C1."
+   },
+   {
+    "q": "Lắc ở khớp nào?",
+    "a": "C1 quay quanh <button class=\"lk\" data-the=\"xs-c2\">răng C2</button>, vì C1 <b>không có thân</b>."
+   },
+   {
+    "q": "Đứt dây chằng ngang nguy hiểm ra sao?",
+    "a": "Răng C2 lùi ra sau <b>ép tủy</b> (†)."
+   },
+   {
+    "v": "4. Dẫn mạch lên não"
+   },
+   {
+    "q": "Dấu hiệu nhận ra đốt cổ?",
+    "a": "<button class=\"lk\" data-the=\"xs-codien\">Lỗ ngang</button>, cho động mạch đốt sống, <b>trừ C7</b>."
+   },
+   {
+    "q": "Củ động mạch cảnh ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"xs-moc-c\">Củ trước C6</button>."
+   },
+   {
+    "q": "Đốt lồi là đốt nào?",
+    "a": "<b>C7</b>, mỏm gai dài sờ được dưới gáy."
+   },
+   {
+    "v": "5. Mang xương sườn"
+   },
+   {
+    "q": "Dấu hiệu nhận ra đốt ngực?",
+    "a": "<button class=\"lk\" data-the=\"xs-nguc\">Mặt khớp sườn</button> ở thân và ở <button class=\"lk\" data-the=\"xs-ngucng\">mỏm ngang</button>."
+   },
+   {
+    "q": "Chỏm sườn khớp mấy đốt?",
+    "a": "<b>Hai đốt</b> kề nhau, trừ sườn I, XI, XII và thường cả X."
+   },
+   {
+    "q": "Đốt thắt lưng nhận ra bằng gì?",
+    "a": "<b>Không có</b> lỗ ngang, <b>không có</b> mặt khớp sườn."
+   }
+  ],
+  "meo": [
+   "(!!) C1: gật nói \"có\" ở khớp trên, lắc nói \"không\" ở khớp dưới."
+  ]
+ },
+ {
+  "id": "xs6",
+  "t": "Xương cùng, xương sườn, xương ức",
+  "s": "Truyền lực xuống chân và làm lồng ngực nở được",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Nối cột sống với chậu"
+   },
+   {
+    "q": "Mặt nào khớp với xương chậu?",
+    "a": "<button class=\"lk\" data-the=\"xs-nhicung\">Diện nhĩ</button>. Phía sau là lồi củ cho dây chằng."
+   },
+   {
+    "q": "Chỗ nhô ra trước là gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-unho\">Ụ nhô</button>, mốc sau của <b>eo chậu trên</b> (†)."
+   },
+   {
+    "q": "Cái gì chặn L5 trượt ra trước?",
+    "a": "<button class=\"lk\" data-the=\"xs-canh\">Mỏm khớp trên</button>. Hỏng thì <b>trượt đốt sống</b> (†)."
+   },
+   {
+    "v": "2. Năm đốt dính lại"
+   },
+   {
+    "q": "Ba mào mặt sau là vết của gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-mao\">Giữa: mỏm gai</button>. Trung gian: mỏm khớp. Bên: mỏm ngang."
+   },
+   {
+    "q": "Lỗ trước và lỗ sau cho nhánh nào?",
+    "a": "<button class=\"lk\" data-the=\"xs-lotr\">Trước</button>: nhánh trước. <button class=\"lk\" data-the=\"xs-losau\">Sau</button>: nhánh sau."
+   },
+   {
+    "q": "Gây tê khoang cùng vào đâu?",
+    "a": "Giữa hai <button class=\"lk\" data-the=\"xs-sung\">sừng cùng</button> (†)."
+   },
+   {
+    "v": "3. Xương sườn quay khi thở"
+   },
+   {
+    "q": "Đầu sau gồm gì, khớp với gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-suon\">Chỏm</button> với thân đốt, <b>củ</b> với mỏm ngang."
+   },
+   {
+    "q": "Vì sao cần hai điểm tựa?",
+    "a": "Tạo <b>trục quay</b> để sườn nâng lên khi hít vào."
+   },
+   {
+    "q": "Xương sườn hay gãy ở đâu?",
+    "a": "Ngay trước <button class=\"lk\" data-the=\"xs-gocs\">góc sườn</button> (†)."
+   },
+   {
+    "v": "4. Giấu bó mạch thần kinh"
+   },
+   {
+    "q": "Bó mạch gian sườn nằm đâu?",
+    "a": "<button class=\"lk\" data-the=\"xs-ranhs\">Rãnh sườn</button>, mặt trong, trên <b>bờ dưới</b>."
+   },
+   {
+    "q": "Chọc màng phổi ở bờ nào?",
+    "a": "<b>Bờ trên</b> xương sườn dưới (†)."
+   },
+   {
+    "q": "Rãnh trên sườn I chứa gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-suon1\">Trước củ</button>: tĩnh mạch dưới đòn. Sau: <b>động mạch</b> và thân dưới đám rối."
+   },
+   {
+    "v": "5. Đóng lồng ngực phía trước"
+   },
+   {
+    "q": "Ba phần xương ức?",
+    "a": "<button class=\"lk\" data-the=\"xs-uc\">Cán, thân, mỏm mũi kiếm</button>."
+   },
+   {
+    "q": "Góc ức dùng làm gì?",
+    "a": "<button class=\"lk\" data-the=\"xs-gocuc\">Đếm sườn</button>, ngang <b>sụn sườn II</b>, bờ dưới N4."
+   },
+   {
+    "q": "Thế nào là sườn thật, giả, cụt?",
+    "a": "<button class=\"lk\" data-the=\"xs-loais\">Thật</button>: I đến VII. Giả: VIII đến XII, trong đó <b>XI, XII</b> là sườn cụt."
+   }
+  ],
+  "meo": [
+   "Bó gian sườn từ trên xuống: tĩnh mạch, động mạch, thần kinh (†)."
+  ]
+ }
+]

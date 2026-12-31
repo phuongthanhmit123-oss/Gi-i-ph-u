@@ -14,6 +14,7 @@ def gop(goc=KHO / 'noi-dung'):
             D[k] = {'nhom': P['nhom'], 'the': [{'n': n, **t} for n in P['nhom'] for t in doc(f / 'the' / f'{n}.json')]}
             D['sodo'] += [{'p': P['sd'], **s} for s in doc(f / 'so-do.json')]
         D['phan'].append({'vung': v['ten'], 'ds': ds})
+    D['tu'] = [[t['dang'], t['nghia'], t['loai']] for t in doc(goc / 'tu-kho.json')]
     return {**D, **doc(goc / 'ten-chung.json'), 'them': doc(KHO / 'web/mo-hinh/them/danh-muc.json')}
 if __name__ == '__main__':
     D = gop(); out = KHO / 'dist'

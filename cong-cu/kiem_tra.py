@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo nhin dauCo'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -49,7 +49,7 @@ def nhac_ten(v, noi):
             NHAC.append(f'{noi}: nên viết "{moi.strip()[:110]}" thay cho "{doan.strip()[:110]}" (thuật ngữ sách YHN 2022)')
 def chu(v, noi):
     if not isinstance(v, str): return loi(f'{noi}: phải là chữ')
-    if not noi.endswith((', cb', ', s')): nhac_ten(v, noi)
+    if not noi.endswith((', cb', ', s')) and not noi.startswith('tu-kho'): nhac_ten(v, noi)
     if re.search(r'<(?![a-z/])', v): loi(f'{noi}: dấu < phải viết thành &lt;')
     h = Doc(noi); h.feed(v); h.close()
     if h.mo: loi(f'{noi}: chưa đóng thẻ {h.mo}')
@@ -94,6 +94,10 @@ def the(t, noi, M):
         if not isinstance(g, str) or g != g.lower() or not g.isascii(): loi(f'{noi}: go "{g}" phải viết thường, không dấu')
     for x in t.get('xuongMo', {}):
         if x not in M['xuong']: loi(f'{noi}: xuongMo trỏ tới "{x}" không có trong mô hình')
+    for a, b in t.get('nhin', {}).items():
+        if a not in ('n', 'x') or not so(b, 6): loi(f'{noi}: nhin gồm n và x, mỗi khoá 6 số như cam')
+    for x in t.get('dauCo', []):
+        if len(x) != 4 or x[0] not in M['co'] or not so(x[1], 4) or x[3] not in ('n', 'x'): loi(f'{noi}: dauCo {x} sai dạng hoặc trỏ tới cơ không có')
     if 'cat' in t and not so(t['cat'], 4): loi(f'{noi}: cat phải là 4 số')
     if not so(t.get('cam'), 6): loi(f'{noi}: cam phải là 6 số [x, y, z, yaw, pitch, nửa chiều cao]')
     for k, kho in dict(xuong='xuong', co='co', coHoi='co', coSau='co', hot='day', hotSau='day', ctx='day', da='da', khop='khop', tam='tam', them='them', themHoi='them', themSau='them').items():
@@ -114,7 +118,7 @@ def chinh():
         tron(v['ten'], 'trang.json, tên vùng')
         for k in v['phan']:
             if not re.fullmatch('[a-z0-9-]+', k): loi(f'trang.json: khoá phần "{k}" chỉ gồm chữ thường không dấu, số, gạch nối')
-            if k in dung or k in ('kho', 'phan', 'sodo', 'mda', 'tda', 'tenCo', 'them'): loi(f'Khoá phần "{k}" bị trùng, hãy đặt khoá khác')
+            if k in dung or k in ('kho', 'phan', 'sodo', 'mda', 'tda', 'tenCo', 'them', 'tu'): loi(f'Khoá phần "{k}" bị trùng, hãy đặt khoá khác')
             VUNG[0] = v['thu_muc']; dung.add(k); f = G / v['thu_muc'] / k; P = doc(f / 'phan.json')
             if P is None: continue
             for a in ('ten', 'tieu_de', 'mt', 'sd'): tron(P.get(a), f'{k}/phan.json, {a}')
@@ -143,6 +147,16 @@ def chinh():
                 for j, x in enumerate(o):
                     if set(x) not in ({'v'}, {'q', 'a'}): loi(f'{noi}, ô {j + 1}: chỉ gồm v, hoặc q và a')
                     for y in x.values(): chu(y, f'{noi}, ô {j + 1}')
+    da_co = {}; VUNG[0] = ''
+    for t in doc(G / 'tu-kho.json') or []:
+        noi = f'tu-kho.json, từ {t.get("dang")}'
+        if set(t) != {'dang', 'nghia', 'loai'} or t['loai'] not in (0, 1, 2) or not isinstance(t['dang'], list) or not t['dang']: loi(f'{noi}: cần dang (mảng), nghia, loai 0, 1 hoặc 2'); continue
+        chu(t['nghia'], noi)
+        for x in t['dang']:
+            tron(x, noi)
+            if x != str(x).lower(): loi(f'{noi}: dang phải viết thường')
+            if x in da_co: loi(f'{noi}: "{x}" đã có ở từ {da_co[x]}')
+            da_co[x] = t['dang'][0]
     TC = doc(G / 'ten-chung.json') or {}
     for a in ('mda', 'tda', 'tenCo'):
         for k, v in TC.get(a, {}).items(): tron(v, f'ten-chung.json, {a}.{k}')

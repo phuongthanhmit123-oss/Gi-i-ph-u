@@ -25,4 +25,6 @@ if __name__ == '__main__':
                 p.write_text(gon([{a: b for a, b in t.items() if a != 'n'} for t in d[k]['the'] if t['n'] == n]), encoding='utf-8')
             S = [{a: b for a, b in s.items() if a != 'p'} for s in d['sodo'] if s['p'] == P['sd']]
             ghi(f / 'so-do.json', S)
+    if 'tu' in d:
+        (GOC / 'tu-kho.json').write_text('[\n' + ',\n'.join(' ' + json.dumps({'dang': a, 'nghia': b, 'loai': c}, ensure_ascii=False) for a, b, c in d['tu']) + '\n]\n', encoding='utf-8')
     ghi(GOC / 'ten-chung.json', {k: d[k] for k in ('mda', 'tda', 'tenCo')})

@@ -32,7 +32,8 @@
   "coSau": ["t_th_xuong", "t_th_ngang", "t_th_len"],
   "moC": 0.3,
   "lab": [["Đường gáy trên của xương chẩm", "#", [-21.9, -26.5, 1505.8], "n"], ["Mỏm gai của tất cả các đốt sống cổ và ngực", "#", [1.2, -8.5, 1287.1], "n"], ["1/3 ngoài bờ sau xương đòn", "#", [-103.9, -61.8, 1362.2], "x"], ["Mỏm cùng vai", "#", [-150.1, -54.8, 1357.4], "x"], ["Gai vai", "#", [-105, -7.4, 1330.8], "x"]],
-  "cam": [-79.5, -35, 1276.3, 180, 3, 308]
+  "cam": [-79.5, -35, 1276.3, 180, 3, 308],
+  "nhin": {"n": [-21.4, -28.1, 1291.1, -122, -18, 244.8], "x": [-119.9, -46.1, 1343.4, 158, 58, 67.5]}
  },
  {
   "vs": "Leo dây, hít xà, bơi đều là kéo cả thân mình về phía tay. Lực đó phải lấy từ một cơ bám rộng ở lưng dưới và xương chậu. Gân vòng ra <b>trước</b> xương cánh tay nên khi co còn xoay trong.",
@@ -60,14 +61,15 @@
   "ten": "Cơ lưng rộng: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ lưng rộng</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mỏm gai và dây chằng gian gai từ đốt sống T6 đến xương cùng, 1/3 sau mào chậu, 4 xương sườn cuối cùng</b></li><li><i class=\"bt\"></i>Bám tận: <b>rãnh gian củ xương cánh tay</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ khép và xoay trong cánh tay, kéo thân mình lên.</p>",
-  "go": ["mom gai va day chang gian gai tu dot song t6 den xuong cung", "1/3 sau mao chau", "4 xuong suon cuoi cung", "ranh gian cu"],
-  "mau": "nguyên ủy mỏm gai và dây chằng gian gai từ đốt sống T6 đến xương cùng, 1/3 sau mào chậu, 4 xương sườn cuối cùng; bám tận rãnh gian củ xương cánh tay",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>mỏm gai và dây chằng gian gai từ đốt sống N6 đến xương cùng, 1/3 sau mào chậu, 4 xương sườn cuối cùng</b></li><li><i class=\"bt\"></i>Bám tận: <b>rãnh gian củ xương cánh tay</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ khép và xoay trong cánh tay, kéo thân mình lên.</p>",
+  "go": ["1/3 sau mao chau", "4 xuong suon cuoi cung", "ranh gian cu"],
+  "mau": "nguyên ủy mỏm gai và dây chằng gian gai từ đốt sống N6 đến xương cùng, 1/3 sau mào chậu, 4 xương sườn cuối cùng; bám tận rãnh gian củ xương cánh tay",
   "rg": [["than", "n_lung", "n"], ["than", "n_lmao", "n"], ["than", "n_lsuon", "n"], ["ctay", "b_lungrong", "x"]],
   "coSau": ["t_lung"],
   "moC": 0.3,
-  "lab": [["Mỏm gai và dây chằng gian gai từ đốt sống T6 đến xương cùng", "#", [-3.1, -18.8, 1103.4], "n"], ["1/3 sau mào chậu", "#", [-53.8, -35.2, 940.7], "n"], ["4 xương sườn cuối cùng", "#", [-104.2, -48.3, 1084.2], "n"], ["Rãnh gian củ", "#", [-178.4, -82.7, 1291.9], "x"]],
-  "cam": [-89, -31.5, 1073.9, 175, 3, 278.4]
+  "lab": [["Mỏm gai và dây chằng gian gai từ đốt sống N6 đến xương cùng", "#", [-3.1, -18.8, 1103.4], "n"], ["1/3 sau mào chậu", "#", [-53.8, -35.2, 940.7], "n"], ["4 xương sườn cuối cùng", "#", [-104.2, -48.3, 1084.2], "n"], ["Rãnh gian củ xương cánh tay", "#", [-178.4, -82.7, 1291.9], "x"]],
+  "cam": [-89, -31.5, 1073.9, 175, 3, 278.4],
+  "nhin": {"n": [-61.3, -36, 1071.6, -140, 0, 220.3], "x": [-178.7, -82.7, 1293.4, -2, 0, 18.8]}
  },
  {
   "vs": "Mang túi trên vai cần giữ xương vai không tụt xuống. Cơ treo góc trên xương vai vào các đốt sống cổ, phụ cho cơ thang.",
@@ -101,8 +103,9 @@
   "rg": [["than", "n_nv", "n"], ["vai", "b_nangvai", "x"]],
   "coSau": ["t_nangvai"],
   "moC": 0.3,
-  "lab": [["Mỏm ngang của bốn hoặc năm đốt sống cổ trên", "#", [-26.2, -85.6, 1456.8], "n"], ["Bờ trong", "#", [-63.9, -7.1, 1332], "x"]],
-  "cam": [-54.7, -47.1, 1398.2, 175, 5, 103.6]
+  "lab": [["Mỏm ngang của bốn hoặc năm đốt sống cổ trên", "#", [-26.2, -85.6, 1456.8], "n"], ["Bờ trong xương vai", "#", [-63.9, -7.1, 1332], "x"]],
+  "cam": [-54.7, -47.1, 1398.2, 175, 5, 103.6],
+  "nhin": {"n": [-30.4, -83.3, 1455.7, -60, 18, 36.9], "x": [-65, -8.7, 1330.9, 122, 22, 17.9]}
  },
  {
   "vs": "Kéo ngăn tủ hay chèo thuyền cần hai xương vai khép lại. Sợi cơ chạy chếch xuống dưới và ra ngoài nên vừa khép vừa nâng.",
@@ -136,8 +139,9 @@
   "rg": [["than", "n_tbe", "n"], ["vai", "b_trambe", "x"]],
   "coSau": ["t_trambe"],
   "moC": 0.3,
-  "lab": [["Mỏm gai các đốt sống cổ VII và ngực I", "#", [-0.9, -24.2, 1376.2], "n"], ["Bờ trong", "#", [-59.6, -0.8, 1312.9], "x"]],
-  "cam": [-31.1, -15.5, 1347.6, 180, 5, 95]
+  "lab": [["Mỏm gai các đốt sống cổ VII và ngực I", "#", [-0.9, -24.2, 1376.2], "n"], ["Bờ trong xương vai", "#", [-59.6, -0.8, 1312.9], "x"]],
+  "cam": [-31.1, -15.5, 1347.6, 180, 5, 95],
+  "nhin": {"n": [-1.4, -24.5, 1379.3, -122, 0, 21.4], "x": [-60.5, -1.8, 1314.1, 118, 0, 16]}
  },
  {
   "vs": "Cùng việc với cơ trám bé nhưng rộng hơn, giữ phần lớn bờ trong xương vai áp vào lồng ngực. Nó làm ngược lại cơ răng trước, hai cơ cân nhau thì xương vai mới nằm yên.",
@@ -171,8 +175,9 @@
   "rg": [["than", "n_tlon", "n"], ["vai", "b_tramlon", "x"]],
   "coSau": ["t_tramlon"],
   "moC": 0.3,
-  "lab": [["Mỏm gai các đốt sống ngực II – V", "#", [-1.8, -7.5, 1309.7], "n"], ["Bờ trong", "#", [-63.7, 7.8, 1258.7], "x"]],
-  "cam": [-42.5, -2.9, 1287.2, 180, 3, 125]
+  "lab": [["Mỏm gai các đốt sống ngực II – V", "#", [-1.8, -7.5, 1309.7], "n"], ["Bờ trong xương vai", "#", [-63.7, 7.8, 1258.7], "x"]],
+  "cam": [-42.5, -2.9, 1287.2, 180, 3, 125],
+  "nhin": {"n": [-0.4, -10.4, 1311.9, -122, 0, 54.3], "x": [-70.3, 5, 1261.7, 122, 0, 55.1]}
  },
  {
   "vs": "Khi tay buông thõng, cơ delta kéo gần như thẳng lên trên, chỏm sẽ đập vào mỏm cùng vai. Cần một cơ kéo <b>ngang</b> qua đỉnh chỏm để khởi động giạng và ép chỏm vào ổ chảo. Mất nó thì khó bắt đầu giạng tay.",
@@ -206,8 +211,9 @@
   "rg": [["vai", "n_tg", "n"], ["ctay", "b_trengai", "x"]],
   "coSau": ["t_trengai"],
   "moC": 0.3,
-  "lab": [["Hố trên gai", "#", [-98.5, -27.2, 1324.6], "n"], ["Củ lớn", "#", [-180.6, -82.1, 1343.3], "x"]],
-  "cam": [-128.6, -45.9, 1333, 180, 35, 90]
+  "lab": [["Hố trên gai", "#", [-98.5, -27.2, 1324.6], "n"], ["Củ lớn xương cánh tay", "#", [-180.6, -82.1, 1343.3], "x"]],
+  "cam": [-128.6, -45.9, 1333, 180, 35, 90],
+  "nhin": {"n": [-100.8, -24.5, 1334.5, -162, 58, 50.6], "x": [-180.9, -80.6, 1341.1, -60, 40, 16]}
  },
  {
   "vs": "Chải tóc sau gáy hay vung tay ném cần xoay ngoài. Muốn xoay ngoài thì cơ phải kéo từ <b>phía sau</b> khớp vai. Cơ cũng giữ chỏm không trượt ra trước hoặc lên trên.",
@@ -241,8 +247,9 @@
   "rg": [["vai", "n_dg", "n"], ["ctay", "b_duoigai", "x"]],
   "coSau": ["t_duoigai"],
   "moC": 0.3,
-  "lab": [["Hố dưới gai", "#", [-98.6, -13.4, 1280.5], "n"], ["Củ lớn", "#", [-186, -66.7, 1338.5], "x"]],
-  "cam": [-125.8, -28.9, 1282.3, 185, 3, 95]
+  "lab": [["Hố dưới gai", "#", [-98.6, -13.4, 1280.5], "n"], ["Củ lớn xương cánh tay", "#", [-186, -66.7, 1338.5], "x"]],
+  "cam": [-125.8, -28.9, 1282.3, 185, 3, 95],
+  "nhin": {"n": [-103.4, -18.2, 1273.4, -158, 0, 91.5], "x": [-184.9, -68.3, 1338.4, -140, 40, 16]}
  },
  {
   "vs": "Ba cơ kia của đai xoay đều ở phía trên và sau. Phải có một cơ ở <b>phía trước</b> để cân lại và giữ chỏm không trật ra trước. Nó nằm giữa xương vai và lồng ngực, bám củ bé nên xoay trong.",
@@ -276,8 +283,9 @@
   "rg": [["vai", "n_dv", "n"], ["ctay", "b_duoivai", "x"]],
   "coSau": ["t_duoivai"],
   "moC": 0.3,
-  "lab": [["Hố dưới vai", "#", [-94.1, -15, 1285.6], "n"], ["Củ bé", "#", [-164.7, -95.5, 1327.3], "x"]],
-  "cam": [-114.5, -45.8, 1274.6, 10, 2, 95]
+  "lab": [["Hố dưới vai", "#", [-94.1, -15, 1285.6], "n"], ["Củ bé xương cánh tay", "#", [-164.7, -95.5, 1327.3], "x"]],
+  "cam": [-114.5, -45.8, 1274.6, 10, 2, 95],
+  "nhin": {"n": [-94.9, -22.7, 1277.1, 38, 0, 90.5], "x": [-165.1, -93.5, 1327.2, 20, 0, 16]}
  },
  {
   "vs": "Làm cùng việc với cơ lưng rộng, nhưng đi từ góc dưới xương vai. Gân cũng vòng ra <b>trước</b> xương cánh tay nên xoay trong, trái với cơ tròn bé.",
@@ -311,8 +319,9 @@
   "rg": [["vai", "n_tl", "n"], ["ctay", "b_tronlon", "x"]],
   "coSau": ["t_tronlon"],
   "moC": 0.3,
-  "lab": [["Góc dưới", "#", [-107.9, -7.8, 1231.3], "n"], ["Mào củ bé", "#", [-172, -82.3, 1288.1], "x"]],
-  "cam": [-126.5, -32.4, 1247.4, 185, 0, 95]
+  "lab": [["Góc dưới xương vai", "#", [-107.9, -7.8, 1231.3], "n"], ["Mào củ bé xương cánh tay", "#", [-172, -82.3, 1288.1], "x"]],
+  "cam": [-126.5, -32.4, 1247.4, 185, 0, 95],
+  "nhin": {"n": [-108.9, -9.4, 1233.8, -140, 0, 36.8], "x": [-172.4, -83.8, 1288.1, 20, 0, 23.7]}
  },
  {
   "vs": "Cùng việc với cơ dưới gai: gân đi <b>sau</b> khớp vai nên xoay ngoài. Hai cơ tròn cạnh nhau ở gốc nhưng một cơ đi sau, một cơ đi trước xương cánh tay, khe tách ra giữa chúng thành lối cho mạch và thần kinh.",
@@ -346,8 +355,9 @@
   "rg": [["vai", "n_tb", "n"], ["ctay", "b_tronbe", "x"]],
   "coSau": ["t_tronbe"],
   "moC": 0.3,
-  "lab": [["Bờ ngoài", "#", [-124.6, -32.5, 1279.6], "n"], ["Củ lớn", "#", [-184.6, -60.4, 1328.7], "x"]],
-  "cam": [-145.1, -40.4, 1279.1, 185, 2, 95]
+  "lab": [["Bờ ngoài xương vai", "#", [-124.6, -32.5, 1279.6], "n"], ["Củ lớn xương cánh tay", "#", [-184.6, -60.4, 1328.7], "x"]],
+  "cam": [-145.1, -40.4, 1279.1, 185, 2, 95],
+  "nhin": {"n": [-125.1, -32.7, 1279.4, -175, 20, 28.7], "x": [-184.2, -61.1, 1328.8, -140, 0, 16]}
  },
  {
   "vs": "Khớp vai cử động ba hướng nên cơ ôm quanh ba mặt của khớp. Mỏm cùng vai và gai vai nhô ra ngoài làm <b>tay đòn</b>, nhờ vậy cơ nhấc được cả cánh tay. Mất nó thì giạng tay rất yếu và vai mất độ tròn.",
@@ -382,6 +392,7 @@
   "coSau": ["t_del1", "t_del2", "t_del3"],
   "moC": 0.3,
   "lab": [["1/3 ngoài bờ trước xương đòn", "#", [-124.5, -74.5, 1360.2], "n"], ["Mỏm cùng vai", "#", [-168.6, -55.6, 1354.3], "n"], ["Gai vai", "#", [-110.8, -8.9, 1327.6], "n"], ["Lồi củ delta", "#", [-201.7, -73.5, 1238.4], "x"]],
-  "cam": [-155.2, -57.9, 1275.8, -90, 5, 117.3]
+  "cam": [-155.2, -57.9, 1275.8, -90, 5, 117.3],
+  "nhin": {"n": [-135.1, -46.2, 1341.2, -118, 0, 65.5], "x": [-201.5, -73.6, 1233.9, -72, 5, 28.5]}
  }
 ]

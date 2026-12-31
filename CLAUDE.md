@@ -28,6 +28,7 @@ noi-dung/trang.json              vùng cơ thể và các phần trong từng v�
 noi-dung/<vùng>/<phần>/phan.json   tên phần, mô tả, danh sách nhóm thẻ
 noi-dung/<vùng>/<phần>/the/<nhóm>.json   thẻ của một nhóm
 noi-dung/<vùng>/<phần>/so-do.json  sơ đồ tư duy
+noi-dung/tu-kho.json             giải thích từ khó, dùng chung cho mọi thẻ và sơ đồ
 noi-dung/ten-chung.json          tên và màu hiện khi chạm vào vùng da, cơ
 web/                             mã trang và mô hình 3D
 cong-cu/                         kiem_tra.py, thuat_ngu.py, dung.py, doi_obj.py, tach.py
@@ -69,10 +70,15 @@ Phần hiển thị trên mô hình, đều không bắt buộc:
 | `mo`, `moC` | Độ mờ từng cấu trúc, độ mờ chung của cơ |
 | `cat` | Mặt cắt để nhìn vào trong: `[hướng x, y, z, khoảng cách]`, phần nằm phía âm bị ẩn |
 | `xuongMo` | Làm mờ xương che cơ sâu: `{"khoá xương": độ đậm từ 0 tới 1}` |
+| `nhin` | Thẻ chỗ bám của cơ: góc nhìn hai khung phóng to, `{"n": [6 số như cam], "x": [...]}` cho nguyên ủy và bám tận |
+| `dauCo` | Tô màu một đầu cơ khi chỗ bám là da hoặc cân, không phải xương. Chép từ thẻ có sẵn rồi chỉnh |
 | `mauDay` | Màu riêng cho từng dây thần kinh |
 | `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
 
 Khoá hợp lệ nằm trong `web/mo-hinh/`. Cách nhanh nhất là chép phần hiển thị của một thẻ gần đó rồi chỉnh. `kiem_tra.py` báo mọi khoá không tồn tại.
+
+## Từ khó
+Trang tự tìm các từ có trong `noi-dung/tu-kho.json` ở mọi thẻ và sơ đồ, rồi hiện mục "Từ khó: nó là gì, ở đâu". Mỗi từ là `{"dang": ["từ", "cách viết khác"], "nghia": "một hai câu dễ hiểu", "loai": 0}`. `loai` 0 là từ khó, 1 là từ cơ bản, 2 là tên cơ. `dang` viết thường. Thẻ mới có từ khó chưa có trong file thì thêm vào.
 
 ## Sơ đồ tư duy
 Mỗi sơ đồ có `id`, `t` tên, `s` một câu tóm tắt, `cot` tên các cột, `o` các ô theo từng hàng từ trái sang phải, `meo` mẹo nhớ. Ô là `{"v": "tên nhánh hiện sẵn"}` hoặc `{"q": "câu hỏi", "a": "trả lời ngắn"}`. Số ô phải chia hết cho số cột. Cột thường dùng: Chức năng cần gì, Vì sao phải như vậy, Cấu trúc cần nhớ, Nếu không có hoặc bị hỏng. Nối tới thẻ 3D bằng `<button class="lk" data-the="id thẻ">chữ</button>`.

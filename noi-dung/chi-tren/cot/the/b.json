@@ -38,7 +38,8 @@
   "cam": [-272, -133, 775, 0, 20, 52],
   "co": ["t_hamgap"],
   "mo": {"t_hamgap": 0.9},
-  "mauCo": {"t_hamgap": "#ff9a3c"}
+  "mauCo": {"t_hamgap": "#ff9a3c"},
+  "nhin": {"n": [-267.7, -124, 814.2, 20, 40, 16], "x": [-306.2, -148.2, 776.3, 2, 22, 16]}
  },
  {
   "vs": "Kẹp vật giữa ngón cái và lòng bàn tay cần gấp ở khớp bàn đốt, việc mà cơ gấp dài làm không tinh.",
@@ -81,7 +82,8 @@
   "cam": [-272, -133, 775, 0, 20, 52],
   "co": ["t_hamgap"],
   "mo": {"t_hamgap": 0.9},
-  "mauCo": {"t_hamgap": "#ff9a3c"}
+  "mauCo": {"t_hamgap": "#ff9a3c"},
+  "nhin": {"n": [-263.4, -125.1, 802.8, 2, 0, 17.4], "x": [-303.2, -147.6, 774.1, 60, 18, 16]}
  },
  {
   "vs": "Cầm bút cần đầu ngón cái <b>quay mặt vào</b> đầu các ngón khác. Cơ bám vào thân xương đốt bàn I nên xoay được cả xương đó. Nhờ khớp yên ngựa ở nền ngón cái mà xoay được. Mất nó thì bàn tay chỉ còn quắp như móc.",
@@ -122,7 +124,8 @@
   "cam": [-272, -133, 775, 0, 20, 52],
   "co": ["t_hamgap"],
   "mo": {"t_hamgap": 0.9},
-  "mauCo": {"t_hamgap": "#ff9a3c"}
+  "mauCo": {"t_hamgap": "#ff9a3c"},
+  "nhin": {"n": [-274.6, -128, 810.6, -18, 20, 16], "x": [-292.1, -136.8, 795.3, -20, 40, 28.4]}
  },
  {
   "vs": "Kẹp tờ giấy giữa ngón cái và ngón trỏ cần lực kéo ngón cái về phía trục bàn tay. Đầu ngang bám xương đốt bàn III, chính là trục đó.",
@@ -157,7 +160,8 @@
   "coSau": ["t_kc_c", "t_kc_n"],
   "moC": 0.3,
   "lab": [["Xương cả", "#", [-257.2, -123.1, 800.2], "n"], ["Xương thê", "#", [-263.4, -120.3, 798.7], "n"], ["Xương đốt bàn tay III", "#", [-263.3, -123.8, 767.9], "n"], ["Nền đốt gần ngón cái", "#", [-299.5, -142.2, 768.5], "x"]],
-  "cam": [-272, -133, 775, 0, 20, 52]
+  "cam": [-272, -133, 775, 0, 20, 52],
+  "nhin": {"n": [-262.7, -126.3, 774.7, -20, 0, 35.6], "x": [-301, -142.5, 769.1, 82, 0, 16]}
  },
  {
   "vs": "Xòe tay ôm vật to cần cả ngón út đi ra xa.",
@@ -192,7 +196,8 @@
   "coSau": ["t_dgut"],
   "moC": 0.3,
   "lab": [["Xương đậu", "#", [-234.3, -131, 802.6], "n"], ["Nền đốt gần ngón tay út", "#", [-225.7, -142.3, 742.4], "x"]],
-  "cam": [-250, -133, 778, 25, 20, 52]
+  "cam": [-250, -133, 778, 25, 20, 52],
+  "nhin": {"n": [-236.4, -129.8, 803.5, 42, -18, 16], "x": [-227, -139.9, 742.1, 42, 0, 16]}
  },
  {
   "vs": "Nắm chặt cán búa cần ngón út gấp chắc ở khớp bàn đốt.",
@@ -233,7 +238,8 @@
   "cam": [-250, -133, 778, 10, 20, 52],
   "co": ["t_hamgap"],
   "mo": {"t_hamgap": 0.9},
-  "mauCo": {"t_hamgap": "#ff9a3c"}
+  "mauCo": {"t_hamgap": "#ff9a3c"},
+  "nhin": {"n": [-244.6, -127.6, 800.8, 38, -18, 16], "x": [-228.5, -141.6, 743.4, 10, 20, 16]}
  },
  {
   "vs": "Khum bàn tay để hứng nước cần xương đốt bàn V cong vào. Cơ bám thân xương đó nên kéo được cả bờ trong bàn tay.",
@@ -274,7 +280,8 @@
   "cam": [-250, -133, 778, 10, 20, 52],
   "co": ["t_hamgap"],
   "mo": {"t_hamgap": 0.9},
-  "mauCo": {"t_hamgap": "#ff9a3c"}
+  "mauCo": {"t_hamgap": "#ff9a3c"},
+  "nhin": {"n": [-245.3, -127.8, 800, 38, -18, 16], "x": [-235, -130.2, 773.8, 38, 18, 30.5]}
  },
  {
   "vs": "Cầm bút, cầm tờ giấy cần <b>gấp ở gốc ngón mà ngón vẫn thẳng</b>. Cơ đi từ gân gấp (trước) sang gân duỗi (sau) nên kéo gốc ngón gấp và làm đốt giữa, đốt xa duỗi.",
@@ -311,11 +318,13 @@
   "rg": [],
   "coSau": ["t_giun"],
   "moC": 0.9,
-  "lab": [],
+  "lab": [["Các gân gấp sâu", "#", [-262.3, -125.5, 779.7], "n"], ["Gân cơ duỗi các ngón tay", "#", [-272.8, -149.9, 699], "x"]],
   "cam": [-265, -140, 752, 0, 20, 62],
   "co": ["t_gs"],
   "mo": {"t_gs": 0.9},
-  "mauCo": {"t_gs": "#e6d9bd"}
+  "mauCo": {"t_gs": "#e6d9bd"},
+  "dauCo": [["t_giun", [0, 0, 1, 774.91], 0, "n"], ["t_giun", [0, -0.287, -0.958, -631.64], 0, "x"]],
+  "nhin": {"n": [-257.4, -127.8, 779.9, -20, 18, 26.2], "x": [-274, -149.5, 699.2, 162, -40, 33.4]}
  },
  {
   "vs": "Khép ngón để vốc nước, bơi. Cơ kéo các ngón về phía <b>ngón giữa</b>, nên chính ngón giữa không cần cơ gian cốt gan tay.",
@@ -350,7 +359,8 @@
   "coSau": ["t_gcgan"],
   "moC": 0.3,
   "lab": [["Các xương đốt bàn tay I, II, IV và V", "#", [-251.3, -125, 760], "n"], ["Nền đốt gần", "#", [-254.6, -138.7, 735.6], "x"]],
-  "cam": [-260, -133, 765, 0, 20, 52]
+  "cam": [-260, -133, 765, 0, 20, 52],
+  "nhin": {"n": [-258.3, -128.4, 758.7, -20, 0, 40.1], "x": [-258.8, -138.8, 734.7, -60, 18, 33.2]}
  },
  {
   "vs": "Xòe các ngón ra khỏi trục ngón giữa. Cơ phải bám ở phía xa trục của mỗi ngón, và ngón giữa có hai cơ ở hai bên.",
@@ -385,6 +395,7 @@
   "coSau": ["t_gcmu"],
   "moC": 0.3,
   "lab": [["Hai xương đốt bàn tay kề nhau", "#", [-268, -120.3, 761.4], "n"], ["Đốt ngón gần", "#", [-274, -136.7, 733.5], "x"]],
-  "cam": [-265, -122, 765, 180, -20, 52]
+  "cam": [-265, -122, 765, 180, -20, 52],
+  "nhin": {"n": [-262.6, -124.2, 768.4, -140, 0, 47.8], "x": [-269, -137.5, 731.7, 122, 0, 35.4]}
  }
 ]

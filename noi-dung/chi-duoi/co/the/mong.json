@@ -34,9 +34,10 @@
   "rg": [["chau", "n_ml", "n"], ["phu", "n_ml2", "n"], ["dui", "b_ml", "x"]],
   "coSau": ["c22328"],
   "moC": 0.3,
-  "lab": [["Mặt ngoài phần sau cánh chậu", "#", [-63.7, -30.1, 909], "n"], ["Mặt sau xương cùng", "#", [-26.3, -24.6, 844.2], "n"]],
+  "lab": [["Mặt ngoài phần sau cánh chậu", "#", [-63.7, -30.1, 909], "n"], ["Mặt sau xương cùng", "#", [-26.3, -24.6, 844.2], "n"], ["Lồi củ cơ mông", "#", [-114.2, -81.5, 692.7], "x"], ["Dải chậu chày", "#", [-147, -89.5, 804.6], "x"]],
   "tam": ["itb"],
-  "tamMau": "x"
+  "tamMau": "x",
+  "nhin": {"n": [-36.5, -30.3, 870.3, -140, 0, 87.8], "x": [-119.4, -80.4, 714.8, 150, -15, 61.2]}
  },
  {
   "vs": "Khi đứng một chân, gối cần được khóa thẳng từ phía ngoài. Cơ nhỏ này căng cả dải chậu chày chạy qua mặt ngoài gối. Mất nó thì gối kém vững khi đứng lâu. (†)",
@@ -72,9 +73,10 @@
   "rg": [["chau", "n_cmd", "n"]],
   "coSau": ["c22425"],
   "moC": 0.3,
-  "lab": [["Gai chậu trước trên", "#", [-122.5, -142.8, 910.3], "n"]],
+  "lab": [["Gai chậu trước trên", "#", [-122.5, -142.8, 910.3], "n"], ["Dải chậu chày", "#", [-151.4, -97.3, 836.5], "x"]],
   "tam": ["itb"],
-  "tamMau": "x"
+  "tamMau": "x",
+  "nhin": {"n": [-122.1, -142.7, 907, -82, 0, 20.8], "x": [-122.1, -85.7, 659.9, -100, 0, 314.7]}
  },
  {
   "vs": "Mỗi bước đi có lúc chỉ một chân chạm đất, thân muốn đổ về bên kia. Cơ này nằm ở mặt bên, kéo chậu lại. Mất nó thì <b>sụp hông</b> bên chân nhấc.",
@@ -110,7 +112,8 @@
   "rg": [["chau", "n_mn", "n"], ["dui", "b_mn", "x"]],
   "coSau": ["c22330"],
   "moC": 0.3,
-  "lab": [["Mặt ngoài cánh chậu", "#", [-85.6, -71.6, 926.3], "n"]]
+  "lab": [["Mặt ngoài cánh chậu", "#", [-85.6, -71.6, 926.3], "n"], ["Mặt ngoài mấu chuyển lớn", "#", [-139.4, -72.5, 793.8], "x"]],
+  "nhin": {"n": [-96.1, -82.3, 920, -122, 0, 77.3], "x": [-134.1, -76.7, 797, -122, 0, 29.1]}
  },
  {
   "vs": "Cùng việc với cơ mông nhỡ, nằm sâu hơn và bám ở bờ trước mấu chuyển lớn, nên xoay trong tốt. Mất cả hai thì dáng đi lạch bạch.",
@@ -146,7 +149,8 @@
   "rg": [["chau", "n_mb", "n"], ["dui", "b_mb", "x"]],
   "coSau": ["c22332"],
   "moC": 0.3,
-  "lab": [["Mặt ngoài cánh chậu", "#", [-104.8, -98.3, 891.6], "n"]]
+  "lab": [["Mặt ngoài cánh chậu", "#", [-104.8, -98.3, 891.6], "n"], ["Bờ trước mấu chuyển lớn", "#", [-136.7, -95.2, 798], "x"]],
+  "nhin": {"n": [-96.9, -103.6, 891.4, -118, 0, 60.3], "x": [-135.6, -95.5, 797.4, -42, 0, 19.4]}
  },
  {
   "vs": "Khi bước, bàn chân cần được giữ hướng ra trước. Các cơ nằm ngang sau khớp hông kéo mấu chuyển lớn ra sau để xoay ngoài đùi. Mất riêng cơ này ít ảnh hưởng, vì còn năm cơ cùng việc. (†)",
@@ -182,8 +186,9 @@
   "rg": [["phu", "n_le", "n"], ["dui", "b_le", "x"]],
   "coSau": ["c22340"],
   "moC": 0.3,
-  "lab": [["Mặt trước xương cùng", "#", [-32.2, -36.5, 869.9], "n"]],
-  "tenKhac": "cơ hình lê (LAB 4)"
+  "lab": [["Mặt trước xương cùng", "#", [-32.2, -36.5, 869.9], "n"], ["Bờ trên mấu chuyển lớn", "#", [-119.7, -70, 817.2], "x"]],
+  "tenKhac": "cơ hình lê (LAB 4)",
+  "nhin": {"n": [-30.6, -44.6, 862.2, 42, -22, 33], "x": [-120.4, -71.7, 816.3, 162, 58, 16]}
  },
  {
   "vs": "Kẹp phía trên gân cơ bịt trong, giúp gân này trượt quanh khuyết ngồi bé và cùng xoay ngoài đùi. (†)",
@@ -218,7 +223,8 @@
   "rg": [["chau", "n_st", "n"], ["dui", "b_st", "x"]],
   "coSau": ["c22334"],
   "moC": 0.3,
-  "lab": [["Gai ngồi", "#", [-46.6, -48.6, 827.1], "n"]]
+  "lab": [["Gai ngồi", "#", [-46.6, -48.6, 827.1], "n"], ["Mặt trong mấu chuyển lớn", "#", [-114.2, -66.4, 810.8], "x"]],
+  "nhin": {"n": [-45.9, -49, 827, -158, 0, 16], "x": [-114.9, -66.4, 810.9, 122, 0, 16]}
  },
  {
   "vs": "Kẹp phía dưới gân cơ bịt trong, cùng xoay ngoài đùi và giữ chỏm áp vào ổ cối. (†)",
@@ -253,7 +259,8 @@
   "rg": [["chau", "n_sd", "n"], ["dui", "b_sd", "x"]],
   "coSau": ["c22336"],
   "moC": 0.3,
-  "lab": [["Ụ ngồi", "#", [-56, -50.4, 813.5], "n"]]
+  "lab": [["Ụ ngồi", "#", [-56, -50.4, 813.5], "n"], ["Mặt trong mấu chuyển lớn", "#", [-113.3, -65, 801.6], "x"]],
+  "nhin": {"n": [-55.7, -50.3, 813.7, 165, 8, 16], "x": [-113.3, -65.8, 801.7, 122, 18, 16]}
  },
  {
   "vs": "Cơ nằm trong chậu hông mà phải kéo mấu chuyển lớn ở ngoài, nên gân bẻ góc qua khuyết ngồi bé như qua ròng rọc.",
@@ -288,9 +295,10 @@
   "rg": [["chau", "n_bt", "n"], ["dui", "b_bt", "x"]],
   "coSau": ["c22324"],
   "moC": 0.3,
-  "lab": [["Màng bịt", "#", [-48.1, -83.2, 807], "n"]],
+  "lab": [["Màng bịt", "#", [-48.1, -83.2, 807], "n"], ["Mặt trong mấu chuyển lớn", "#", [-114.2, -65.7, 806.3], "x"]],
   "mang": "n",
-  "cb": "Ghi chú viết cơ bám tận ở hố mấu chuyển. Sách tr. 142: <b>mặt trong mấu chuyển lớn</b>."
+  "cb": "Ghi chú viết cơ bám tận ở hố mấu chuyển. Sách tr. 142: <b>mặt trong mấu chuyển lớn</b>.",
+  "nhin": {"n": [-31.2, -89.1, 805.7, 100, 18, 53.6], "x": [-115, -66, 806.3, 122, 5, 16]}
  },
  {
   "vs": "Đi từ mặt ngoài màng bịt vòng dưới và sau cổ xương đùi, nên co lại thì xoay đùi ra ngoài.",
@@ -326,8 +334,9 @@
   "rg": [["chau", "n_bn", "n"], ["dui", "b_bn", "x"]],
   "coSau": ["c22326"],
   "moC": 0.3,
-  "lab": [["Màng bịt và các bờ lỗ bịt", "#", [-25.6, -112, 790.9], "n"]],
-  "mang": "n"
+  "lab": [["Màng bịt và các bờ lỗ bịt", "#", [-25.6, -112, 790.9], "n"], ["Hố mấu chuyển", "#", [-111.2, -67.5, 795.8], "x"]],
+  "mang": "n",
+  "nhin": {"n": [-39.7, -99.6, 794.6, -60, 18, 41.4], "x": [-111.4, -67.6, 795.9, 122, 22, 16]}
  },
  {
   "vs": "Chạy ngang thẳng nhất trong nhóm, nên là một cơ xoay ngoài khỏe. (†)",
@@ -362,6 +371,7 @@
   "rg": [["chau", "n_vd", "n"], ["dui", "b_vd", "x"]],
   "coSau": ["c22338"],
   "moC": 0.3,
-  "lab": [["Ụ ngồi", "#", [-70.9, -65.5, 792], "n"]]
+  "lab": [["Ụ ngồi", "#", [-70.9, -65.5, 792], "n"], ["Củ cơ vuông đùi", "#", [-114.6, -61.4, 791.7], "x"]],
+  "nhin": {"n": [-70.4, -65, 792, -100, 0, 16.8], "x": [-114.5, -61.9, 791.5, 157, 3, 21.3]}
  }
 ]

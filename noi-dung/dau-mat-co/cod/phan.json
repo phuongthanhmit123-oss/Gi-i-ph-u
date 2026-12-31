@@ -1,0 +1,16 @@
+{
+ "ten": "Cơ",
+ "tieu_de": "Cơ đầu mặt cổ, thân mình",
+ "mt": "Các cơ mặt, bốn cơ nhai, cơ cổ nông, cơ trên và dưới móng, tam giác cổ, trám mở khí quản",
+ "sd": "cd",
+ "nhom": {
+  "mt": "Cơ mặt",
+  "nh": "Cơ nhai",
+  "co": "Cơ cổ nông",
+  "tm": "Cơ trên móng",
+  "du": "Cơ dưới móng",
+  "tg": "Mạc, tam giác cổ, trám mở khí quản",
+  "s": "Cơ trước và bên cột sống",
+  "g": "Gom lại, cặp dễ nhầm"
+ }
+}

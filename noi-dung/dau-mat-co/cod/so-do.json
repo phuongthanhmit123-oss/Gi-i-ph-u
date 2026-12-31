@@ -1,0 +1,443 @@
+[
+ {
+  "id": "cdm1",
+  "t": "Các cơ mặt",
+  "s": "Cơ bám vào da để đóng mở các lỗ và biểu lộ cảm xúc",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Kéo da chứ không kéo khớp"
+   },
+   {
+    "q": "Vì sao cơ mặt không cần khớp?",
+    "a": "<button class=\"lk\" data-the=\"cdv-chung\">Một đầu bám xương hoặc mạc, đầu kia bám da</button>, nằm trong <b>mạc nông</b>."
+   },
+   {
+    "q": "Năm nhóm và một dây chung là gì?",
+    "a": "Trên sọ, quanh tai, quanh ổ mắt, mũi, quanh miệng. Dây <b>VII</b>."
+   },
+   {
+    "q": "Liệt VII ngoại biên khác trung ương ở đâu?",
+    "a": "Ngoại biên <b>mất nếp nhăn trán</b>, trung ương còn nhăn được (†)."
+   },
+   {
+    "v": "2. Kéo da đầu"
+   },
+   {
+    "q": "Vì sao cần hai bụng cơ?",
+    "a": "Bụng trước kéo ra trước, bụng sau kéo trả lại."
+   },
+   {
+    "q": "Hai bụng nối nhau bằng gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-canso\">Cân trên sọ</button>."
+   },
+   {
+    "q": "Vì sao vết rách da đầu ngang toác rộng?",
+    "a": "Hai bụng kéo cân về <b>hai phía</b>, nên phải khâu cân (†)."
+   },
+   {
+    "v": "3. Che và mở mắt"
+   },
+   {
+    "q": "Vì sao cơ phải chạy vòng?",
+    "a": "Co lại thì <b>khép</b> như cửa, tráng nước mắt lên giác mạc."
+   },
+   {
+    "q": "Cơ nào nhắm mắt, cơ nào cau mày?",
+    "a": "<button class=\"lk\" data-the=\"cd5\">Vòng mắt</button> gồm phần mí và phần ổ mắt. <button class=\"lk\" data-the=\"cd6\">Cau mày</button> tạo <b>nếp dọc</b>, <button class=\"lk\" data-the=\"cd8\">cơ cao</button> tạo <b>nếp ngang</b>."
+   },
+   {
+    "q": "Nhắm mắt không kín thì hại gì?",
+    "a": "<b>Khô và loét giác mạc</b> (†)."
+   },
+   {
+    "v": "4. Chỉnh lỗ mũi"
+   },
+   {
+    "q": "Khi nào cần nở, khi nào cần hẹp?",
+    "a": "Nở khi gắng sức thở, hẹp khi tránh bụi (†)."
+   },
+   {
+    "q": "Phần nào làm hẹp, phần nào làm nở?",
+    "a": "<button class=\"lk\" data-the=\"cd9\">Phần ngang hẹp, phần cánh nở</button>. <button class=\"lk\" data-the=\"cd10\">Hạ vách mũi</button> góp phần làm nở."
+   },
+   {
+    "q": "Trẻ thở phập phồng cánh mũi nghĩ tới gì?",
+    "a": "<b>Suy hô hấp</b> (†)."
+   },
+   {
+    "v": "5. Khép, cười, nhai"
+   },
+   {
+    "q": "Vì sao cần một trụ ở góc miệng?",
+    "a": "Nhiều cơ kéo nhiều hướng cần <b>một điểm buộc chung</b>: <button class=\"lk\" data-the=\"cdv-miengnhom\">trụ xơ cơ</button>."
+   },
+   {
+    "q": "Cơ nào khép môi, cười, ép má?",
+    "a": "<button class=\"lk\" data-the=\"cd13\">Vòng miệng</button>, <button class=\"lk\" data-the=\"cd19\">gò má lớn</button>, <button class=\"lk\" data-the=\"cd14\">thổi kèn</button>."
+   },
+   {
+    "q": "Thức ăn đọng ở má là hỏng cơ nào?",
+    "a": "<b>Thổi kèn</b>, do VII chứ không phải V3."
+   }
+  ],
+  "meo": [
+   "(!!) Gò má nhỏ tới môi trên, gò má lớn tới góc miệng.",
+   "(!!) Cơ cười không phải cơ chính khi cười."
+  ]
+ },
+ {
+  "id": "cdm2",
+  "t": "Bốn cơ nhai",
+  "s": "Ba cơ để cắn, một cơ để mở, tất cả do V3",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Cắn mạnh"
+   },
+   {
+    "q": "Vì sao có tới ba cơ nâng hàm?",
+    "a": "Phải <b>thắng thức ăn cứng</b>, còn há miệng đã có trọng lực giúp."
+   },
+   {
+    "q": "Ba cơ đó bám tận ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"cd26a\">Thái dương</button>: mỏm vẹt. <button class=\"lk\" data-the=\"cd27a\">Cắn</button>: mặt ngoài góc hàm. <button class=\"lk\" data-the=\"cd29a\">Chân bướm trong</button>: mặt trong góc hàm."
+   },
+   {
+    "q": "Cứng hàm là cơ nào co cứng?",
+    "a": "Các cơ nâng hàm, rõ nhất <b>cơ cắn</b>, gặp ở uốn ván (†)."
+   },
+   {
+    "v": "2. Há miệng"
+   },
+   {
+    "q": "Vì sao cần cơ chạy ngang?",
+    "a": "Há to thì <b>chỏm phải trượt ra trước</b> tới dưới củ khớp."
+   },
+   {
+    "q": "Cơ nào, bám tận ở đâu?",
+    "a": "<button class=\"lk\" data-the=\"cd28a\">Chân bướm ngoài</button>, vào <b>cổ lồi cầu, bao khớp và đĩa khớp</b>."
+   },
+   {
+    "q": "Liệt một bên thì hàm lệch về đâu?",
+    "a": "Lệch <b>về bên liệt</b> khi há (†)."
+   },
+   {
+    "v": "3. Kéo hàm ra sau"
+   },
+   {
+    "q": "Vì sao phải kéo về?",
+    "a": "Hàm trượt ra trước khi há thì phải trở lại mới <b>khớp răng</b> được."
+   },
+   {
+    "q": "Phần cơ nào làm việc đó?",
+    "a": "<b>Sợi sau</b> cơ thái dương và <b>phần sâu</b> cơ cắn."
+   },
+   {
+    "q": "Teo cơ này nhìn thấy ở đâu?",
+    "a": "<b>Hõm thái dương</b> lõm xuống (†)."
+   },
+   {
+    "v": "4. Nghiền sang bên"
+   },
+   {
+    "q": "Vì sao phải trượt ngang?",
+    "a": "Răng hàm <b>trượt lên nhau</b> mới nghiền nát được."
+   },
+   {
+    "q": "Một bên nào co thì cằm đi về đâu?",
+    "a": "<button class=\"lk\" data-the=\"cdv-nghien\">Chân bướm trong và ngoài một bên</button>, cằm sang <b>bên đối diện</b>."
+   },
+   {
+    "q": "Tổn thương V3 mất những gì?",
+    "a": "Yếu 4 cơ nhai, hàm móng, bụng trước hai bụng và <b>mất cảm giác</b> vùng hàm dưới (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Thổi kèn giúp nhai nhưng do VII. Chân bướm ngoài là cơ nhai mà để há."
+  ]
+ },
+ {
+  "id": "cdm3",
+  "t": "Cơ cổ: xoay đầu và nuốt",
+  "s": "Xương móng treo bằng cơ, nâng lên để nuốt, kéo xuống để thở lại",
+  "cot": [
+   "Việc cần làm",
+   "Vì sao phải như vậy",
+   "Cấu trúc",
+   "Nếu hỏng, lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Xoay và nghiêng đầu"
+   },
+   {
+    "q": "Vì sao cơ bên phải lại quay mặt sang trái?",
+    "a": "Cơ bám ở <b>sau</b> trục xoay, kéo mỏm chũm ra trước."
+   },
+   {
+    "q": "Cơ nào, từ đâu tới đâu, dây nào?",
+    "a": "<button class=\"lk\" data-the=\"cd32a\">Ức đòn chũm</button>: cán ức và xương đòn tới <b>mỏm chũm</b>. Dây <b>XI</b>."
+   },
+   {
+    "q": "Trẻ sơ sinh nghiêng đầu một bên nghĩ tới gì?",
+    "a": "<b>Vẹo cổ</b> do cơ này ngắn (†)."
+   },
+   {
+    "v": "2. Căng da cổ"
+   },
+   {
+    "q": "Vì sao cơ này do VII?",
+    "a": "Bám vào <b>da</b>, nằm trong mạc nông, giống cơ mặt (†)."
+   },
+   {
+    "q": "Cơ nào, bám tận đâu?",
+    "a": "<button class=\"lk\" data-the=\"cd31\">Bám da cổ</button>, bờ dưới xương hàm dưới, môi dưới, da mặt."
+   },
+   {
+    "q": "Vì sao phải khâu lại cơ này?",
+    "a": "Để sẹo <b>không co kéo</b> (†)."
+   },
+   {
+    "v": "3. Nâng xương móng"
+   },
+   {
+    "q": "Nâng xương móng để làm gì?",
+    "a": "Kéo thanh quản lên nấp dưới gốc lưỡi, <b>thức ăn không vào khí quản</b>."
+   },
+   {
+    "q": "Bốn cơ trên móng là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tm\">Hai bụng, trâm móng, hàm móng, cằm móng</button>."
+   },
+   {
+    "q": "Áp xe trên cơ hàm móng nguy hiểm vì sao?",
+    "a": "Đẩy lưỡi lên và ra sau, <b>bít đường thở</b> (†)."
+   },
+   {
+    "v": "4. Kéo xương móng xuống"
+   },
+   {
+    "q": "Vì sao cần nhóm kéo xuống?",
+    "a": "Trả thanh quản về chỗ cũ, và <b>giữ yên móng</b> cho cơ trên móng hạ hàm."
+   },
+   {
+    "q": "Bốn cơ dưới móng chia lớp ra sao?",
+    "a": "<button class=\"lk\" data-the=\"cdv-du\">Nông</button>: ức móng, vai móng. Sâu: ức giáp, giáp móng."
+   },
+   {
+    "q": "Vì sao bướu giáp to thường lan xuống dưới?",
+    "a": "Cơ <b>ức giáp</b> giữ ở phía trên (†)."
+   },
+   {
+    "v": "5. Mở đường thở mà không cắt cơ"
+   },
+   {
+    "q": "Vì sao có khe trống ở giữa?",
+    "a": "Hai cặp cơ xếp <b>ngược chiều</b> nên hở một hình trám (†)."
+   },
+   {
+    "q": "Bốn cạnh là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tram\">Hai cạnh trên</button>: bờ trong ức móng. Hai cạnh dưới: bờ trong ức giáp (†)."
+   },
+   {
+    "q": "Vì sao phải đi đúng đường giữa?",
+    "a": "Lệch bên là gặp <b>mạch cảnh</b> (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Giáp móng là cơ dưới móng duy nhất do C1 đi nhờ XII, ba cơ còn lại do quai cổ."
+  ]
+ },
+ {
+  "id": "cdm4",
+  "t": "Mạc và các tam giác cổ",
+  "s": "Biết các bờ thì biết mình đang ở trên cái gì",
+  "cot": [
+   "Vùng",
+   "Các bờ",
+   "Trong đó có gì",
+   "Lâm sàng"
+  ],
+  "o": [
+   {
+    "v": "1. Tam giác cơ"
+   },
+   {
+    "q": "Ba bờ là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tgco\">Đường giữa</button>, bờ trước <b>ức đòn chũm</b>, bụng trên <b>vai móng</b>."
+   },
+   {
+    "q": "Phía sau các cơ là gì?",
+    "a": "Thanh quản, khí quản, <b>tuyến giáp</b> (†)."
+   },
+   {
+    "q": "Khối ở đây di động khi nuốt là gì?",
+    "a": "Nghĩ tới <b>tuyến giáp</b> (†)."
+   },
+   {
+    "v": "2. Tam giác cảnh"
+   },
+   {
+    "q": "Ba bờ là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tgcanh\">Bờ trước ức đòn chũm</button>, bụng sau <b>hai bụng</b>, bụng trên <b>vai móng</b>."
+   },
+   {
+    "q": "Chứa gì?",
+    "a": "Chỗ chia đôi <b>động mạch cảnh chung</b>, dây <b>XII</b>, các thần kinh thanh quản."
+   },
+   {
+    "q": "Vì sao không xoa cả hai bên cùng lúc?",
+    "a": "Tim chậm, <b>thiếu máu não</b> (†)."
+   },
+   {
+    "v": "3. Tam giác dưới hàm dưới"
+   },
+   {
+    "q": "Ba bờ là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tgdhd\">Bờ dưới xương hàm dưới</button> và <b>hai bụng</b> của cơ hai bụng."
+   },
+   {
+    "q": "Chứa gì, sàn là gì?",
+    "a": "<b>Tuyến dưới hàm</b>, mạch mặt. Sàn: <b>hàm móng</b>, móng lưỡi."
+   },
+   {
+    "q": "Sưng đau khi ăn là gì?",
+    "a": "<b>Sỏi tuyến dưới hàm</b> (†)."
+   },
+   {
+    "v": "4. Tam giác dưới cằm"
+   },
+   {
+    "q": "Các bờ là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tgdc\">Hai bụng trước</button> và <b>thân xương móng</b>."
+   },
+   {
+    "q": "Chứa gì?",
+    "a": "<b>Hạch</b> và các tĩnh mạch nhỏ."
+   },
+   {
+    "q": "Hạch sưng thì tìm ổ viêm ở đâu?",
+    "a": "Đầu lưỡi, môi dưới, <b>răng cửa dưới</b> (†)."
+   },
+   {
+    "v": "5. Tam giác cổ sau"
+   },
+   {
+    "q": "Ba bờ là gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tgsau\">Bờ sau ức đòn chũm</button>, bờ trước <b>cơ thang</b>, phần giữa <b>xương đòn</b>."
+   },
+   {
+    "q": "Những gì đi qua?",
+    "a": "Dây <b>XI</b>, <b>đám rối cánh tay</b>, động mạch dưới đòn, nhánh đám rối cổ."
+   },
+   {
+    "q": "Sinh thiết hạch ở đây dễ hỏng gì?",
+    "a": "<b>Thần kinh phụ</b>: vai xệ (†)."
+   },
+   {
+    "v": "6. Ba lá mạc cổ"
+   },
+   {
+    "q": "Mỗi lá bọc gì?",
+    "a": "<button class=\"lk\" data-the=\"cdv-mac\">Nông</button>: cơ thang, ức đòn chũm. Trước khí quản: <b>tuyến giáp</b>. Trước sống: cơ sâu."
+   },
+   {
+    "q": "Khoang sau hầu nằm giữa gì?",
+    "a": "Giữa <b>hầu</b> và <b>lá trước sống</b>."
+   },
+   {
+    "q": "Mủ ở khoang này lan đi đâu?",
+    "a": "Xuống <b>trung thất</b> (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Hai cơ chia tam giác cổ trước: hai bụng và bụng trên vai móng."
+  ]
+ },
+ {
+  "id": "cdm5",
+  "t": "Dây nào nuôi cơ nào",
+  "s": "Cơ sinh từ cung mang nào thì mang theo dây của cung đó",
+  "cot": [
+   "Dây",
+   "Cơ mặt và hàm",
+   "Cơ cổ",
+   "Hỏng thì sao"
+  ],
+  "o": [
+   {
+    "v": "1. Thần kinh mặt (VII)"
+   },
+   {
+    "q": "Ở mặt nuôi cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"cdv-tk\">Tất cả cơ mặt</button>, kể cả <b>thổi kèn</b>."
+   },
+   {
+    "q": "Ở cổ nuôi cơ nào?",
+    "a": "<b>Bám da cổ, trâm móng, bụng sau hai bụng</b>."
+   },
+   {
+    "q": "Mất gì?",
+    "a": "Mất nét mặt, vẫn <b>nhai được</b>."
+   },
+   {
+    "v": "2. Thần kinh hàm dưới (V3)"
+   },
+   {
+    "q": "Ở hàm nuôi cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"cdv-nhai\">Bốn cơ nhai</button>."
+   },
+   {
+    "q": "Ở cổ nuôi cơ nào?",
+    "a": "<b>Hàm móng, bụng trước hai bụng</b>."
+   },
+   {
+    "q": "Mất gì?",
+    "a": "Nhai yếu, há miệng <b>lệch về bên liệt</b> (†)."
+   },
+   {
+    "v": "3. Thần kinh phụ (XI)"
+   },
+   {
+    "q": "Có nuôi cơ nào ở mặt không?",
+    "a": "<b>Không</b>."
+   },
+   {
+    "q": "Ở cổ nuôi cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"cd32a\">Ức đòn chũm</button> và <b>cơ thang</b>."
+   },
+   {
+    "q": "Khám thế nào?",
+    "a": "<b>Nhún vai, quay mặt</b> chống lại tay thầy thuốc (†)."
+   },
+   {
+    "v": "4. Quai cổ và C1"
+   },
+   {
+    "q": "Quai cổ lấy sợi từ đâu?",
+    "a": "<b>C1 đến C3</b>."
+   },
+   {
+    "q": "Mỗi nguồn nuôi cơ nào?",
+    "a": "Quai cổ: ức móng, vai móng, ức giáp. <b>C1 đi nhờ XII</b>: <button class=\"lk\" data-the=\"cd36a\">cằm móng</button>, <button class=\"lk\" data-the=\"cd40a\">giáp móng</button>."
+   },
+   {
+    "q": "Hỏng thì sao?",
+    "a": "Xương móng khó trở về chỗ cũ, <b>giọng dễ mệt</b> khi nói cao (†)."
+   }
+  ],
+  "meo": [
+   "(!!) Cơ hai bụng có hai dây: trước V3, sau VII."
+  ]
+ }
+]

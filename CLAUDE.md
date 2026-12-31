@@ -68,6 +68,7 @@ Phần hiển thị trên mô hình, đều không bắt buộc:
 | `them`, `themHoi`, `themSau` | Mô hình thêm: hiện sẵn, đỏ (đang hỏi), chỉ hiện ở mặt sau |
 | `mo`, `moC` | Độ mờ từng cấu trúc, độ mờ chung của cơ |
 | `cat` | Mặt cắt để nhìn vào trong: `[hướng x, y, z, khoảng cách]`, phần nằm phía âm bị ẩn |
+| `xuongMo` | Làm mờ xương che cơ sâu: `{"khoá xương": độ đậm từ 0 tới 1}` |
 | `mauDay` | Màu riêng cho từng dây thần kinh |
 | `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
 

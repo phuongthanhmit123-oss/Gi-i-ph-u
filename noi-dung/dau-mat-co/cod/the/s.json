@@ -1,0 +1,39 @@
+[
+ {
+  "id": "cdv-sau",
+  "ten": "Các cơ trước và bên cột sống cổ",
+  "loai": "hoi",
+  "q": "Lớp cơ sâu nhất, sát cột sống cổ. Kể tên các cơ phía trước và phía bên, và việc chung của chúng?",
+  "a": "<table><tr><th>Nhóm</th><th>Cơ</th><th>Việc</th></tr><tr><td>Trước</td><td><b>dài đầu, thẳng đầu trước</b></td><td>cúi đầu</td></tr><tr><td>Trước</td><td><b>dài cổ</b></td><td>gấp, xoay nhẹ cổ</td></tr><tr><td>Bên</td><td><b>thẳng đầu bên</b></td><td>nghiêng đầu</td></tr><tr><td>Bên</td><td><b>bậc thang trước, giữa</b></td><td>nâng xương sườn I</td></tr><tr><td>Bên</td><td><b>bậc thang sau</b></td><td>nâng xương sườn II</td></tr></table><p>Thần kinh: nhánh trước các thần kinh sống cổ. Sách YHN không tả riêng từng cơ này, LAB 5 cũng không yêu cầu.</p>",
+  "vs": "Đầu nặng khoảng 5 kg đặt trên các đốt sống nhỏ. Phải có cơ ngắn sát xương để giữ thẳng trước khi các cơ lớn bên ngoài kéo. (†)",
+  "ls": "Cổ quật mạnh ra sau khi bị xe tông từ phía sau làm rách nhóm cơ này, gây đau trước cổ và khó nuốt. (†)",
+  "s": "Sách YHN 2022 tr. 161; Slide Cơ đầu mặt cổ tr. 28–29; sách của trường Y khác tr. 477–480; LAB 5",
+  "cam": [-22, -90, 1425, -12, 0, 95],
+  "xuong": ["than"],
+  "go": ["dai dau", "dai co", "bac thang"],
+  "mau": "Nhóm Cơ Việc Trước dài đầu, thẳng đầu trước cúi đầu Trước dài cổ gấp, xoay nhẹ cổ Bên thẳng đầu bên nghiêng đầu Bên bậc thang trước, giữa nâng xương sườn I Bên bậc thang sau nâng xương sườn II Thần kinh: nhánh trước các thần kinh sống cổ. Sách YHN không tả riêng từng cơ này, LAB 5 cũng không yêu cầu",
+  "co": ["h_dd", "h_dc_t", "h_dc_g", "h_dc_d", "h_tdt", "h_tdb", "h_btt", "h_btg", "h_bts"],
+  "moC": 0.92,
+  "lab": [["Dài đầu", "#", [-20.6, -100.8, 1454.3]], ["Dài cổ", "#", [-12.6, -99.4, 1420.5]], ["Bậc thang", "#", [-39.1, -103, 1392.9]]],
+  "mauCo": {"h_dd": "#d8574a", "h_dc_t": "#e0a43a", "h_dc_g": "#e0a43a", "h_dc_d": "#e0a43a", "h_tdt": "#5fae6b", "h_tdb": "#5fae6b", "h_btt": "#5b8fd0", "h_btg": "#5b8fd0", "h_bts": "#5b8fd0"}
+ },
+ {
+  "id": "cdv-khe",
+  "ten": "Khe cơ bậc thang",
+  "loai": "hoi",
+  "q": "Vòng đỏ nằm giữa cơ bậc thang trước và bậc thang giữa. Cái gì chui qua khe này, và cái gì đi phía trước?",
+  "a": "<ul><li>Chui qua khe: <b>đám rối cánh tay</b> và <b>động mạch dưới đòn</b></li><li>Đi <b>trước</b> cơ bậc thang trước: <b>tĩnh mạch dưới đòn</b>, <b>thần kinh hoành</b> (†)</li><li>Đáy khe: <b>xương sườn I</b></li></ul>",
+  "vs": "Rễ của đám rối ra khỏi cột sống ở giữa hai củ mỏm ngang. Hai cơ bậc thang bám vào hai củ đó nên rễ đương nhiên nằm giữa hai cơ.",
+  "ls": "<b>Hội chứng lối thoát ngực</b>: khe hẹp do cơ dày hoặc có sườn cổ, tay tê phía ngón út, mạch quay yếu khi giơ tay. (†)",
+  "s": "Sách YHN 2022 tr. 164–165; Slide Cơ đầu mặt cổ tr. 29; LAB 5",
+  "cam": [-40, -88, 1390, -68, 8, 55],
+  "xuong": ["than"],
+  "go": ["dam roi canh tay", "dong mach duoi don"],
+  "mau": "Chui qua khe: đám rối cánh tay và động mạch dưới đòn Đi trước cơ bậc thang trước: tĩnh mạch dưới đòn , thần kinh hoành (†) Đáy khe: xương sườn I",
+  "co": ["h_btt", "h_btg", "h_bts"],
+  "moC": 0.92,
+  "lab": [["Bậc thang trước", "#", [-39.1, -103, 1392.9]], ["Bậc thang giữa", "#", [-41.6, -88.8, 1403.4]], ["Bậc thang sau", "#", [-52.2, -76.4, 1388]]],
+  "mauCo": {"h_btt": "#d8574a", "h_btg": "#5b8fd0", "h_bts": "#5fae6b"},
+  "tonthuong": [-45, -97, 1376]
+ }
+]

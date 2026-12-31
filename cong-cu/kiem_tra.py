@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -92,6 +92,8 @@ def the(t, noi, M):
         if k in t: chu(t[k], f'{noi}, {k}')
     for g in t.get('go', []):
         if not isinstance(g, str) or g != g.lower() or not g.isascii(): loi(f'{noi}: go "{g}" phải viết thường, không dấu')
+    for x in t.get('xuongMo', {}):
+        if x not in M['xuong']: loi(f'{noi}: xuongMo trỏ tới "{x}" không có trong mô hình')
     if 'cat' in t and not so(t['cat'], 4): loi(f'{noi}: cat phải là 4 số')
     if not so(t.get('cam'), 6): loi(f'{noi}: cam phải là 6 số [x, y, z, yaw, pitch, nửa chiều cao]')
     for k, kho in dict(xuong='xuong', co='co', coHoi='co', coSau='co', hot='day', hotSau='day', ctx='day', da='da', khop='khop', tam='tam', them='them', themHoi='them', themSau='them').items():

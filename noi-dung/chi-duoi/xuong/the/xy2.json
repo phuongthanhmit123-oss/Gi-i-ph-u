@@ -274,20 +274,19 @@
  },
  {
   "id": "x252",
-  "ten": "Mặt khớp chỏm mác",
+  "ten": "Diện khớp chỏm mác",
   "loai": "hoi",
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
-  "a": "<p><b>Mặt khớp chỏm mác</b></p><p>Ở <b>mặt trên trong của chỏm</b>. Khớp với mặt khớp mác ở lồi cầu ngoài xương chày.</p>",
+  "a": "<p><b>Diện khớp chỏm mác</b></p><p>Ở <b>mặt trên trong của chỏm</b>. Khớp với mặt khớp mác ở lồi cầu ngoài xương chày.</p>",
   "vs": "Chỏm mác phải trượt nhẹ trên xương chày khi cổ chân gấp duỗi. (†)",
   "ls": "Thần kinh mác chung vòng ngay dưới chỏm. Bó bột chặt hoặc gãy cổ mác gây bàn chân rơi. (†)",
   "s": "Sách YHN 2022 tr. 74; sách giải phẫu khác tr. 261",
   "go": ["dien khop chom mac"],
-  "mau": "Mặt khớp chỏm mác",
+  "mau": "Diện khớp chỏm mác",
   "cam": [-107.2, -60.6, 383, 60, 22, 28],
   "xuong": ["mac"],
   "rg": [["mac", "dk_chom", "d"]],
-  "lab": [["Mặt khớp chỏm mác", "#", [-107.2, -60.6, 383]]],
-  "tenKhac": "Diện khớp chỏm mác"
+  "lab": [["Diện khớp chỏm mác", "#", [-107.2, -60.6, 383]]]
  },
  {
   "id": "x253",

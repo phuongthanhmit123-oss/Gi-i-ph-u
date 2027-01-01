@@ -41,12 +41,12 @@ class Doc(HTMLParser):
 LK, VUNG = [], ['']
 def nhac_ten(v, noi):
     for doan in re.split(r'<[^>]*>', v):
-        # sách dùng "mào trên lồi cầu", "đốt gần", "đốt bàn" cho chi trên (tr. 52-53, 131-141), nên các chữ này chỉ xét ở chi dưới
-        che = doan if VUNG[0] == 'chi-duoi' else re.sub('(m)ào(?= trên lồi cầu)', r'\1¤o', re.sub('(đ)ốt', r'\1¤t', doan, flags=re.I), flags=re.I)
-        moi = sua(che)
+        # sách dùng "đốt bàn" cho chi trên (tr. 131-141), nên chữ này chỉ xét ở chi dưới
+        che = doan if VUNG[0] == 'chi-duoi' else re.sub('(đ)ốt(?= bàn)', r'\1¤t', doan, flags=re.I)
+        moi = sua(che, VUNG[0])
         if moi != che:
-            moi = moi.replace('¤o', 'ào').replace('¤t', 'ốt')
-            NHAC.append(f'{noi}: nên viết "{moi.strip()[:110]}" thay cho "{doan.strip()[:110]}" (thuật ngữ sách YHN 2022)')
+            moi = moi.replace('¤t', 'ốt')
+            NHAC.append(f'{noi}: nên viết "{moi.strip()[:110]}" thay cho "{doan.strip()[:110]}" (theo bảng cong-cu/thuat_ngu.py)')
 def chu(v, noi):
     if not isinstance(v, str): return loi(f'{noi}: phải là chữ')
     if not noi.endswith((', cb', ', s')) and not noi.startswith('tu-kho'): nhac_ten(v, noi)

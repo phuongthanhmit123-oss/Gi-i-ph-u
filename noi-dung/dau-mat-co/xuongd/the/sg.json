@@ -125,20 +125,20 @@
  },
  {
   "id": "xs-nhicung",
-  "ten": "Mặt loa tai và lồi củ cùng",
+  "ten": "Diện nhĩ và lồi củ cùng",
   "loai": "hoi",
   "q": "Mặt màu đỏ hình vành tai khớp với xương nào? Vùng gồ ghề màu vàng phía sau để làm gì?",
-  "a": "<ul><li><b>Mặt loa tai</b> (đỏ): khớp với <b>xương chậu</b>, là <b>khớp cùng chậu</b></li><li><b>Lồi củ cùng</b> (vàng): cho <b>dây chằng cùng chậu gian cốt</b> bám (†)</li></ul>",
+  "a": "<ul><li><b>Diện nhĩ</b> (đỏ): khớp với <b>xương chậu</b>, là <b>khớp cùng chậu</b></li><li><b>Lồi củ cùng</b> (vàng): cho <b>dây chằng cùng chậu gian cốt</b> bám (†)</li></ul>",
   "vs": "Toàn bộ trọng lượng thân truyền qua khớp này sang chân. Mặt khớp gồ ghề lắp khít và dây chằng rất khỏe để khớp gần như đứng yên.",
   "ls": "Đau khớp cùng chậu về đêm ở nam trẻ là dấu hiệu sớm của <b>viêm cột sống dính khớp</b>. (†)",
   "s": "Sách YHN 2022 tr. 96; LAB 3",
   "go": ["mat loa tai", "loi cu cung"],
-  "mau": "Mặt loa tai (đỏ): khớp với xương chậu , là khớp cùng chậu Lồi củ cùng (vàng): cho dây chằng cùng chậu gian cốt bám (†)",
+  "mau": "Diện nhĩ (đỏ): khớp với xương chậu , là khớp cùng chậu Lồi củ cùng (vàng): cho dây chằng cùng chậu gian cốt bám (†)",
   "cam": [-30, -50, 890, -100, 5, 60],
   "xuong": ["cung"],
   "rg": [["phu", "x_nhi", "d"], ["phu", "c_cu", "n"]],
-  "lab": [["Mặt loa tai", "#", [-46.9, -62.4, 889.6]], ["Lồi củ cùng", "#", [-50, -52.8, 913.2]]],
+  "lab": [["Diện nhĩ", "#", [-46.9, -62.4, 889.6]], ["Lồi củ cùng", "#", [-50, -52.8, 913.2]]],
   "mauR": 1,
-  "tenKhac": "diện nhĩ"
+  "tenKhac": "mặt loa tai và lồi củ cùng (sách YHN)"
  }
 ]

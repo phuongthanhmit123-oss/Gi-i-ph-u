@@ -80,6 +80,7 @@
   "cam": [-150, -66, 1322, -20, 5, 60],
   "go": ["khop vai", "chom cau"],
   "tenKhac": "khớp ổ chảo cánh tay",
+  "cb": "Mẫu LAB 1 ghi khớp vai là <b>khớp xoay</b>. Sách YHN tr. 54 xếp là <b>khớp chỏm cầu</b>, ba trục. Đáp án dùng chỏm cầu vì sách mô tả đầy đủ kiểu khớp này.",
   "lab": [["Chỏm xương cánh tay", "#", [-145.3, -65.6, 1337.2]], ["Ổ chảo", "#", [-141.4, -62.3, 1319.7]]]
  },
  {
@@ -215,7 +216,7 @@
   "xuong": ["vai", "don"],
   "cam": [-145, -58, 1357, -20, 70, 34],
   "go": ["khop cung vai don", "phang"],
-  "lab": [["Mặt khớp cùng vai", "#", [-144.6, -53.3, 1358.3]], ["Mặt khớp đòn", "#", [-146.9, -55.1, 1356.5]]]
+  "lab": [["Mặt khớp cùng vai", "#", [-144.6, -53.3, 1358.3]], ["Diện khớp đòn", "#", [-146.9, -55.1, 1356.5]]]
  },
  {
   "id": "tx-kk",
@@ -372,11 +373,11 @@
   "ten": "Màng gian cốt cẳng tay",
   "loai": "hoi",
   "q": "Tấm màu đỏ nối hai xương cẳng tay là gì? Có hai việc nào?",
-  "a": "<p><b>Màng gian cốt cẳng tay</b></p><ul><li>Nối <b>bờ gian cốt</b> xương quay và xương trụ</li><li>Làm chỗ bám cho các cơ lớp sâu cẳng tay sau</li></ul>",
+  "a": "<p><b>Màng gian cốt cẳng tay</b></p><ul><li>Nối <b>mào gian cốt</b> xương quay và xương trụ</li><li>Làm chỗ bám cho các cơ lớp sâu cẳng tay sau</li></ul>",
   "vs": "Bàn tay tì lên xương quay, khuỷu lại do xương trụ giữ. Màng này chuyển lực từ quay sang trụ. (†) Nếu thay bằng xương thì mất sấp ngửa.",
   "ls": "Bắt đầu từ 2 đến 3 cm dưới lồi củ xương quay.",
   "s": "Sách YHN 2022 tr. 61",
-  "mau": "  Màng gian cốt cẳng tay    Nối  bờ gian cốt  xương quay và xương trụ  Làm chỗ bám cho các cơ lớp sâu cẳng tay sau  ",
+  "mau": "  Màng gian cốt cẳng tay    Nối  mào gian cốt  xương quay và xương trụ  Làm chỗ bám cho các cơ lớp sâu cẳng tay sau  ",
   "rg": [],
   "xuong": ["quay", "tru"],
   "khop": ["mang-gc"],

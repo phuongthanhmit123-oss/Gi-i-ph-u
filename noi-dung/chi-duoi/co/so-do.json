@@ -19,7 +19,7 @@
    },
    {
     "q": "Kể các thần kinh bì ở đùi và tĩnh mạch nông ở mặt trong đùi.",
-    "a": "<button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button>, <button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button>, nhánh bì trước của <button class=\"lk\" data-the=\"dui\">TK đùi</button>, nhánh bì của <button class=\"lk\" data-the=\"bit\">TK bịt</button>. <b>Tĩnh mạch hiển lớn</b>: mặt trong đùi"
+    "a": "<button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button>, <button class=\"lk\" data-the=\"bds\">TK đùi bì sau</button>, nhánh bì trước của <button class=\"lk\" data-the=\"dui\">TK đùi</button>, nhánh bì của <button class=\"lk\" data-the=\"bit\">TK bịt</button>. <b>Tĩnh mạch hiển lớn</b>: mặt trong đùi"
    },
    {
     "q": "Ép TK bì đùi ngoài ở dây chằng bẹn thì tê ở đâu?",
@@ -155,7 +155,7 @@
    },
    {
     "q": "Kể nhóm cơ sâu từ trên xuống. Động tác chung?",
-    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>; sâu hơn là <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>. <b>Xoay ngoài đùi</b>"
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>; sâu hơn là <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>. <b>Xoay ngoài đùi</b>"
    },
    {
     "q": "Nhóm này yếu thì sao?",
@@ -166,11 +166,11 @@
    },
    {
     "q": "Cơ nào chia lỗ ngồi lớn thành hai cửa?",
-    "a": "<b>Cơ hình quả lê</b>"
+    "a": "<b>Cơ hình lê</b>"
    },
    {
     "q": "Thần kinh nào ra ở trên, thần kinh nào ra ở dưới cơ này?",
-    "a": "Trên: <button class=\"lk\" data-the=\"mtr\">TK mông trên</button>. Dưới: <button class=\"lk\" data-the=\"md\">TK mông dưới</button>, <button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>, <button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button>, TK thẹn"
+    "a": "Trên: <button class=\"lk\" data-the=\"mtr\">TK mông trên</button>. Dưới: <button class=\"lk\" data-the=\"md\">TK mông dưới</button>, <button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>, <button class=\"lk\" data-the=\"bds\">TK đùi bì sau</button>, TK thẹn"
    },
    {
     "q": "Tiêm mông vào góc dưới trong thì trúng gì?",
@@ -231,7 +231,7 @@
    },
    {
     "q": "Kể bốn đầu của cơ tứ đầu và nguyên ủy từng đầu.",
-    "a": "<button class=\"lk\" data-the=\"c13a\">cơ thẳng đùi</button>: gai chậu trước dưới, bờ ổ cối. <button class=\"lk\" data-the=\"c14a\">cơ rộng ngoài</button>: mấu chuyển lớn, mép ngoài đường ráp. <button class=\"lk\" data-the=\"c15a\">cơ rộng trong</button>: đường gian mấu, mép trong đường ráp. <button class=\"lk\" data-the=\"c16a\">cơ rộng giữa</button>: mặt trước, mặt ngoài thân xương. → bánh chè → <b>lồi củ chày</b>"
+    "a": "<button class=\"lk\" data-the=\"c13a\">cơ thẳng đùi</button>: gai chậu trước dưới, viền ổ cối. <button class=\"lk\" data-the=\"c14a\">cơ rộng ngoài</button>: mấu chuyển lớn, mép ngoài đường ráp. <button class=\"lk\" data-the=\"c15a\">cơ rộng trong</button>: đường gian mấu, mép trong đường ráp. <button class=\"lk\" data-the=\"c16a\">cơ rộng giữa</button>: mặt trước, mặt ngoài thân xương. → bánh chè → <b>lồi củ chày</b>"
    },
    {
     "q": "Teo cơ tứ đầu thì đi lại ra sao?",
@@ -292,7 +292,7 @@
    },
    {
     "q": "Cơ nào? Nguyên ủy, bám tận?",
-    "a": "<button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button>: ngành ngồi mu, ụ ngồi → lồi củ cơ mông, đường ráp, đường trên lồi cầu trong, củ cơ khép. <b>Khép, duỗi đùi</b>"
+    "a": "<button class=\"lk\" data-the=\"c20a\">cơ khép lớn</button>: ngành ngồi mu, ụ ngồi → lồi củ cơ mông, đường ráp, mào trên lồi cầu trong, củ cơ khép. <b>Khép, duỗi đùi</b>"
    },
    {
     "q": "Mất cơ này thì mất gì?",
@@ -398,7 +398,7 @@
    },
    {
     "q": "Cơ nào? Hai đầu từ đâu, bám tận ở đâu?",
-    "a": "<button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button> → <b>chỏm xương mác</b>. Đầu dài: ụ ngồi. Đầu ngắn: đường ráp, đường trên lồi cầu ngoài"
+    "a": "<button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button> → <b>chỏm xương mác</b>. Đầu dài: ụ ngồi. Đầu ngắn: đường ráp, mào trên lồi cầu ngoài"
    },
    {
     "q": "Hỏng cơ này thì mất gì?",
@@ -428,7 +428,7 @@
    },
    {
     "q": "Kể đường đi từ mông xuống khoeo.",
-    "a": "Giữa ụ ngồi và mấu chuyển lớn → sau cơ khép lớn → <b>đầu dài nhị đầu bắt chéo phía sau</b> → đỉnh hố khoeo chia hai (<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>)"
+    "a": "Giữa ụ ngồi và mấu chuyển lớn → sau cơ khép lớn → <b>đầu dài nhị đầu bắt chéo phía sau</b> → đỉnh trám khoeo chia hai (<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button>)"
    },
    {
     "q": "Đau dọc theo đường này gọi là gì?",
@@ -436,7 +436,7 @@
    }
   ],
   "meo": [
-   "Hai bán ở trong, nhị đầu ở ngoài: hai mép trên của hố khoeo. Chân ngỗng (†): may, thon, bán gân. Ba ngăn góp ba cơ, ba thần kinh đùi, bịt, ngồi."
+   "Hai bán ở trong, nhị đầu ở ngoài: hai mép trên của trám khoeo. Chân ngỗng (†): may, thon, bán gân. Ba ngăn góp ba cơ, ba thần kinh đùi, bịt, ngồi."
   ]
  },
  {
@@ -576,11 +576,11 @@
    },
    {
     "q": "Gân duỗi ngón phải đi tới đâu?",
-    "a": "Đi hết mặt mu tới <b>đốt ngón xa</b>"
+    "a": "Đi hết mặt mu tới <b>đốt xa</b>"
    },
    {
     "q": "Hai cơ duỗi ngón dài, từ đâu tới đâu?",
-    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>: 1/3 giữa mặt trong xương mác → đốt xa ngón cái. <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>: lồi cầu ngoài xương chày, 3/4 trên mặt trong xương mác → đốt ngón giữa, đốt xa 4 ngón ngoài"
+    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>: 1/3 giữa mặt trong xương mác → đốt xa ngón cái. <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>: lồi cầu ngoài xương chày, 3/4 trên mặt trong xương mác → đốt giữa, đốt xa 4 ngón ngoài"
    },
    {
     "q": "Hỏng thì mất gì?",
@@ -656,7 +656,7 @@
    },
    {
     "q": "Hai cơ lớp nông, nguyên ủy, động tác? Cơ nào gấp được gối?",
-    "a": "Lớp nông → <b>gân gót</b> → mặt sau xương gót. <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>: lồi cầu ngoài (đầu ngoài) và mặt khoeo ngay trên lồi cầu trong (đầu trong) của xương đùi, gấp gan chân <b>VÀ gấp gối</b>. <b>CƠ DÉP</b>: chỏm, 1/4 trên xương mác, đường cơ dép, 1/3 giữa bờ trong xương chày, <b>chỉ gấp gan chân</b>"
+    "a": "Lớp nông → <b>gân gót</b> → mặt sau xương gót. <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>: lồi cầu ngoài (đầu ngoài) và diện khoeo ngay trên lồi cầu trong (đầu trong) của xương đùi, gấp gan chân <b>VÀ gấp gối</b>. <b>CƠ DÉP</b>: chỏm, 1/4 trên xương mác, đường cơ dép, 1/3 giữa bờ trong xương chày, <b>chỉ gấp gan chân</b>"
    },
    {
     "q": "Hỏng thì mất động tác gì?",
@@ -671,7 +671,7 @@
    },
    {
     "q": "Cơ nào, từ đâu tới đâu?",
-    "a": "<button class=\"lk\" data-the=\"c33a\">cơ gan chân</button>: đường trên lồi cầu ngoài, dây chằng khoeo chéo → gân gót"
+    "a": "<button class=\"lk\" data-the=\"c33a\">cơ gan chân</button>: mào trên lồi cầu ngoài, dây chằng khoeo chéo → gân gót"
    },
    {
     "q": "Mất cơ này thì sao?",
@@ -697,7 +697,7 @@
    },
    {
     "q": "Gân gấp ngón dài phải tới đâu?",
-    "a": "Tới tận <b>đốt ngón xa</b>"
+    "a": "Tới tận <b>đốt xa</b>"
    },
    {
     "q": "Hai cơ gấp ngón dài, cơ nào ở xương chày, cơ nào ở xương mác?",
@@ -716,7 +716,7 @@
    },
    {
     "q": "Cơ nào, từ đâu tới đâu, động tác?",
-    "a": "<button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>: màng gian cốt, xương chày, xương mác → củ xương thuyền, 3 chêm, xương đốt bàn II - IV. <b>Gấp gan chân, nghiêng trong</b>"
+    "a": "<button class=\"lk\" data-the=\"c35a\">cơ chày sau</button>: màng gian cốt, xương chày, xương mác → củ xương ghe, 3 chêm, xương đốt bàn II - IV. <b>Gấp gan chân, nghiêng trong</b>"
    },
    {
     "q": "Hỏng gân này thì bàn chân ra sao?",
@@ -744,7 +744,7 @@
  },
  {
   "id": "c9",
-  "t": "Hố khoeo",
+  "t": "Trám khoeo",
   "s": "Khoang mềm sau gối để mạch và thần kinh đi qua mà không bị bẻ gập",
   "cot": [
    "Chỗ nào",
@@ -765,7 +765,7 @@
     "a": "Trên trong: <b>CƠ BÁN GÂN</b> (nông), <button class=\"lk\" data-the=\"c23a\">cơ bán màng</button> (sâu). Trên ngoài: <button class=\"lk\" data-the=\"c24a\">cơ nhị đầu đùi</button>. Dưới trong: đầu trong <button class=\"lk\" data-the=\"c31a\">cơ bụng chân</button>. Dưới ngoài: đầu ngoài cơ bụng chân"
    },
    {
-    "q": "Khám hố khoeo thì để gối thế nào?",
+    "q": "Khám trám khoeo thì để gối thế nào?",
     "a": "<b>Gập gối</b> cho cơ chùng, khoang mềm ra"
    },
    {
@@ -788,14 +788,14 @@
    },
    {
     "q": "Mạch và thần kinh vào khoeo từ phía nào?",
-    "a": "ĐM vào từ <b>phía trong</b> (lỗ gân cơ khép), TK vào từ <b>đỉnh hố khoeo</b>, nằm sau và ngoài mạch"
+    "a": "ĐM vào từ <b>phía trong</b> (lỗ gân cơ khép), TK vào từ <b>đỉnh trám khoeo</b>, nằm sau và ngoài mạch"
    },
    {
-    "q": "Ở phần trên hố khoeo, kể thứ tự từ trong ra ngoài, từ sâu ra nông.",
+    "q": "Ở phần trên trám khoeo, kể thứ tự từ trong ra ngoài, từ sâu ra nông.",
     "a": "<b>ĐM khoeo → TM khoeo → TK CHÀY → TK MÁC CHUNG</b>"
    },
    {
-    "q": "Vì sao gãy đầu xa xương đùi, trật gối dễ rách động mạch?",
+    "q": "Vì sao gãy đầu dưới xương đùi, trật gối dễ rách động mạch?",
     "a": "Vì ĐM nằm <b>sát xương</b> (†)"
    },
    {
@@ -974,7 +974,7 @@
    },
    {
     "q": "Hai nhóm cơ nào, làm gì?",
-    "a": "<button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>: xương gót → gân gấp các ngón dài, <b>chỉnh hướng kéo</b>. <button class=\"lk\" data-the=\"c43a\">các cơ giun</button> (4): <b>gấp đốt ngón gần, duỗi đốt ngón giữa và xa</b>"
+    "a": "<button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>: xương gót → gân gấp các ngón dài, <b>chỉnh hướng kéo</b>. <button class=\"lk\" data-the=\"c43a\">các cơ giun</button> (4): <b>gấp đốt gần, duỗi đốt giữa và xa</b>"
    },
    {
     "q": "Hỏng thì ngón chân thế nào?",
@@ -1027,7 +1027,7 @@
    }
   ],
   "meo": [
-   "(!!) Số cơ theo lớp: 3 - 2 - 4 - 2 (tính giun và gian cốt theo nhóm). Gấp ngón: gân NGẮN dừng ở đốt ngón giữa, gân DÀI đi tới đốt ngón xa."
+   "(!!) Số cơ theo lớp: 3 - 2 - 4 - 2 (tính giun và gian cốt theo nhóm). Gấp ngón: gân NGẮN dừng ở đốt giữa, gân DÀI đi tới đốt xa."
   ]
  },
  {
@@ -1146,7 +1146,7 @@
    },
    {
     "q": "Kể sáu cơ và cơ phụ.",
-    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>. Phụ: may; khép dài khi đùi gấp"
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>. Phụ: may; khép dài khi đùi gấp"
    },
    {
     "q": "Thần kinh?",
@@ -1215,7 +1215,7 @@
    }
   ],
   "meo": [
-   "Ba câu tự hỏi với mỗi cơ: nằm phía nào của khớp? đi qua mấy khớp? do ngăn nào, thần kinh nào? Đường mạch: dây chằng bẹn → tam giác đùi → ống cơ khép → lỗ gân cơ khép → hố khoeo."
+   "Ba câu tự hỏi với mỗi cơ: nằm phía nào của khớp? đi qua mấy khớp? do ngăn nào, thần kinh nào? Đường mạch: dây chằng bẹn → tam giác đùi → ống cơ khép → lỗ gân cơ khép → trám khoeo."
   ]
  },
  {
@@ -1314,8 +1314,8 @@
     "v": "DUỖI NGÓN"
    },
    {
-    "q": "Kể các cơ. Đốt ngón giữa, xa thêm cơ nào?",
-    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>, <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>, <button class=\"lk\" data-the=\"c38a\">cơ duỗi các ngón chân ngắn</button>. Đốt ngón giữa, xa: thêm <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
+    "q": "Kể các cơ. Đốt giữa, xa thêm cơ nào?",
+    "a": "<button class=\"lk\" data-the=\"c27a\">cơ duỗi ngón cái dài</button>, <button class=\"lk\" data-the=\"c26a\">cơ duỗi các ngón chân dài</button>, <button class=\"lk\" data-the=\"c38a\">cơ duỗi các ngón chân ngắn</button>. Đốt giữa, xa: thêm <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
    },
    {
     "q": "Thần kinh?",
@@ -1333,8 +1333,8 @@
     "v": "GẤP NGÓN"
    },
    {
-    "q": "Cơ nào gấp đốt ngón xa, đốt ngón giữa, đốt gần?",
-    "a": "Đốt ngón xa: <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button> (+ <button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>). Đốt ngón giữa: <button class=\"lk\" data-the=\"c40a\">cơ gấp các ngón chân ngắn</button>. Đốt ngón gần: <button class=\"lk\" data-the=\"c44a\">cơ gấp ngón cái ngắn</button>, <button class=\"lk\" data-the=\"c46a\">cơ gấp ngón út ngắn</button>, <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
+    "q": "Cơ nào gấp đốt xa, đốt giữa, đốt gần?",
+    "a": "Đốt xa: <button class=\"lk\" data-the=\"c37a\">cơ gấp ngón cái dài</button>, <button class=\"lk\" data-the=\"c36a\">cơ gấp các ngón chân dài</button> (+ <button class=\"lk\" data-the=\"c42a\">cơ vuông gan chân</button>). Đốt giữa: <button class=\"lk\" data-the=\"c40a\">cơ gấp các ngón chân ngắn</button>. Đốt gần: <button class=\"lk\" data-the=\"c44a\">cơ gấp ngón cái ngắn</button>, <button class=\"lk\" data-the=\"c46a\">cơ gấp ngón út ngắn</button>, <button class=\"lk\" data-the=\"c43a\">các cơ giun</button>"
    },
    {
     "q": "Thần kinh?",
@@ -1427,7 +1427,7 @@
    },
    {
     "q": "Các cơ?",
-    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình quả lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>"
+    "a": "<button class=\"lk\" data-the=\"c4a\">cơ hình lê</button>, <button class=\"lk\" data-the=\"c5a\">cơ sinh đôi trên</button>, <button class=\"lk\" data-the=\"c7a\">cơ bịt trong</button>, <button class=\"lk\" data-the=\"c6a\">cơ sinh đôi dưới</button>, <button class=\"lk\" data-the=\"c9a\">cơ vuông đùi</button>, <button class=\"lk\" data-the=\"c8a\">cơ bịt ngoài</button>"
    },
    {
     "q": "Thần kinh?",
@@ -1495,7 +1495,7 @@
     "a": "<b>Khó gấp gối</b>"
    },
    {
-    "v": "HỐ KHOEO: chỗ chuyển tiếp"
+    "v": "TRÁM KHOEO: chỗ chuyển tiếp"
    },
    {
     "q": "Việc chính?",

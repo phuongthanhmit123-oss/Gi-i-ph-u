@@ -53,7 +53,7 @@
   "ten": "Sáu cơ xoay ngoài đùi",
   "loai": "hoi",
   "q": "Các cơ đang sáng nằm ngang sau khớp hông. Kể đủ sáu cơ từ trên xuống và nói cơ nào khác thần kinh.",
-  "a": "<p>Từ trên xuống: <b>hình quả lê, sinh đôi trên, bịt trong, sinh đôi dưới, vuông đùi</b>; nằm sâu phía trước là <b>bịt ngoài</b>.</p><p>Cơ bịt ngoài do <b>thần kinh bịt</b>. Năm cơ còn lại do nhánh của đám rối cùng.</p>",
+  "a": "<p>Từ trên xuống: <b>hình lê, sinh đôi trên, bịt trong, sinh đôi dưới, vuông đùi</b>; nằm sâu phía trước là <b>bịt ngoài</b>.</p><p>Cơ bịt ngoài do <b>thần kinh bịt</b>. Năm cơ còn lại do nhánh của đám rối cùng.</p>",
   "vs": "Sợi chạy ngang từ chậu ra mấu chuyển lớn, nên co lại thì kéo mấu chuyển ra sau và đùi xoay ra ngoài. Chúng còn ép chỏm vào ổ cối.",
   "ls": "Tuổi già ngã gãy cổ xương đùi, bàn chân đổ ra ngoài vì các cơ này kéo. (†)",
   "s": "Sách tr. 142, 456, 458",
@@ -62,7 +62,7 @@
   "coHoi": ["c22340", "c22334", "c22336", "c22324", "c22326", "c22338"],
   "moC": 0.95,
   "go": ["le", "sinh doi tren", "bit trong", "sinh doi duoi", "vuong dui", "bit ngoai"],
-  "lab": [["Cơ hình quả lê", "@c22340"], ["Cơ sinh đôi trên", "@c22334"], ["Cơ bịt trong", "@c22324", [-96, -58, 812]], ["Cơ sinh đôi dưới", "@c22336"], ["Cơ vuông đùi", "@c22338"], ["Cơ bịt ngoài", "@c22326"]]
+  "lab": [["Cơ hình lê", "@c22340"], ["Cơ sinh đôi trên", "@c22334"], ["Cơ bịt trong", "@c22324", [-96, -58, 812]], ["Cơ sinh đôi dưới", "@c22336"], ["Cơ vuông đùi", "@c22338"], ["Cơ bịt ngoài", "@c22326"]]
  },
  {
   "id": "cg-tudau",

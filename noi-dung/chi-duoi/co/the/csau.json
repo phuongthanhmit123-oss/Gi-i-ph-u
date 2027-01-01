@@ -27,9 +27,9 @@
   "ten": "Cơ bụng chân: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ bụng chân</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu ngoài: lồi cầu ngoài xương đùi. Đầu trong: mặt khoeo xương đùi, trên lồi cầu trong</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt sau xương gót, qua gân gót</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp cẳng chân, gấp gan chân, nâng gót khi đi.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu ngoài: lồi cầu ngoài xương đùi. Đầu trong: diện khoeo xương đùi, trên lồi cầu trong</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt sau xương gót, qua gân gót</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp cẳng chân, gấp gan chân, nâng gót khi đi.</p>",
   "go": ["dien khoeo", "loi cau ngoai", "loi cau trong", "mat sau xuong got"],
-  "mau": "nguyên ủy đầu ngoài: lồi cầu ngoài xương đùi. Đầu trong: mặt khoeo xương đùi, trên lồi cầu trong; bám tận mặt sau xương gót, qua gân gót",
+  "mau": "nguyên ủy đầu ngoài: lồi cầu ngoài xương đùi. Đầu trong: diện khoeo xương đùi, trên lồi cầu trong; bám tận mặt sau xương gót, qua gân gót",
   "rg": [["dui", "n_bcn", "n"], ["dui", "n_bct", "n"], ["ban", "b_got", "x"]],
   "coSau": ["c45957", "c45960", "c258847"],
   "moC": 0.3,
@@ -101,13 +101,13 @@
   "ten": "Cơ gan chân: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ gan chân</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu dưới đường trên lồi cầu ngoài và dây chằng khoeo chéo</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt sau xương gót, hợp với gân gót</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ hỗ trợ cơ bụng chân gấp gan chân và gấp cẳng chân.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>đầu dưới mào trên lồi cầu ngoài và dây chằng khoeo chéo</b></li><li><i class=\"bt\"></i>Bám tận: <b>mặt sau xương gót, hợp với gân gót</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ hỗ trợ cơ bụng chân gấp gan chân và gấp cẳng chân.</p>",
   "go": ["day chang khoeo cheo", "mao tren loi cau ngoai", "mat sau xuong got"],
-  "mau": "nguyên ủy đầu dưới đường trên lồi cầu ngoài và dây chằng khoeo chéo; bám tận mặt sau xương gót, hợp với gân gót",
+  "mau": "nguyên ủy đầu dưới mào trên lồi cầu ngoài và dây chằng khoeo chéo; bám tận mặt sau xương gót, hợp với gân gót",
   "rg": [["dui", "n_gan", "n"], ["ban", "b_got", "x"]],
   "coSau": ["c22560"],
   "moC": 0.3,
-  "lab": [["Mặt sau xương gót", "#", [-73.3, -11, 19.8], "x"], ["Đầu dưới đường trên lồi cầu ngoài", "#", [-98.5, -69.5, 470.1], "n"]],
+  "lab": [["Mặt sau xương gót", "#", [-73.3, -11, 19.8], "x"], ["Đầu dưới mào trên lồi cầu ngoài", "#", [-98.5, -69.5, 470.1], "n"]],
   "nhin": {"n": [-98.2, -69.8, 469.7, -158, 0, 16], "x": [-73.7, -13.4, 20.3, 162, 0, 21.1]}
  },
  {
@@ -148,7 +148,7 @@
   "nhin": {"n": [-111.1, -73.9, 422.5, -82, -18, 16], "x": [-73.7, -59.4, 339.8, 162, -18, 45.5]}
  },
  {
-  "vs": "Mỗi lần chạm đất vòm trong muốn sụp xuống. Cơ này bám vào xương thuyền và kéo vòm lên.",
+  "vs": "Mỗi lần chạm đất vòm trong muốn sụp xuống. Cơ này bám vào xương ghe và kéo vòm lên.",
   "ls": "Gân yếu ở người trung niên gây <b>bàn chân bẹt mắc phải</b>. (†)",
   "s": "Sách YHN 2022 tr. 151; Slide Cơ chi dưới tr. 40",
   "cam": [-76.6, -81, 190.8, 175, 0, 221.2],
@@ -166,7 +166,7 @@
   "hotSau": ["chay"]
  },
  {
-  "vs": "Mỗi lần chạm đất vòm trong muốn sụp xuống. Cơ này bám vào xương thuyền và kéo vòm lên.",
+  "vs": "Mỗi lần chạm đất vòm trong muốn sụp xuống. Cơ này bám vào xương ghe và kéo vòm lên.",
   "ls": "Gân yếu ở người trung niên gây <b>bàn chân bẹt mắc phải</b>. (†)",
   "s": "Sách YHN 2022 tr. 151; Slide Cơ chi dưới tr. 40",
   "cam": [-76.6, -81, 190.8, 175, 0, 221.2],
@@ -175,13 +175,13 @@
   "ten": "Cơ chày sau: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ chày sau</b> bám từ vùng cam tới vùng xanh. Kể tên nguyên ủy (cam) và bám tận (xanh).",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>màng gian cốt, mặt sau xương chày, mặt trong xương mác</b></li><li><i class=\"bt\"></i>Bám tận: <b>củ xương thuyền, ba xương chêm, nền xương đốt bàn II, III, IV</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp gan chân, nghiêng trong bàn chân.</p>",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>màng gian cốt, mặt sau xương chày, mặt trong xương mác</b></li><li><i class=\"bt\"></i>Bám tận: <b>củ xương ghe, ba xương chêm, nền xương đốt bàn II, III, IV</b></li></ul><p>Co lại thì hai vùng này gần nhau, nên cơ gấp gan chân, nghiêng trong bàn chân.</p>",
   "go": ["mang gian cot", "mat sau", "mat trong", "nen dot ban", "xuong ghe"],
-  "mau": "nguyên ủy màng gian cốt, mặt sau xương chày, mặt trong xương mác; bám tận củ xương thuyền, ba xương chêm, nền xương đốt bàn II, III, IV",
+  "mau": "nguyên ủy màng gian cốt, mặt sau xương chày, mặt trong xương mác; bám tận củ xương ghe, ba xương chêm, nền xương đốt bàn II, III, IV",
   "rg": [["chay", "n_cs", "n"], ["mac", "n_cs", "n"], ["ban", "b_cs@ghe", "x"], ["ban", "b_cs@chemt", "x"], ["ban", "b_cs@chemg", "x"], ["ban", "b_cs@chemn", "x"], ["ban", "b_cs@b2,b3,b4", "x"]],
   "coSau": ["c65018"],
   "moC": 0.3,
-  "lab": [["Mặt sau xương chày", "#", [-89.8, -67.8, 280.9], "n"], ["Mặt trong xương mác", "#", [-106, -52.7, 269.7], "n"], ["Củ xương thuyền", "#", [-55.5, -92, 41.5], "x"], ["Xương chêm trong", "#", [-70, -101, 27.6], "x"], ["Xương chêm giữa", "#", [-82, -103.9, 34.9], "x"], ["Xương chêm ngoài", "#", [-86, -102.5, 28], "x"], ["Nền các xương đốt bàn chân II, III và IV", "#", [-95.9, -115.8, 23.8], "x"]],
+  "lab": [["Mặt sau xương chày", "#", [-89.8, -67.8, 280.9], "n"], ["Mặt trong xương mác", "#", [-106, -52.7, 269.7], "n"], ["Củ xương ghe", "#", [-55.5, -92, 41.5], "x"], ["Xương chêm trong", "#", [-70, -101, 27.6], "x"], ["Xương chêm giữa", "#", [-82, -103.9, 34.9], "x"], ["Xương chêm ngoài", "#", [-86, -102.5, 28], "x"], ["Nền các xương đốt bàn chân II, III và IV", "#", [-95.9, -115.8, 23.8], "x"]],
   "nhin": {"n": [-94.6, -61.6, 272.4, -162, 0, 81.4], "x": [-80.8, -102.6, 33.1, 122, -58, 39]}
  },
  {

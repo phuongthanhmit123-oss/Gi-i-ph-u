@@ -209,7 +209,7 @@
   "loai": "hoi",
   "q": "Khe màu đỏ giữa hai mảnh chứa cơ nào?",
   "a": "<p><b>Hố chân bướm</b></p><p>Giữa mảnh trong và mảnh ngoài, mở ra sau. <b>Cơ chân bướm trong</b> bám trong hố. (†)</p>",
-  "vs": "Cơ chân bướm trong nâng hàm, sợi chạy xuống tới mặt trong góc hàm nên phải xuất phát ở trên và phía trong.",
+  "vs": "Cơ chân bướm trong nâng hàm, sợi chạy xuống tới mặt trong góc xương hàm nên phải xuất phát ở trên và phía trong.",
   "ls": "(!!) Cơ chân bướm <b>trong</b> và <b>ngoài</b> đều bám vào <b>mảnh ngoài</b>: cơ trong bám mặt trong, cơ ngoài bám mặt ngoài. Riêng đầu trên của cơ ngoài bám vào <b>cánh lớn</b> xương bướm.",
   "s": "Sách YHN 2022 tr. 108, 160; LAB 3",
   "go": ["ho chan buom"],

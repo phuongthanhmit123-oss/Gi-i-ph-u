@@ -140,8 +140,8 @@
   "id": "tkd-xii",
   "ten": "Thần kinh hạ thiệt (XII)",
   "q": "Dây vòng ra trước trên sừng lớn xương móng rồi vào lưỡi. Tên dây, ra lỗ nào, cho cơ nào?",
-  "a": "<ul><li><b>Thần kinh hạ thiệt (XII)</b>, ra ở <b>ống thần kinh hạ thiệt</b></li><li>Đi xuống giữa động mạch cảnh trong và tĩnh mạch cảnh trong, tới ngang góc hàm thì vòng ra trước</li><li>Bắt chéo ngoài động mạch cảnh trong, cảnh ngoài và quai động mạch lưỡi</li><li>Vận động <b>các cơ nội tại và ngoại lai của lưỡi</b>, <b>trừ cơ khẩu cái lưỡi</b></li><li>Cho sợi <b>C1</b> đi nhờ: rễ trên quai cổ, nhánh cơ giáp móng, cơ cằm móng</li></ul>",
-  "vs": "Lưỡi cử động theo mọi hướng để nói và đảo thức ăn, toàn là vận động tinh nên có hẳn một dây riêng. Dây phải vòng dưới góc hàm vì lưỡi bám ở sàn miệng, phía dưới.",
+  "a": "<ul><li><b>Thần kinh hạ thiệt (XII)</b>, ra ở <b>ống thần kinh hạ thiệt</b></li><li>Đi xuống giữa động mạch cảnh trong và tĩnh mạch cảnh trong, tới ngang góc xương hàm thì vòng ra trước</li><li>Bắt chéo ngoài động mạch cảnh trong, cảnh ngoài và quai động mạch lưỡi</li><li>Vận động <b>các cơ nội tại và ngoại lai của lưỡi</b>, <b>trừ cơ khẩu cái lưỡi</b></li><li>Cho sợi <b>C1</b> đi nhờ: rễ trên quai cổ, nhánh cơ giáp móng, cơ cằm móng</li></ul>",
+  "vs": "Lưỡi cử động theo mọi hướng để nói và đảo thức ăn, toàn là vận động tinh nên có hẳn một dây riêng. Dây phải vòng dưới góc xương hàm vì lưỡi bám ở sàn miệng, phía dưới.",
   "ls": "Hỏng dây XII: thè lưỡi thì lưỡi <b>lệch về bên liệt</b>, lâu ngày teo nửa lưỡi. Vị giác và cảm giác lưỡi không mất.",
   "s": "Sách YHN 2022 tr. 437–439",
   "go": ["ha thiet", "noi tai"],
@@ -154,7 +154,7 @@
   "xuong": ["so"],
   "xuongMo": {"s_hamduoi": 0.3, "s_gmp": 0.6},
   "mauR": 1,
-  "mau": "Thần kinh hạ thiệt (XII) , ra ở ống thần kinh hạ thiệt Đi xuống giữa động mạch cảnh trong và tĩnh mạch cảnh trong, tới ngang góc hàm thì vòng ra trước Bắt chéo ngoài động mạch cảnh trong, cảnh ngoài và quai động mạch lưỡi Vận động các cơ nội tại và ngoại lai của lưỡi Cho sợi C1 đi nhờ: rễ trên quai "
+  "mau": "Thần kinh hạ thiệt (XII) , ra ở ống thần kinh hạ thiệt Đi xuống giữa động mạch cảnh trong và tĩnh mạch cảnh trong, tới ngang góc xương hàm thì vòng ra trước Bắt chéo ngoài động mạch cảnh trong, cảnh ngoài và quai động mạch lưỡi Vận động các cơ nội tại và ngoại lai của lưỡi Cho sợi C1 đi nhờ: rễ trên quai "
  },
  {
   "id": "tkd-lotmc",

@@ -38,10 +38,10 @@
  },
  {
   "id": "cg-khoeo",
-  "ten": "Hố khoeo",
+  "ten": "Trám khoeo",
   "loai": "hoi",
   "q": "Vùng hình trám ở sau gối có bốn bờ nào? Kể mạch và thần kinh trong đó từ nông tới sâu.",
-  "a": "<p><b>Hố khoeo.</b></p><ul><li>Trên ngoài: <b>cơ nhị đầu đùi</b></li><li>Trên trong: <b>cơ bán gân và bán màng</b></li><li>Dưới ngoài, dưới trong: hai đầu <b>cơ bụng chân</b></li><li>Ở phần trên hố, từ nông và ngoài tới sâu và trong: <b>thần kinh chày, tĩnh mạch khoeo, động mạch khoeo</b></li><li>Dọc bờ ngoài hố, sát bờ trong gân cơ nhị đầu: <b>thần kinh mác chung</b></li></ul>",
+  "a": "<p><b>Trám khoeo.</b></p><ul><li>Trên ngoài: <b>cơ nhị đầu đùi</b></li><li>Trên trong: <b>cơ bán gân và bán màng</b></li><li>Dưới ngoài, dưới trong: hai đầu <b>cơ bụng chân</b></li><li>Ở phần trên hố, từ nông và ngoài tới sâu và trong: <b>thần kinh chày, tĩnh mạch khoeo, động mạch khoeo</b></li><li>Dọc bờ ngoài hố, sát bờ trong gân cơ nhị đầu: <b>thần kinh mác chung</b></li></ul>",
   "vs": "Gối gấp ra sau, nên mặt sau khớp là chỗ mạch chùng lại thay vì bị căng đứt. Các gân tách ra hai bên tạo khoang mỡ mềm che cho chúng.",
   "ls": "<b>Bắt mạch khoeo</b> khó vì động mạch nằm sâu nhất: để gối gấp nhẹ rồi ấn sâu. Sưng ở đây có thể là phình động mạch hoặc nang Baker. (†)",
   "s": "Sách tr. 295–296, 460, 462; slide Cơ chi dưới 44–45",
@@ -53,6 +53,6 @@
   "ctx": ["a_kheo"],
   "go": ["nhi dau", "ban gan", "ban mang", "bung chan"],
   "lab": [["Cơ nhị đầu đùi", "@c45888", [-108, -50, 500]], ["Cơ bán gân", "@c22358", [-62, -35, 500]], ["Cơ bán màng", "@c22448", [-55, -48, 460]], ["Đầu trong cơ bụng chân", "@c45957"], ["Đầu ngoài cơ bụng chân", "@c45960"], ["Cơ khoeo", "@c22591"], ["TK chày", "chay", 0.12], ["TK mác chung", "mc", 0.4], ["ĐM khoeo", "a_kheo", 0.3]],
-  "tenKhac": "trám khoeo (LAB 4)"
+  "tenKhac": "hố khoeo (sách YHN)"
  }
 ]

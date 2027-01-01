@@ -1,7 +1,7 @@
 {
  "ten": "Cơ",
  "tieu_de": "Cơ chi dưới",
- "mt": "50 cơ: động tác, thần kinh, nguyên ủy, bám tận; tam giác đùi, ống cơ khép, hố khoeo",
+ "mt": "50 cơ: động tác, thần kinh, nguyên ủy, bám tận; tam giác đùi, ống cơ khép, trám khoeo",
  "sd": "c",
  "nhom": {
   "mong": "Vùng mông",
@@ -12,7 +12,7 @@
   "cngoai": "Cẳng chân ngoài",
   "csau": "Cẳng chân sau",
   "ban": "Bàn chân",
-  "vung": "Tam giác đùi, ống cơ khép, hố khoeo",
+  "vung": "Tam giác đùi, ống cơ khép, trám khoeo",
   "gom": "Gom lại, ngoại lệ"
  }
 }

@@ -23,7 +23,7 @@
   "id": "tkd-v1",
   "ten": "Thần kinh mắt (V1)",
   "q": "Nhánh nhỏ nhất của dây V, đi vào ổ mắt. Ba nhánh chính là gì, cảm giác cho đâu?",
-  "a": "<ul><li><b>Thần kinh mắt (V1)</b>, đi trong thành ngoài xoang hang, qua <b>khe ổ mắt trên</b></li><li><b>Thần kinh lệ</b>: da và kết mạc phần ngoài mí trên</li><li><b>Thần kinh trán</b>: chia thần kinh <b>trên ổ mắt</b> và <b>trên ròng rọc</b>, cho mí trên, trán và da đầu ra sau tới tận đường khớp lambda</li><li><b>Thần kinh mũi mi</b>: nhãn cầu, phần trước ổ mũi, sống mũi</li></ul>",
+  "a": "<ul><li><b>Thần kinh mắt (V1)</b>, đi trong thành ngoài xoang hang, qua <b>khe ổ mắt trên</b></li><li><b>Thần kinh lệ</b>: da và kết mạc phần ngoài mí trên</li><li><b>Thần kinh trán</b>: chia thần kinh <b>trên ổ mắt</b> và <b>trên ròng rọc</b>, cho mí trên, trán và da đầu ra sau tới tận khớp lambda</li><li><b>Thần kinh mũi mi</b>: nhãn cầu, phần trước ổ mũi, sống mũi</li></ul>",
   "vs": "Mắt cần được báo động tức thì khi có bụi chạm vào. Nhánh này lo cảm giác cho giác mạc và vùng da quanh nó, để kịp nhắm mắt.",
   "ls": "<b>Phản xạ giác mạc</b>: chạm bông vào giác mạc, V1 báo vào, VII làm nhắm mắt. Zona ở trán lan tới chóp mũi thì phải lo cho mắt, vì chóp mũi và nhãn cầu cùng thuộc thần kinh mũi mi. (†)",
   "s": "Sách YHN 2022 tr. 406–409",
@@ -36,7 +36,7 @@
   "xuong": ["so"],
   "xuongMo": {"s_dinhp": 0.05, "s_dinht": 0.05, "s_tran": 0.12, "s_tdp": 0.12, "s_gmp": 0.12, "s_htp": 0.45, "s_buom": 0.45, "s_sang": 0.6},
   "mauR": 1,
-  "mau": "Thần kinh mắt (V1) , đi trong thành ngoài xoang hang, qua khe ổ mắt trên Thần kinh lệ : da và kết mạc phần ngoài mí trên Thần kinh trán : chia thần kinh trên ổ mắt và trên ròng rọc , cho trán và da đầu tới gần đường khớp lambda Thần kinh mũi mi : nhãn cầu, phần trước ổ mũi, sống mũi"
+  "mau": "Thần kinh mắt (V1) , đi trong thành ngoài xoang hang, qua khe ổ mắt trên Thần kinh lệ : da và kết mạc phần ngoài mí trên Thần kinh trán : chia thần kinh trên ổ mắt và trên ròng rọc , cho trán và da đầu tới gần khớp lambda Thần kinh mũi mi : nhãn cầu, phần trước ổ mũi, sống mũi"
  },
  {
   "id": "tkd-v2",
@@ -79,7 +79,7 @@
   "id": "tkd-v3",
   "ten": "Thần kinh hàm dưới (V3)",
   "q": "Nhánh lớn nhất của dây V, chui qua lỗ bầu dục. Thân trước và thân sau cho những nhánh nào?",
-  "a": "<ul><li><b>Thần kinh hàm dưới (V3)</b>, hỗn hợp, qua <b>lỗ bầu dục</b> xuống hố dưới thái dương</li><li>Từ thân chính: nhánh màng não (quay lại sọ qua lỗ gai), nhánh <b>cơ chân bướm trong</b></li><li>Thân trước nhỏ, chủ yếu <b>vận động</b>: cơ cắn, cơ thái dương, cơ chân bướm ngoài. Một nhánh cảm giác là <b>thần kinh má</b></li><li>Thân sau lớn, chủ yếu <b>cảm giác</b>: <b>tai thái dương, lưỡi, huyệt răng dưới</b></li></ul>",
+  "a": "<ul><li><b>Thần kinh hàm dưới (V3)</b>, hỗn hợp, qua <b>lỗ bầu dục</b> xuống hố dưới thái dương</li><li>Từ thân chính: nhánh màng não (quay lại sọ qua lỗ gai), nhánh <b>cơ chân bướm trong</b></li><li>Thân trước nhỏ, chủ yếu <b>vận động</b>: cơ cắn, cơ thái dương hàm, cơ chân bướm ngoài. Một nhánh cảm giác là <b>thần kinh má</b></li><li>Thân sau lớn, chủ yếu <b>cảm giác</b>: <b>tai thái dương, lưỡi, huyệt răng dưới</b></li></ul>",
   "vs": "Nhai cần cơ khỏe, đồng thời cần biết đồ ăn nằm ở đâu để không cắn vào lưỡi. Một dây vừa sai cơ nhai vừa thu cảm giác từ răng, lưỡi và má thì điều chỉnh lực cắn rất nhanh.",
   "ls": "Hỏng V3: tê hàm dưới, và khi há miệng hàm <b>lệch về bên liệt</b> vì cơ chân bướm ngoài bên lành đẩy sang. (†)",
   "s": "Sách YHN 2022 tr. 411–415",
@@ -92,28 +92,28 @@
   "xuong": ["so"],
   "xuongMo": {"s_gmp": 0.18, "s_hamduoi": 0.35, "s_htp": 0.5, "s_tdp": 0.4, "s_buom": 0.6},
   "mauR": 1,
-  "mau": "Thần kinh hàm dưới (V3) , hỗn hợp, qua lỗ bầu dục xuống hố dưới thái dương Từ thân chính: nhánh màng não (quay lại sọ qua lỗ gai), nhánh cơ chân bướm trong Thân trước nhỏ, chủ yếu vận động : cơ cắn, cơ thái dương, cơ chân bướm ngoài. Một nhánh cảm giác là thần kinh má Thân sau lớn, chủ yếu cảm giác "
+  "mau": "Thần kinh hàm dưới (V3) , hỗn hợp, qua lỗ bầu dục xuống hố dưới thái dương Từ thân chính: nhánh màng não (quay lại sọ qua lỗ gai), nhánh cơ chân bướm trong Thân trước nhỏ, chủ yếu vận động : cơ cắn, cơ thái dương hàm, cơ chân bướm ngoài. Một nhánh cảm giác là thần kinh má Thân sau lớn, chủ yếu cảm giác "
  },
  {
   "id": "tkd-conhai",
   "ten": "V3 vận động những cơ nào",
   "q": "V3 là nhánh duy nhất của dây V có sợi vận động. Kể các cơ nó nuôi.",
-  "a": "<ul><li>Bốn cơ nhai: <b>cơ cắn, cơ thái dương, cơ chân bướm trong, cơ chân bướm ngoài</b></li><li><b>Cơ hàm móng</b> và <b>bụng trước cơ hai bụng</b> (qua thần kinh cơ hàm móng)</li><li><b>Cơ căng màng nhĩ</b> và <b>cơ căng màn khẩu cái</b></li></ul>",
+  "a": "<ul><li>Bốn cơ nhai: <b>cơ cắn, cơ thái dương hàm, cơ chân bướm trong, cơ chân bướm ngoài</b></li><li><b>Cơ hàm móng</b> và <b>bụng trước cơ hai bụng</b> (qua thần kinh cơ hàm móng)</li><li><b>Cơ căng màng nhĩ</b> và <b>cơ căng màn khẩu cái</b></li></ul>",
   "vs": "Các cơ này cùng phục vụ một bữa ăn: ngậm, nghiền, nâng sàn miệng. Cơ căng màn khẩu cái giữ màn hầu, còn cơ căng màng nhĩ giảm rung màng nhĩ để tiếng nhai của chính mình không quá to. (†)",
-  "ls": "Đặt tay lên thái dương và góc hàm rồi bảo người bệnh cắn chặt: sờ thấy cơ rắn hai bên là V3 vận động còn tốt. (†)",
+  "ls": "Đặt tay lên thái dương và góc xương hàm rồi bảo người bệnh cắn chặt: sờ thấy cơ rắn hai bên là V3 vận động còn tốt. (†)",
   "s": "Sách YHN 2022 tr. 403, 412–414",
   "go": ["can", "thai duong", "chan buom", "ham mong", "hai bung"],
   "hot": ["k_v3", "k_v3_t", "k_v3_s", "k_v3_hr", "k_v3_hm", "k_v3_hm2"],
   "co": ["h_td", "h_can_n", "h_can_s", "h_cbn_t", "h_cbn_d", "h_cbt", "h_ham", "h_hb_tr"],
   "moC": 0.22,
   "cam": [-32, -124, 1490, -70, 4, 56],
-  "lab": [["TK cơ hàm móng", "#", [-22.8, -130.1, 1457.0], ""], ["Cơ thái dương", "@h_td"], ["Cơ cắn", "@h_can_n"]],
+  "lab": [["TK cơ hàm móng", "#", [-22.8, -130.1, 1457.0], ""], ["Cơ thái dương hàm", "@h_td"], ["Cơ cắn", "@h_can_n"]],
   "loai": "hoi",
   "ctx": [],
   "xuong": ["so"],
   "xuongMo": {"s_gmp": 0.18, "s_hamduoi": 0.35, "s_htp": 0.5, "s_tdp": 0.4, "s_buom": 0.6},
   "mauR": 1,
-  "mau": "Bốn cơ nhai: cơ cắn, cơ thái dương, cơ chân bướm trong, cơ chân bướm ngoài Cơ hàm móng và bụng trước cơ hai bụng (qua thần kinh cơ hàm móng) Cơ căng màng nhĩ và cơ căng màn khẩu cái"
+  "mau": "Bốn cơ nhai: cơ cắn, cơ thái dương hàm, cơ chân bướm trong, cơ chân bướm ngoài Cơ hàm móng và bụng trước cơ hai bụng (qua thần kinh cơ hàm móng) Cơ căng màng nhĩ và cơ căng màn khẩu cái"
  },
  {
   "id": "tkd-luoi",
@@ -157,9 +157,9 @@
   "id": "tkd-taitd",
   "ten": "Thần kinh tai thái dương",
   "q": "Nhánh của V3 vòng ra sau cổ lồi cầu rồi lên trước tai. Tên dây, cảm giác cho đâu, chở nhờ sợi gì?",
-  "a": "<ul><li><b>Thần kinh tai thái dương</b>, thường có hai rễ ôm <b>động mạch màng não giữa</b></li><li>Đi sau khớp thái dương hàm dưới, rồi lên trước tai, ngay sau mạch thái dương nông</li><li>Cảm giác: phần sau vùng thái dương, mặt trước loa tai, ống tai ngoài, màng nhĩ</li><li>Chở sợi đối giao cảm sau hạch từ <b>hạch tai</b> (gốc từ dây IX) tới <b>tuyến mang tai</b></li></ul>",
+  "a": "<ul><li><b>Thần kinh tai thái dương</b>, thường có hai rễ ôm <b>động mạch màng não giữa</b></li><li>Đi sau khớp thái dương hàm, rồi lên trước tai, ngay sau mạch thái dương nông</li><li>Cảm giác: phần sau vùng thái dương, mặt trước loa tai, ống tai ngoài, màng nhĩ</li><li>Chở sợi đối giao cảm sau hạch từ <b>hạch tai</b> (gốc từ dây IX) tới <b>tuyến mang tai</b></li></ul>",
   "vs": "Tuyến mang tai nằm ngay trước tai, trên đường dây này đi qua, nên sợi tiết nước bọt của dây IX chỉ việc đi nhờ.",
-  "ls": "Đau khớp thái dương hàm dưới hay lan lên tai vì cùng dây. Sau mổ tuyến mang tai, sợi tiết nước bọt mọc nhầm vào tuyến mồ hôi làm <b>má đổ mồ hôi khi ăn</b>, gọi là hội chứng Frey. (†)",
+  "ls": "Đau khớp thái dương hàm hay lan lên tai vì cùng dây. Sau mổ tuyến mang tai, sợi tiết nước bọt mọc nhầm vào tuyến mồ hôi làm <b>má đổ mồ hôi khi ăn</b>, gọi là hội chứng Frey. (†)",
   "s": "Sách YHN 2022 tr. 413, 415",
   "go": ["tai thai duong", "hach tai", "mang tai"],
   "hot": ["k_v3_tt"],
@@ -170,7 +170,7 @@
   "xuong": ["so"],
   "xuongMo": {"s_gmp": 0.18, "s_hamduoi": 0.35, "s_htp": 0.5, "s_tdp": 0.4, "s_buom": 0.6},
   "mauR": 1,
-  "mau": "Thần kinh tai thái dương , thường có hai rễ ôm động mạch màng não giữa Đi sau khớp thái dương hàm dưới, lên trước tai cùng mạch thái dương nông Cảm giác: phần sau vùng thái dương, mặt trước loa tai, ống tai ngoài, màng nhĩ Chở sợi đối giao cảm sau hạch từ hạch tai (gốc từ dây IX) tới tuyến mang tai"
+  "mau": "Thần kinh tai thái dương , thường có hai rễ ôm động mạch màng não giữa Đi sau khớp thái dương hàm, lên trước tai cùng mạch thái dương nông Cảm giác: phần sau vùng thái dương, mặt trước loa tai, ống tai ngoài, màng nhĩ Chở sợi đối giao cảm sau hạch từ hạch tai (gốc từ dây IX) tới tuyến mang tai"
  },
  {
   "id": "tkd-ma",
@@ -197,12 +197,12 @@
  {
   "id": "tkd-damat",
   "ten": "Da mặt thuộc nhánh nào của dây V",
-  "q": "Chỉ vùng da của V1, V2, V3 trên mặt. Vùng góc hàm thuộc dây nào?",
-  "a": "<table><tr><th>Nhánh</th><th>Vùng da</th></tr><tr><td><b>V1</b> (xanh)</td><td>trán, da đầu phía trước, mí trên, sống mũi</td></tr><tr><td><b>V2</b> (lục)</td><td>mí dưới, cánh mũi, má phía trước, gò má, môi trên, <b>phần trước</b> thái dương</td></tr><tr><td><b>V3</b> (cam)</td><td><b>phần sau</b> thái dương, trước tai, má, môi dưới, cằm</td></tr><tr><td><b>Tai lớn (C2, C3)</b> (hồng)</td><td>vùng <b>góc hàm</b>, tuyến mang tai</td></tr></table>",
-  "vs": "Ba vùng xếp thành ba tầng theo ba khối xương của mặt: trán, hàm trên, hàm dưới. Góc hàm mọc xuống phía cổ nên da ở đó do dây cổ nuôi.",
-  "ls": "Người <b>giả vờ</b> tê mặt thường khai tê cả góc hàm. Tổn thương dây V thật thì góc hàm vẫn còn cảm giác. (†)",
+  "q": "Chỉ vùng da của V1, V2, V3 trên mặt. Vùng góc xương hàm thuộc dây nào?",
+  "a": "<table><tr><th>Nhánh</th><th>Vùng da</th></tr><tr><td><b>V1</b> (xanh)</td><td>trán, da đầu phía trước, mí trên, sống mũi</td></tr><tr><td><b>V2</b> (lục)</td><td>mí dưới, cánh mũi, má phía trước, gò má, môi trên, <b>phần trước</b> thái dương</td></tr><tr><td><b>V3</b> (cam)</td><td><b>phần sau</b> thái dương, trước tai, má, môi dưới, cằm</td></tr><tr><td><b>Tai lớn (C2, C3)</b> (hồng)</td><td>vùng <b>góc xương hàm</b>, tuyến mang tai</td></tr></table>",
+  "vs": "Ba vùng xếp thành ba tầng theo ba khối xương của mặt: trán, hàm trên, hàm dưới. Góc xương hàm mọc xuống phía cổ nên da ở đó do dây cổ nuôi.",
+  "ls": "Người <b>giả vờ</b> tê mặt thường khai tê cả góc xương hàm. Tổn thương dây V thật thì góc xương hàm vẫn còn cảm giác. (†)",
   "s": "Sách YHN 2022 tr. 406–416, 442",
-  "go": ["tran", "moi tren", "cam", "goc ham"],
+  "go": ["tran", "moi tren", "cam", "goc xuong ham"],
   "hot": ["k_v1", "k_v1_a", "k_v1_b", "k_v1_c", "k_v1_d", "k_v2", "k_v2_1", "k_v2_2", "k_v2_3", "k_v2_4", "k_v3_tt", "k_v3_c0", "k_v3_c1", "k_v3_c2", "k_v3_c3", "k_v3_ma", "k_v3_ma2", "k_c_tl", "k_c_tl1", "k_c_tl2", "k_c_tl0"],
   "cam": [-30, -130, 1505, -55, 4, 66],
   "mauDay": {"k_v1": "#5ec8ff", "k_v1_a": "#5ec8ff", "k_v1_b": "#5ec8ff", "k_v1_c": "#5ec8ff", "k_v1_d": "#5ec8ff", "k_v2": "#7ee081", "k_v2_1": "#7ee081", "k_v2_2": "#7ee081", "k_v2_3": "#7ee081", "k_v2_4": "#7ee081", "k_v3_ma": "#ff9f43", "k_v3_ma2": "#ff9f43", "k_v3_c0": "#ff9f43", "k_v3_c1": "#ff9f43", "k_v3_c2": "#ff9f43", "k_v3_c3": "#ff9f43", "k_v3_tt": "#ff9f43", "k_c_tl": "#ff9bd2", "k_c_tl1": "#ff9bd2", "k_c_tl2": "#ff9bd2", "k_c_tl0": "#ff9bd2"},
@@ -211,6 +211,6 @@
   "ctx": [],
   "xuong": ["so"],
   "mauR": 1,
-  "mau": "Nhánh Vùng da V1 (xanh) trán, da đầu phía trước, mí trên, sống mũi V2 (lục) mí dưới, cánh mũi, má phía trước, gò má, môi trên V3 (cam) thái dương, trước tai, má, môi dưới, cằm Tai lớn (C2, C3) (hồng) vùng góc hàm , tuyến mang tai"
+  "mau": "Nhánh Vùng da V1 (xanh) trán, da đầu phía trước, mí trên, sống mũi V2 (lục) mí dưới, cánh mũi, má phía trước, gò má, môi trên V3 (cam) thái dương, trước tai, má, môi dưới, cằm Tai lớn (C2, C3) (hồng) vùng góc xương hàm , tuyến mang tai"
  }
 ]

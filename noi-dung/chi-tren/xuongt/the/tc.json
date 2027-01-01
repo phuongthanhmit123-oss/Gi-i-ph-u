@@ -17,20 +17,20 @@
  },
  {
   "id": "tx71",
-  "ten": "Đầu gần xương cánh tay",
+  "ten": "Đầu trên xương cánh tay",
   "loai": "hoi",
   "q": "Phần xương màu đỏ tên là gì? Vì sao xương cần phần này?",
-  "a": "<p><b>Đầu gần xương cánh tay</b></p><p>Gồm <b>chỏm, cổ giải phẫu, củ lớn, củ bé</b>. Nối với thân xương tại <b>cổ phẫu thuật</b>.</p>",
+  "a": "<p><b>Đầu trên xương cánh tay</b></p><p>Gồm <b>chỏm, cổ giải phẫu, củ lớn, củ bé</b>. Nối với thân xương tại <b>cổ phẫu thuật</b>.</p>",
   "vs": "Một chỏm để khớp, hai củ để cơ đai xoay kéo. Củ tách khỏi chỏm mới có tay đòn để xoay.",
   "ls": "Người già ngã chống tay hay gãy ở đây. (†)",
   "s": "Sách YHN 2022 tr. 47; sách của trường Y khác tr. 72; LAB 1",
-  "go": ["dau gan"],
-  "mau": "Đầu gần xương cánh tay",
+  "go": ["dau tren"],
+  "mau": "Đầu trên xương cánh tay",
   "cam": [-173.9, -87.6, 1330.3, -17.5, 4.8, 40],
   "xuong": ["ctay"],
   "rg": [["ctay", "dtren", "d"]],
-  "tenKhac": "đầu trên (LAB 1)",
-  "lab": [["Đầu gần xương cánh tay", "#", [-173.95, -87.61, 1330.26]]]
+  "tenKhac": "đầu gần xương cánh tay (sách YHN)",
+  "lab": [["Đầu trên xương cánh tay", "#", [-173.95, -87.61, 1330.26]]]
  },
  {
   "id": "tx72",
@@ -98,20 +98,20 @@
  },
  {
   "id": "tx76",
-  "ten": "Đầu xa xương cánh tay",
+  "ten": "Đầu dưới xương cánh tay",
   "loai": "hoi",
   "q": "Phần xương màu đỏ tên là gì? Vì sao xương cần phần này?",
-  "a": "<p><b>Đầu xa xương cánh tay</b></p><p><b>Dẹt, bè ngang sang hai bên</b>. Phần khớp có <b>chỏm con, ròng rọc</b>. Phần không khớp có <b>hai mỏm trên lồi cầu</b>. Phía trên có <b>ba hố</b>.</p>",
+  "a": "<p><b>Đầu dưới xương cánh tay</b></p><p><b>Dẹt, bè ngang sang hai bên</b>. Phần khớp có <b>chỏm con, ròng rọc</b>. Phần không khớp có <b>hai mỏm trên lồi cầu</b>. Phía trên có <b>ba hố</b>.</p>",
   "vs": "Phải khớp với hai xương làm hai việc khác nhau, nên có hai mặt khớp: ròng rọc cho bản lề, chỏm con cho chỗ vừa gập vừa xoay.",
   "ls": "Dẹt và mỏng ở ngang ba hố nên trẻ em hay gãy trên lồi cầu, dễ tổn thương động mạch cánh tay hoặc thần kinh giữa.",
   "s": "Sách YHN 2022 tr. 49; sách của trường Y khác tr. 72–73; LAB 1",
-  "go": ["dau xa"],
-  "mau": "Đầu xa xương cánh tay",
+  "go": ["dau duoi"],
+  "mau": "Đầu dưới xương cánh tay",
   "cam": [-195.8, -67.4, 1073, -6.7, -3, 42],
   "xuong": ["ctay"],
   "rg": [["ctay", "dduoi", "d"]],
-  "tenKhac": "đầu dưới (LAB 1)",
-  "lab": [["Đầu xa xương cánh tay", "#", [-195.78, -67.38, 1072.97]]]
+  "tenKhac": "đầu xa xương cánh tay (sách YHN)",
+  "lab": [["Đầu dưới xương cánh tay", "#", [-195.78, -67.38, 1072.97]]]
  },
  {
   "id": "tx78",

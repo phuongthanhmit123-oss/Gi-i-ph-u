@@ -13,7 +13,8 @@ Trang web học giải phẫu có mô hình 3D, tiếng Việt. Nội dung là c
 Lời nhắn commit viết ngắn, nêu phần nào đổi và nguồn. Ví dụ: `Cơ mông lớn: sửa động tác theo sách YHN 2022 tr. 142`.
 
 ## Quy tắc nội dung
-- Nguồn chuẩn: **Giải phẫu người, ĐH Y Hà Nội 2022**. Thuật ngữ và đáp án theo sách này. Mỗi thẻ ghi trang sách ở `s`. `kiem_tra.py` in dòng `NHẮC` khi gặp tên khác sách, theo bảng `cong-cu/thuat_ngu.py`: hãy sửa, trừ khi câu đó cố ý nêu tên khác. Không có sách trong tay thì nói với người dùng, đừng bịa số trang.
+- **Thuật ngữ** theo thứ tự ưu tiên: Mẫu 2B (LAB 1 đến LAB 5) > Giải phẫu người, ĐH Y Hà Nội 2022 (YHN) > Trịnh Văn Minh > sách tiếng Việt khác > Netter > Gray (dịch sang tiếng Việt). Mẫu 2B có tên thì dùng tên đó và ghi tên sách YHN ở `tenKhac`, ví dụ `"ten": "Diện nguyệt", "tenKhac": "mặt nguyệt (sách YHN)"`. Mẫu 2B không có thì theo nguồn kế tiếp.
+- **Nội dung, đáp án**: nguồn chuẩn là **Giải phẫu người, ĐH Y Hà Nội 2022**. Mỗi thẻ ghi trang sách ở `s`. `kiem_tra.py` in dòng `NHẮC` khi gặp tên khác chuẩn, theo bảng `cong-cu/thuat_ngu.py`: hãy sửa, trừ khi câu đó cố ý nêu tên khác. Không có sách trong tay thì nói với người dùng, đừng bịa số trang.
 - Ý suy luận hoặc ngoài sách phải kèm dấu `(†)`.
 - Slide khác sách: đáp án theo sách, nêu cả hai trong `cb`.
 - Giải thích đi từ chức năng: cấu trúc cần làm gì, từ đó suy ra hình dạng và vị trí, rồi nếu mất nó thì sao. Đó là trường `vs`. Trường `ls` là lâm sàng và mẹo. Thẻ nào cũng phải có cả hai.

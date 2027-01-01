@@ -111,7 +111,7 @@
    },
    {
     "q": "Ba cơ đó bám tận ở đâu?",
-    "a": "<button class=\"lk\" data-the=\"cd26a\">Thái dương</button>: mỏm vẹt. <button class=\"lk\" data-the=\"cd27a\">Cắn</button>: mặt ngoài góc hàm. <button class=\"lk\" data-the=\"cd29a\">Chân bướm trong</button>: mặt trong góc hàm."
+    "a": "<button class=\"lk\" data-the=\"cd26a\">Thái dương</button>: mỏm vẹt. <button class=\"lk\" data-the=\"cd27a\">Cắn</button>: mặt ngoài góc xương hàm. <button class=\"lk\" data-the=\"cd29a\">Chân bướm trong</button>: mặt trong góc xương hàm."
    },
    {
     "q": "Cứng hàm là cơ nào co cứng?",
@@ -141,10 +141,10 @@
    },
    {
     "q": "Phần cơ nào làm việc đó?",
-    "a": "<b>Sợi sau</b> cơ thái dương và <b>phần sâu</b> cơ cắn."
+    "a": "<b>Sợi sau</b> cơ thái dương hàm và <b>phần sâu</b> cơ cắn."
    },
    {
-    "q": "Teo cơ thái dương nhìn thấy ở đâu?",
+    "q": "Teo cơ thái dương hàm nhìn thấy ở đâu?",
     "a": "<b>Hõm thái dương</b> lõm xuống (†)."
    },
    {

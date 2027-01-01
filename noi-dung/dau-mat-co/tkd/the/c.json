@@ -43,8 +43,8 @@
   "id": "tkd-tailon",
   "ten": "Thần kinh tai lớn",
   "q": "Dây bắt chéo mặt nông cơ ức đòn chũm đi lên phía tai. Tên dây, rễ nào, da vùng nào?",
-  "a": "<ul><li><b>Thần kinh tai lớn</b>, rễ <b>C2, C3</b></li><li>Đi cùng <b>tĩnh mạch cảnh ngoài</b> trên mặt nông cơ ức đòn chũm</li><li>Nhánh trước: da trên <b>tuyến mang tai</b> và góc hàm</li><li>Nhánh sau: da trên <b>mỏm chũm</b> và loa tai</li></ul>",
-  "vs": "Góc hàm và dái tai nằm ở ranh giới giữa mặt và cổ. Dây V không xuống tới đây nên một dây cổ phải leo lên bù vào.",
+  "a": "<ul><li><b>Thần kinh tai lớn</b>, rễ <b>C2, C3</b></li><li>Đi cùng <b>tĩnh mạch cảnh ngoài</b> trên mặt nông cơ ức đòn chũm</li><li>Nhánh trước: da trên <b>tuyến mang tai</b> và góc xương hàm</li><li>Nhánh sau: da trên <b>mỏm chũm</b> và loa tai</li></ul>",
+  "vs": "Góc xương hàm và dái tai nằm ở ranh giới giữa mặt và cổ. Dây V không xuống tới đây nên một dây cổ phải leo lên bù vào.",
   "ls": "Mổ tuyến mang tai hay cắt dây này làm <b>tê dái tai</b>. Bác sĩ cũng hay lấy nó làm dây ghép cho dây VII. (†)",
   "s": "Sách YHN 2022 tr. 442",
   "go": ["tai lon", "mang tai"],
@@ -57,7 +57,7 @@
   "lab": [["Thần kinh tai lớn", "#", [-50.8, -88.7, 1464.0], ""], ["Nhánh trước", "#", [-53.3, -101.9, 1491.2], ""], ["Nhánh sau", "#", [-52.6, -73.6, 1501.2], ""]],
   "loai": "hoi",
   "mauR": 1,
-  "mau": "Thần kinh tai lớn , rễ C2, C3 Đi cùng tĩnh mạch cảnh ngoài trên mặt nông cơ ức đòn chũm Nhánh trước: da trên tuyến mang tai và góc hàm Nhánh sau: da trên mỏm chũm và loa tai"
+  "mau": "Thần kinh tai lớn , rễ C2, C3 Đi cùng tĩnh mạch cảnh ngoài trên mặt nông cơ ức đòn chũm Nhánh trước: da trên tuyến mang tai và góc xương hàm Nhánh sau: da trên mỏm chũm và loa tai"
  },
  {
   "id": "tkd-ngangco",

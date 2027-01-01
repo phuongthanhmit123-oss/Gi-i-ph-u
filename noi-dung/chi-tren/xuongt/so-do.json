@@ -34,7 +34,7 @@
    },
    {
     "q": "Kể bốn mốc mặt dưới từ ngoài vào trong và thứ bám.",
-    "a": "<button class=\"lk\" data-the=\"tx9\">Đường thang</button> và <button class=\"lk\" data-the=\"tx10\">củ nón</button>: dây chằng quạ đòn. <button class=\"lk\" data-the=\"tx11\">rãnh cơ dưới đòn</button>: cơ dưới đòn. <button class=\"lk\" data-the=\"tx12\">ấn dây chằng sườn đòn</button>: dây chằng sườn đòn, buộc xuống xương sườn I."
+    "a": "<button class=\"lk\" data-the=\"tx9\">Đường thang</button> và <button class=\"lk\" data-the=\"tx10\">củ nón</button>: dây chằng quạ đòn. <button class=\"lk\" data-the=\"tx11\">rãnh dưới đòn</button>: cơ dưới đòn. <button class=\"lk\" data-the=\"tx12\">ấn dây chằng sườn đòn</button>: dây chằng sườn đòn, buộc xuống xương sườn I."
    },
    {
     "q": "Gãy ở trong củ nón thì mảnh ngoài đi đâu?",
@@ -280,7 +280,7 @@
    },
    {
     "q": "Ngã chống tay hay gãy ở đâu?",
-    "a": "<b>Đầu xa xương quay</b> (†)"
+    "a": "<b>Đầu dưới xương quay</b> (†)"
    },
    {
     "v": "5. Xoay quanh nhau ở cổ tay"
@@ -306,7 +306,7 @@
    },
    {
     "q": "Màng bám vào đâu?",
-    "a": "<button class=\"lk\" data-the=\"tx128\">Bờ gian cốt xương quay</button>, <button class=\"lk\" data-the=\"tx159\">bờ gian cốt xương trụ</button>."
+    "a": "<button class=\"lk\" data-the=\"tx128\">Mào gian cốt xương quay</button>, <button class=\"lk\" data-the=\"tx159\">mào gian cốt xương trụ</button>."
    },
    {
     "q": "Nếu hai xương dính liền thì mất gì?",
@@ -337,7 +337,7 @@
    },
    {
     "q": "Kể hai hàng từ phía ngón cái.",
-    "a": "<button class=\"lk\" data-the=\"tx184\">Hàng gần xương cổ tay</button>: thuyền, nguyệt, tháp, đậu. <button class=\"lk\" data-the=\"tx185\">hàng xa xương cổ tay</button>: thang, thê, cả, móc."
+    "a": "<button class=\"lk\" data-the=\"tx184\">Hàng trên xương cổ tay</button>: thuyền, nguyệt, tháp, đậu. <button class=\"lk\" data-the=\"tx185\">hàng dưới xương cổ tay</button>: thang, thê, cả, móc."
    },
    {
     "q": "Xương nào hay gãy khi ngã chống tay?",
@@ -397,7 +397,7 @@
    },
    {
     "q": "Kể các đốt và tổng số.",
-    "a": "<button class=\"lk\" data-the=\"tx196\">Xương đốt ngón gần</button>, <button class=\"lk\" data-the=\"tx197\">xương đốt ngón giữa</button>, <button class=\"lk\" data-the=\"tx198\">xương đốt ngón xa</button>. Ngón cái không có đốt ngón giữa. Tổng <b>14</b>."
+    "a": "<button class=\"lk\" data-the=\"tx196\">Đốt gần</button>, <button class=\"lk\" data-the=\"tx197\">đốt giữa</button>, <button class=\"lk\" data-the=\"tx198\">đốt xa</button>. Ngón cái không có đốt giữa. Tổng <b>14</b>."
    },
    {
     "q": "Khớp giữa các đốt chỉ gấp duỗi nhờ đâu?",
@@ -538,7 +538,7 @@
    },
    {
     "q": "Chỗ nào hay gãy?",
-    "a": "<button class=\"lk\" data-the=\"tx127\">Đầu xa xương quay</button> (†)"
+    "a": "<button class=\"lk\" data-the=\"tx127\">Đầu dưới xương quay</button> (†)"
    },
    {
     "v": "3. Qua khuỷu"
@@ -602,7 +602,7 @@
    }
   ],
   "meo": [
-   "Một cú ngã chống tay có thể gây tổn thương ở sáu chỗ trên cùng một đường: gãy xương thuyền, gãy đầu xa xương quay, gãy trên lồi cầu, gãy cổ phẫu thuật, trật khớp vai, gãy xương đòn."
+   "Một cú ngã chống tay có thể gây tổn thương ở sáu chỗ trên cùng một đường: gãy xương thuyền, gãy đầu dưới xương quay, gãy trên lồi cầu, gãy cổ phẫu thuật, trật khớp vai, gãy xương đòn."
   ]
  }
 ]

@@ -33,7 +33,7 @@
     "a": "<button class=\"lk\" data-the=\"xs-vanh\">Vành</button> (trán, đỉnh), <button class=\"lk\" data-the=\"xs-doc\">dọc</button> (hai đỉnh), <button class=\"lk\" data-the=\"xs-lambda\">lambda</button> (chẩm, đỉnh)."
    },
    {
-    "q": "Đường khớp trai nối gì với gì?",
+    "q": "Khớp trai nối gì với gì?",
     "a": "<button class=\"lk\" data-the=\"xs-trai\">Bờ dưới xương đỉnh</button> với phần trai <b>thái dương</b>."
    },
    {
@@ -184,7 +184,7 @@
  },
  {
   "id": "xs3",
-  "t": "Xương hàm dưới và khớp thái dương hàm dưới",
+  "t": "Xương hàm dưới và khớp thái dương hàm",
   "s": "Hàm phải vừa há như bản lề vừa trượt ra trước",
   "cot": [
    "Việc cần làm",
@@ -198,7 +198,7 @@
    },
    {
     "q": "Hai phía mặt khớp là gì?",
-    "a": "<button class=\"lk\" data-the=\"xs-tmj\">Củ khớp, hố hàm dưới</button> với <b>chỏm hàm dưới</b>."
+    "a": "<button class=\"lk\" data-the=\"xs-tmj\">Củ khớp, hố hàm dưới</button> với <b>chỏm lồi cầu</b>."
    },
    {
     "q": "Vì sao cần đĩa khớp?",
@@ -242,11 +242,11 @@
     "v": "4. Cho cơ nhai bám"
    },
    {
-    "q": "Cơ thái dương và cơ cắn bám đâu?",
-    "a": "Thái dương: <button class=\"lk\" data-the=\"xs-vet\">mỏm vẹt</button>. Cắn: mặt ngoài <button class=\"lk\" data-the=\"xs-goc\">góc hàm</button>."
+    "q": "Cơ thái dương hàm và cơ cắn bám đâu?",
+    "a": "Thái dương: <button class=\"lk\" data-the=\"xs-vet\">mỏm vẹt</button>. Cắn: mặt ngoài <button class=\"lk\" data-the=\"xs-goc\">góc xương hàm</button>."
    },
    {
-    "q": "Cơ bám mặt trong góc hàm?",
+    "q": "Cơ bám mặt trong góc xương hàm?",
     "a": "<b>Chân bướm trong</b>."
    },
    {
@@ -270,7 +270,7 @@
    }
   ],
   "meo": [
-   "Trật khớp thái dương hàm dưới: ấn xuống dưới trước, rồi đẩy ra sau (†)."
+   "Trật khớp thái dương hàm: ấn xuống dưới trước, rồi đẩy ra sau (†)."
   ]
  },
  {
@@ -425,7 +425,7 @@
    },
    {
     "q": "Dấu hiệu nhận ra đốt cổ?",
-    "a": "<button class=\"lk\" data-the=\"xs-codien\">Lỗ ngang</button>, cho động mạch đốt sống, <b>trừ C7</b>."
+    "a": "<button class=\"lk\" data-the=\"xs-codien\">Lỗ mỏm ngang</button>, cho động mạch đốt sống, <b>trừ C7</b>."
    },
    {
     "q": "Củ động mạch cảnh ở đâu?",
@@ -448,7 +448,7 @@
    },
    {
     "q": "Đốt thắt lưng nhận ra bằng gì?",
-    "a": "<b>Không có</b> lỗ ngang, <b>không có</b> mặt khớp sườn."
+    "a": "<b>Không có</b> lỗ mỏm ngang, <b>không có</b> mặt khớp sườn."
    }
   ],
   "meo": [
@@ -471,7 +471,7 @@
    },
    {
     "q": "Mặt nào khớp với xương chậu?",
-    "a": "<button class=\"lk\" data-the=\"xs-nhicung\">Mặt loa tai</button>. Phía sau là lồi củ cho dây chằng."
+    "a": "<button class=\"lk\" data-the=\"xs-nhicung\">Diện nhĩ</button>. Phía sau là lồi củ cho dây chằng."
    },
    {
     "q": "Chỗ nhô ra trước là gì?",

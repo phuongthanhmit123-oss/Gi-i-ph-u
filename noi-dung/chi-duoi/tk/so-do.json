@@ -93,7 +93,7 @@
  {
   "id": "n2",
   "t": "Đám rối cùng: các dây vùng mông",
-  "s": "Cơ hình quả lê là cột mốc: trên cơ một dây, dưới cơ các dây còn lại",
+  "s": "Cơ hình lê là cột mốc: trên cơ một dây, dưới cơ các dây còn lại",
   "cot": [
    "Chức năng cần gì",
    "Vì sao phải như vậy",
@@ -110,7 +110,7 @@
    },
    {
     "q": "Thân đó tên gì? Đám rối cùng gồm những rễ nào, nằm trước cơ nào?",
-    "a": "<b>Thân thắt lưng - cùng</b> (một phần TL4, toàn bộ TL5) + Cg1-3 + một phần Cg4. <button class=\"lk\" data-the=\"drc\">đám rối cùng</button> nằm <b>trước cơ hình quả lê</b>"
+    "a": "<b>Thân thắt lưng - cùng</b> (một phần TL4, toàn bộ TL5) + Cg1-3 + một phần Cg4. <button class=\"lk\" data-the=\"drc\">đám rối cùng</button> nằm <b>trước cơ hình lê</b>"
    },
    {
     "q": "Hai thứ nào trong chậu hông hay ép đám rối?",
@@ -120,7 +120,7 @@
     "v": "2. Giữ chậu khi đứng một chân"
    },
    {
-    "q": "Dây tới mông nhỡ, mông bé phải ra ở phía nào của cơ hình quả lê?",
+    "q": "Dây tới mông nhỡ, mông bé phải ra ở phía nào của cơ hình lê?",
     "a": "Ra ở <b>trên</b>, vì hai cơ này ở cao"
    },
    {
@@ -140,7 +140,7 @@
    },
    {
     "q": "Dây nào, rễ nào?",
-    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (TL5, Cg1-2), dưới cơ hình quả lê"
+    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (TL5, Cg1-2), dưới cơ hình lê"
    },
    {
     "q": "Hỏng thì khó làm gì?",
@@ -155,18 +155,18 @@
    },
    {
     "q": "Dây nào, rễ nào, nằm phía nào của TK ngồi?",
-    "a": "<button class=\"lk\" data-the=\"bds\">TK bì đùi sau</button> (Cg1-3), ở mông nằm <b>sau và trong</b> TK ngồi, xuống tới giữa bắp chân"
+    "a": "<button class=\"lk\" data-the=\"bds\">TK đùi bì sau</button> (Cg1-3), ở mông nằm <b>sau và trong</b> TK ngồi, xuống tới giữa bắp chân"
    },
    {
     "q": "Tê từ mông tới giữa bắp chân mà cơ vẫn khỏe thì nghĩ dây nào?",
-    "a": "<b>TK bì đùi sau</b> (†)"
+    "a": "<b>TK đùi bì sau</b> (†)"
    },
    {
     "v": "5. Giữ nước tiểu, phân và cảm giác đáy chậu"
    },
    {
     "q": "Dây này ra khỏi chậu hông rồi quay lại bằng cách nào?",
-    "a": "Ra dưới cơ hình quả lê, <b>vòng quanh gai ngồi</b>, vào lại qua lỗ ngồi bé"
+    "a": "Ra dưới cơ hình lê, <b>vòng quanh gai ngồi</b>, vào lại qua lỗ ngồi bé"
    },
    {
     "q": "Dây nào, rễ nào, cho gì?",
@@ -178,7 +178,7 @@
    }
   ],
   "meo": [
-   "Trên cơ hình quả lê: bó mông trên. Dưới: mông dưới, bì đùi sau, thẹn, ngồi. Cg2-3-4 giữ sàn chậu."
+   "Trên cơ hình lê: bó mông trên. Dưới: mông dưới, đùi bì sau, thẹn, ngồi. Cg2-3-4 giữ sàn chậu."
   ]
  },
  {
@@ -216,7 +216,7 @@
    },
    {
     "q": "Ra ở đâu, trước cơ nào, sau những cơ nào?",
-    "a": "Dưới cơ hình quả lê, <b>trước cơ mông lớn</b>, sau bịt trong, hai sinh đôi, vuông đùi"
+    "a": "Dưới cơ hình lê, <b>trước cơ mông lớn</b>, sau bịt trong, hai sinh đôi, vuông đùi"
    },
    {
     "q": "Tiêm mông ở đâu an toàn, ở đâu nguy hiểm?",
@@ -246,7 +246,7 @@
    },
    {
     "q": "Hai nhánh tận? Có thể chia sớm không?",
-    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button> và <button class=\"lk\" data-the=\"mc\">TK mác chung</button>. Chia sớm: mác chung <b>xuyên cơ hình quả lê 10-12%</b>, đi trên cơ 0,5%"
+    "a": "<button class=\"lk\" data-the=\"chay-mach\">TK chày</button> và <button class=\"lk\" data-the=\"mc\">TK mác chung</button>. Chia sớm: mác chung <b>xuyên cơ hình lê 10-12%</b>, đi trên cơ 0,5%"
    },
    {
     "q": "Đứt cả hai thì đứng thử thế nào?",
@@ -451,7 +451,7 @@
    },
    {
     "q": "Hay bị ở đâu?",
-    "a": "<b>Hố khoeo</b> hoặc phần trên cẳng chân sau (†)"
+    "a": "<b>Trám khoeo</b> hoặc phần trên cẳng chân sau (†)"
    },
    {
     "v": "KHÔNG KIỄNG GÓT, tê gan chân"

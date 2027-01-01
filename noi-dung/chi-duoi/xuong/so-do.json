@@ -19,7 +19,7 @@
    },
    {
     "q": "Lực đi qua những cấu trúc nào trên xương chậu, theo thứ tự?",
-    "a": "Mặt loa tai, lồi củ chậu → <button class=\"lk\" data-the=\"x21\">đường cung</button> → thân xương cánh chậu → vòm <button class=\"lk\" data-the=\"x10\">mặt nguyệt</button>"
+    "a": "Diện nhĩ, lồi củ chậu → <button class=\"lk\" data-the=\"x21\">đường cung</button> → thân xương cánh chậu → vòm <button class=\"lk\" data-the=\"x10\">diện nguyệt</button>"
    },
    {
     "q": "Ép mạnh từ phía bên thì vỡ chỗ nào?",
@@ -34,7 +34,7 @@
    },
    {
     "q": "Kể các phần của ổ cối và việc của từng phần. Vách trong của ổ cối là gì?",
-    "a": "<b>Ổ CỐI</b>, <button class=\"lk\" data-the=\"x16\">bờ ổ cối</button>, <button class=\"lk\" data-the=\"x10\">mặt nguyệt</button> (chịu lực), <b>HỐ Ổ CỐI</b> (chứa mỡ), <button class=\"lk\" data-the=\"x17\">khuyết ổ cối</button> (mạch vào). <button class=\"lk\" data-the=\"x22\">diện vuông</button>: vách trong mỏng"
+    "a": "<b>Ổ CỐI</b>, <button class=\"lk\" data-the=\"x16\">viền ổ cối</button>, <button class=\"lk\" data-the=\"x10\">diện nguyệt</button> (chịu lực), <b>HỐ Ổ CỐI</b> (chứa mỡ), <button class=\"lk\" data-the=\"x17\">khuyết ổ cối</button> (mạch vào). <button class=\"lk\" data-the=\"x22\">diện vuông</button>: vách trong mỏng"
    },
    {
     "q": "Gối đập vào bảng đồng hồ xe hơi thì khớp hông bị gì?",
@@ -64,7 +64,7 @@
    },
    {
     "q": "Kể các mốc neo từ mào chậu ra tới củ mu. Cơ nào nằm trong hố chậu?",
-    "a": "<button class=\"lk\" data-the=\"x14\">mào chậu</button> (3 đường), <button class=\"lk\" data-the=\"x28\">gai chậu trước trên</button>, <button class=\"lk\" data-the=\"x29\">gai chậu trước dưới</button>, <button class=\"lk\" data-the=\"x30\">lồi chậu mu</button>, <b>LƯỢC XƯƠNG MU</b>, <button class=\"lk\" data-the=\"x31\">củ mu</button>. <button class=\"lk\" data-the=\"x13\">hố chậu</button>: cơ chậu"
+    "a": "<button class=\"lk\" data-the=\"x14\">mào chậu</button> (3 đường), <button class=\"lk\" data-the=\"x28\">gai chậu trước trên</button>, <button class=\"lk\" data-the=\"x29\">gai chậu trước dưới</button>, <button class=\"lk\" data-the=\"x30\">gò chậu mu</button>, <b>MÀO LƯỢC</b>, <button class=\"lk\" data-the=\"x31\">củ mu</button>. <button class=\"lk\" data-the=\"x13\">hố chậu</button>: cơ chậu"
    },
    {
     "q": "Không có các mỏm này thì mất gì?",
@@ -79,7 +79,7 @@
    },
    {
     "q": "Kể các cửa và thứ đi qua mỗi cửa.",
-    "a": "<button class=\"lk\" data-the=\"x34\">khuyết ngồi lớn</button> (TK ngồi, cơ hình quả lê), <button class=\"lk\" data-the=\"x35\">gai ngồi</button> (chốt), <button class=\"lk\" data-the=\"x36\">khuyết ngồi bé</button> (cơ bịt trong). <b>LỖ BỊT</b>, <button class=\"lk\" data-the=\"x23\">rãnh bịt</button> (TK bịt)"
+    "a": "<button class=\"lk\" data-the=\"x34\">khuyết ngồi lớn</button> (TK ngồi, cơ hình lê), <button class=\"lk\" data-the=\"x35\">gai ngồi</button> (chốt), <button class=\"lk\" data-the=\"x36\">khuyết ngồi bé</button> (cơ bịt trong). <b>LỖ BỊT</b>, <button class=\"lk\" data-the=\"x23\">rãnh bịt</button> (TK bịt)"
    },
    {
     "q": "Chèn thần kinh bịt trong rãnh bịt thì yếu nhóm cơ nào?",
@@ -102,7 +102,7 @@
    }
   ],
   "meo": [
-   "Thân chịu lực, ngành khép kín, cánh cho cơ bám. <b>LƯỢC XƯƠNG MU</b> ở bờ sau, <b>MÀO BỊT</b> ở bờ trước."
+   "Thân chịu lực, ngành khép kín, cánh cho cơ bám. <b>MÀO LƯỢC</b> ở bờ sau, <b>MÀO BỊT</b> ở bờ trước."
   ]
  },
  {
@@ -140,7 +140,7 @@
    },
    {
     "q": "Eo chậu trên gồm những gì, và ba kích thước chính là bao nhiêu?",
-    "a": "Ụ nhô + đường tận cùng (<button class=\"lk\" data-the=\"x21\">đường cung</button>, <b>LƯỢC XƯƠNG MU</b>, mào mu). Trước sau <b>11 cm</b>, ngang <b>13 cm</b>, chéo <b>12 cm</b>"
+    "a": "Ụ nhô + đường tận cùng (<button class=\"lk\" data-the=\"x21\">đường cung</button>, <b>MÀO LƯỢC</b>, mào mu). Trước sau <b>11 cm</b>, ngang <b>13 cm</b>, chéo <b>12 cm</b>"
    },
    {
     "q": "Eo trên hẹp thì hậu quả là gì?",
@@ -216,7 +216,7 @@
    },
    {
     "q": "Đầu trên có hai cấu trúc nào làm việc này?",
-    "a": "<button class=\"lk\" data-the=\"x105\">chỏm xương đùi</button> (2/3 khối cầu). <button class=\"lk\" data-the=\"x123\">hõm chỏm đùi</button>: dây chằng chỏm đùi"
+    "a": "<button class=\"lk\" data-the=\"x105\">chỏm xương đùi</button> (2/3 khối cầu). <button class=\"lk\" data-the=\"x123\">hố chỏm xương đùi</button>: dây chằng chỏm đùi"
    },
    {
     "q": "Chỏm mất mạch nuôi thì sao?",
@@ -276,7 +276,7 @@
    },
    {
     "q": "Gờ đó tên gì? Đi lên và đi xuống nó nối với gì?",
-    "a": "<button class=\"lk\" data-the=\"x121\">đường ráp</button>: <button class=\"lk\" data-the=\"x128\">mép trong</button>, <button class=\"lk\" data-the=\"x129\">mép ngoài</button>. Lên: <button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>, <button class=\"lk\" data-the=\"x130\">đường lược</button>. Xuống: <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
+    "a": "<button class=\"lk\" data-the=\"x121\">đường ráp</button>: <button class=\"lk\" data-the=\"x128\">mép trong</button>, <button class=\"lk\" data-the=\"x129\">mép ngoài</button>. Lên: <button class=\"lk\" data-the=\"x116\">lồi củ cơ mông</button>, <button class=\"lk\" data-the=\"x130\">đường lược</button>. Xuống: <button class=\"lk\" data-the=\"x120\">diện khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
    },
    {
     "q": "Gãy 1/3 dưới xương đùi nguy hiểm ở điểm nào?",
@@ -291,7 +291,7 @@
    },
    {
     "q": "Kể tên các phần đó và dây chằng bám vào.",
-    "a": "<button class=\"lk\" data-the=\"x109\">lồi cầu trong</button>, <button class=\"lk\" data-the=\"x110\">lồi cầu ngoài</button>, hai <b>mỏm trên lồi cầu</b> (dây chằng bên). <button class=\"lk\" data-the=\"x119\">mặt bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> (dây chằng bắt chéo)"
+    "a": "<button class=\"lk\" data-the=\"x109\">lồi cầu trong</button>, <button class=\"lk\" data-the=\"x110\">lồi cầu ngoài</button>, hai <b>mỏm trên lồi cầu</b> (dây chằng bên). <button class=\"lk\" data-the=\"x119\">diện bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> (dây chằng bắt chéo)"
    },
    {
     "q": "Rãnh trước bị nông thì sao?",
@@ -337,7 +337,7 @@
    },
    {
     "q": "Mặt sau bánh chè lắp vào đâu?",
-    "a": "Có <b>sống dọc</b>, lắp vào <button class=\"lk\" data-the=\"x119\">mặt bánh chè</button> của xương đùi"
+    "a": "Có <b>sống dọc</b>, lắp vào <button class=\"lk\" data-the=\"x119\">diện bánh chè</button> của xương đùi"
    },
    {
     "q": "Rãnh nông thì bánh chè dễ bị gì?",
@@ -412,7 +412,7 @@
     "a": "<b>Rộng, gần phẳng</b>, giữa có gờ chặn"
    },
    {
-    "q": "Kể các cấu trúc ở đầu gần xương chày làm việc này.",
+    "q": "Kể các cấu trúc ở đầu trên xương chày làm việc này.",
     "a": "<button class=\"lk\" data-the=\"x182\">lồi cầu trong xương chày</button>, <button class=\"lk\" data-the=\"x183\">lồi cầu ngoài xương chày</button>; hai <button class=\"lk\" data-the=\"x192\">mặt khớp trên</button>; <button class=\"lk\" data-the=\"x194\">củ gian lồi cầu</button>"
    },
    {
@@ -423,7 +423,7 @@
     "v": "2. Neo các đường kéo của gối"
    },
    {
-    "q": "Mỗi đường kéo nằm ở phía nào của đầu gần xương chày?",
+    "q": "Mỗi đường kéo nằm ở phía nào của đầu trên xương chày?",
     "a": "Trước: duỗi. Trước ngoài: giữ khi đứng. Giữa: dây chằng bắt chéo"
    },
    {
@@ -442,8 +442,8 @@
     "a": "<b>Lăng trụ tam giác</b>; hẹp nhất ở chỗ nối <b>1/3 giữa và 1/3 dưới</b>"
    },
    {
-    "q": "Mặt nào nằm ngay dưới da? Đầu xa xoay về đâu, bao nhiêu độ?",
-    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> (dưới da), <button class=\"lk\" data-the=\"x212\">bờ trong</button>, <button class=\"lk\" data-the=\"x203\">đường cơ dép</button>. Đầu xa xoay <b>ngoài 30°</b> (sách)"
+    "q": "Mặt nào nằm ngay dưới da? Đầu dưới xoay về đâu, bao nhiêu độ?",
+    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> (dưới da), <button class=\"lk\" data-the=\"x212\">bờ trong</button>, <button class=\"lk\" data-the=\"x203\">đường cơ dép</button>. Đầu dưới xoay <b>ngoài 30°</b> (sách)"
    },
    {
     "q": "Vì sao gãy xương chày dễ thành gãy hở?",
@@ -519,7 +519,7 @@
    },
    {
     "q": "Lực đi từ xương nào ra hai xương nào?",
-    "a": "<button class=\"lk\" data-the=\"x267\">xương sên</button> → <button class=\"lk\" data-the=\"x266\">xương gót</button> (sau) và <button class=\"lk\" data-the=\"x268\">xương thuyền</button> (trước)"
+    "a": "<button class=\"lk\" data-the=\"x267\">xương sên</button> → <button class=\"lk\" data-the=\"x266\">xương gót</button> (sau) và <button class=\"lk\" data-the=\"x268\">xương ghe</button> (trước)"
    },
    {
     "q": "Ngã cao tiếp đất bằng gót thì gãy xương nào?",
@@ -533,8 +533,8 @@
     "a": "<b>Cao</b>, nhiều mắt xích"
    },
    {
-    "q": "Kể các xương của vòm dọc trong. Cơ nào kéo lồi củ xương thuyền?",
-    "a": "Gót, sên, <button class=\"lk\" data-the=\"x268\">xương thuyền</button>, ba <button class=\"lk\" data-the=\"x269\">xương chêm</button>, xương đốt bàn <b>I-III</b> (†). <b>Cơ chày sau</b> kéo lồi củ thuyền"
+    "q": "Kể các xương của vòm dọc trong. Cơ nào kéo lồi củ xương ghe?",
+    "a": "Gót, sên, <button class=\"lk\" data-the=\"x268\">xương ghe</button>, ba <button class=\"lk\" data-the=\"x269\">xương chêm</button>, xương đốt bàn <b>I-III</b> (†). <b>Cơ chày sau</b> kéo lồi củ ghe"
    },
    {
     "q": "Vòm trong sập thì gọi là gì?",
@@ -587,7 +587,7 @@
    }
   ],
   "meo": [
-   "Dãy trong: sên, thuyền, chêm, I-II-III. Dãy ngoài: gót, hộp, IV-V. Xương ghe trong ghi chú chính là xương thuyền."
+   "Dãy trong: sên, ghe, chêm, I-II-III. Dãy ngoài: gót, hộp, IV-V. Xương ghe và xương thuyền (tên trong sách YHN) là cùng một xương."
   ]
  },
  {
@@ -606,7 +606,7 @@
     "a": "Dây chằng <b>cùng chậu gian cốt</b> (<button class=\"lk\" data-the=\"x46\">lồi củ chậu</button>)"
    },
    {
-    "v": "CỘT SỐNG → XƯƠNG CÙNG → MẶT LOA TAI"
+    "v": "CỘT SỐNG → XƯƠNG CÙNG → DIỆN NHĨ"
    },
    {
     "q": "Lực vào xương chậu ở phía nào? Mốc ngoài da là gì?",
@@ -621,7 +621,7 @@
     "a": "Trên: cơ chậu (<button class=\"lk\" data-the=\"x13\">hố chậu</button>). Ngoài: ba cơ mông (đường mông). Bờ: cơ bụng (<button class=\"lk\" data-the=\"x14\">mào chậu</button>)"
    },
    {
-    "v": "ĐƯỜNG CUNG → LỒI CHẬU MU, LƯỢC XƯƠNG MU"
+    "v": "ĐƯỜNG CUNG → GÒ CHẬU MU, MÀO LƯỢC"
    },
    {
     "q": "Gờ này còn là viền của cái gì? Phía trước có gì chống?",
@@ -636,7 +636,7 @@
     "a": "Xuống <button class=\"lk\" data-the=\"x37\">ụ ngồi</button>: cơ ụ ngồi - cẳng chân, khép lớn"
    },
    {
-    "v": "Ổ CỐI: vòm MẶT NGUYỆT"
+    "v": "Ổ CỐI: vòm DIỆN NGUYỆT"
    },
    {
     "q": "Kể các phần của ổ cối, các cửa phía sau và cửa phía trước.",
@@ -654,8 +654,8 @@
     "v": "CHỎM → CỔ XƯƠNG ĐÙI (135°)"
    },
    {
-    "q": "Hõm chỏm, đường gian mấu, mào gian mấu dành cho gì?",
-    "a": "<button class=\"lk\" data-the=\"x123\">hõm chỏm đùi</button>: mạch. <button class=\"lk\" data-the=\"x115\">đường gian mấu</button>: dây chằng chậu đùi. <button class=\"lk\" data-the=\"x114\">mào gian mấu</button>: cơ vuông đùi"
+    "q": "Hố chỏm, đường gian mấu, mào gian mấu dành cho gì?",
+    "a": "<button class=\"lk\" data-the=\"x123\">hố chỏm xương đùi</button>: mạch. <button class=\"lk\" data-the=\"x115\">đường gian mấu</button>: dây chằng chậu đùi. <button class=\"lk\" data-the=\"x114\">mào gian mấu</button>: cơ vuông đùi"
    },
    {
     "q": "Gãy cổ xương đùi có biến chứng gì?",
@@ -670,7 +670,7 @@
    },
    {
     "q": "Hai mép đường ráp đi xuống thành gì?",
-    "a": "Mép trong, mép ngoài → <button class=\"lk\" data-the=\"x120\">mặt khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
+    "a": "Mép trong, mép ngoài → <button class=\"lk\" data-the=\"x120\">diện khoeo</button>, <button class=\"lk\" data-the=\"x127\">củ cơ khép</button>"
    },
    {
     "q": "Gãy 1/3 dưới dọa cấu trúc nào?",
@@ -685,7 +685,7 @@
    },
    {
     "q": "Các mốc ở giữa khớp gối?",
-    "a": "<button class=\"lk\" data-the=\"x119\">mặt bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> ↔ <button class=\"lk\" data-the=\"x194\">củ gian lồi cầu</button>, diện gian lồi cầu trước, sau"
+    "a": "<button class=\"lk\" data-the=\"x119\">diện bánh chè</button>, <button class=\"lk\" data-the=\"x111\">hố gian lồi cầu</button> ↔ <button class=\"lk\" data-the=\"x194\">củ gian lồi cầu</button>, diện gian lồi cầu trước, sau"
    },
    {
     "q": "Đứt chéo trước cho dấu gì?",
@@ -699,8 +699,8 @@
     "v": "THÂN XƯƠNG CHÀY, xương mác giằng bên ngoài"
    },
    {
-    "q": "Mặt nào ngay dưới da? Cái gì ôm đầu xa xương mác?",
-    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> ngay dưới da. <button class=\"lk\" data-the=\"x200\">khuyết mác</button> ôm đầu xa xương mác"
+    "q": "Mặt nào ngay dưới da? Cái gì ôm đầu dưới xương mác?",
+    "a": "<button class=\"lk\" data-the=\"x188\">mặt trong</button> ngay dưới da. <button class=\"lk\" data-the=\"x200\">khuyết mác</button> ôm đầu dưới xương mác"
    },
    {
     "q": "Hai nguy cơ ở cẳng chân?",
@@ -730,7 +730,7 @@
    },
    {
     "q": "Hai dãy xương của bàn chân?",
-    "a": "Trong: thuyền, chêm, I-III. Ngoài: hộp, IV-V"
+    "a": "Trong: ghe, chêm, I-III. Ngoài: hộp, IV-V"
    },
    {
     "q": "Sập vòm thì gọi là gì?",

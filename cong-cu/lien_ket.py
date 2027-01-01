@@ -107,12 +107,36 @@ def gan(h,c,da):
             da.add(i);return f'<a class="kk" data-xem="{i}">{m[1]}</a>'
         ra.append(RE.sub(f,s))
     return ''.join(ra)
+# nguyên ủy, bám tận chép nguyên văn sách: gắn đúng những chỗ ghi trong lk_nguyen_van.json, không tự dò
+NV={k:v for k,v in json.load(open(pathlib.Path(__file__).with_name('lk_nguyen_van.json'),encoding='utf-8')).items() if k!='_'};CAX=re.compile(r'xương (?:đùi|chày|mác|đòn|vai|cánh tay|quay|trụ|hàm trên|hàm dưới|thái dương|chẩm|bướm|cùng)(?!\w)',re.I);DN=re.compile(r'<li><i class="(nu|bt)"></i>.*?</li>',re.S)
+def nguyen_van(h,c,da):
+    if c['id'] not in NV:return h,[]
+    T=NV[c['id']];giu=[];con={k:list(T[k]) for k in('nu','bt')}
+    def f(m):
+        h=m[0];k=m[1];vt=0;q=[]
+        for p,i in con[k]:
+            j=h.find(p,vt)
+            if j<0:q.append([p,i]);continue
+            assert i in THE,(c['id'],i);a=f'<a class="kk" data-xem="{i}">{p}</a>';h=h[:j]+a+h[j+len(p):];vt=j+len(a);da.add(i)
+        # tên cả xương còn lại thì nối tới thẻ của xương đó
+        P=re.split(r'(<a .*?</a>|<[^>]+>)',h)
+        def ca(m):
+            i=AL.get(m[0].lower())
+            if not i or i in da:return m[0]
+            da.add(i);return f'<a class="kk" data-xem="{i}">{m[0]}</a>'
+        h=''.join(x if x.startswith('<') else CAX.sub(ca,x) for x in P)
+        con[k]=q;giu.append(h);return f'<hr{len(giu)-1}>'
+    h=DN.sub(f,h)
+    if con['nu'] or con['bt']:sys.exit(f"lk_nguyen_van.json: {c['id']} không có chữ {con}")
+    return h,giu
 SO=0;KHONG=[]
 for i,c in THE.items():
     da=set()
     ten=f"<p><b>{c['ten']}</b></p>";a=c['a'];dau=''
     if a.startswith(ten):dau,a=ten,a[len(ten):]
-    c['a']=dau+gan(a,c,da);n=len(da)
+    a,giu=nguyen_van(a,c,da);a=gan(a,c,da)
+    for j,x in enumerate(giu):a=a.replace(f'<hr{j}>',x)
+    c['a']=dau+a;n=len(da)
     for f in('vs','ls','cb'):
         if c.get(f):c[f]=gan(c[f],c,da)
     SO+=len(da)
@@ -132,10 +156,12 @@ for i,c in THE.items():
         if 'class="nu"' in li:[them2(NU,x,g) for x in xem(li) if KH[x].startswith('xuong')]
         elif 'class="bt"' in li:[them2(BT,x,g) for x in xem(li) if KH[x].startswith('xuong')]
         elif re.search(r'<li>Thần kinh',li):[(them2(TK,x,g),them2(TKN,g,x)) for x in xem(li) if KH[x].startswith('tk')]
+CB={re.sub(r'b$','a',k) for k in NV}
 for d,B in((NU,LNU),(BT,LBT)):
     for g,x in B:
-        if g in d[x]:d[x].remove(g)
-for g,l,x in TNU:them2(NU if l=='n' else BT,x,g)
+        if g in d[x] and g not in CB:d[x].remove(g)
+for g,l,x in TNU:
+    if g not in CB:them2(NU if l=='n' else BT,x,g)
 for x in('tkt-dam','tkt-botrong','tkt-bosau','tkt-bongoai'):
     for g in TK.pop(x,[]):TKN[g].remove(x)
 them2(TK,'tkt-nguclung','ct5a');them2(TKN,'ct5a','tkt-nguclung')

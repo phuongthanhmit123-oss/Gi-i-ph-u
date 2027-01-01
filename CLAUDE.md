@@ -18,6 +18,7 @@ Lời nhắn commit viết ngắn, nêu phần nào đổi và nguồn. Ví dụ
 - Ý suy luận hoặc ngoài sách phải kèm dấu `(†)`.
 - Slide khác sách: đáp án theo sách, nêu cả hai trong `cb`.
 - Giải thích đi từ chức năng: cấu trúc cần làm gì, từ đó suy ra hình dạng và vị trí, rồi nếu mất nó thì sao. Đó là trường `vs`. Trường `ls` là lâm sàng và mẹo. Thẻ nào cũng phải có cả hai.
+- **Nguyên ủy, bám tận của cơ chép nguyên văn bảng cơ trong sách YHN** (cơ nào sách không có trong bảng thì chép slide), trong hai dòng `<li><i class="nu"></i>Nguyên ủy: …</li>` và `<li><i class="bt"></i>Bám tận: …</li>`. Giữ cả tên gọi cũ trong sách ở hai dòng này. Sách in khác slide hoặc in nhầm thì vẫn giữ nguyên văn, ghi chú ở `cb`. Liên kết trong hai dòng này lấy từ `cong-cu/lk_nguyen_van.json`, xem mục Liên kết.
 - Không đưa lên ảnh chụp, bản quét hay đoạn chép nguyên văn dài từ sách, slide, Netter. Viết lại bằng lời của mình.
 - Không đưa thông tin bệnh nhân.
 - **Không đổi `id` của thẻ và sơ đồ đã có**, vì tiến độ học của mọi người lưu theo id.
@@ -74,6 +75,7 @@ Phần hiển thị trên mô hình, đều không bắt buộc:
 | `nhin` | Thẻ chỗ bám của cơ: góc nhìn hai khung phóng to, `{"n": [6 số như cam], "x": [...]}` cho nguyên ủy và bám tận |
 | `dauCo` | Tô màu một đầu cơ khi chỗ bám là da hoặc cân, không phải xương. Chép từ thẻ có sẵn rồi chỉnh |
 | `mauDay` | Màu riêng cho từng dây thần kinh |
+| `dc` | Dây chằng, màng, sụn mà cơ bám vào: `[khoá, "n" hoặc "x", độ đậm]`, cam là nguyên ủy, xanh là bám tận, độ đậm từ 0 tới 1 (không bắt buộc). Khoá lấy trong `khop.json`, `tam.json`, tệp cơ, hoặc `mang` (màng bịt) |
 | `ben` | Thẻ hỏi xương bên trái hay phải: `["cách đặt xương", "mốc chỉ bên", "ngoài" hoặc "trong"]`. Trang tự lấy ngẫu nhiên bên và góc nhìn, hiện hai nút chọn và cách suy ra. `cam` nên đặt tâm ở giữa xương |
 | `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
 
@@ -84,6 +86,8 @@ Trang tự tìm các từ có trong `noi-dung/tu-kho.json` ở mọi thẻ và s
 
 ## Liên kết giữa các thẻ
 Khi dựng trang, `cong-cu/lien_ket.py` tự biến tên cấu trúc trong thẻ thành chữ bấm được và thêm khối "Liên kết". Đừng viết thẻ `<a>` hay trường `lq` trong `noi-dung/`. Liên kết nào trỏ sai thì thêm vào `cong-cu/lk_sua.json`.
+
+Riêng hai dòng nguyên ủy, bám tận chép nguyên văn: `cong-cu/lk_nguyen_van.json` ghi `"id thẻ": {"nu": [["chữ trong câu", "id thẻ đích"]], "bt": [...]}`, theo đúng thứ tự chữ xuất hiện. Chỉ nối chữ có thẻ xương hoặc có thẻ khác nói tới. Sửa câu thì sửa cả bảng này, không thì lệnh dựng báo lỗi.
 
 ## Sơ đồ tư duy
 Mỗi sơ đồ có `id`, `t` tên, `s` một câu tóm tắt, `cot` tên các cột, `o` các ô theo từng hàng từ trái sang phải, `meo` mẹo nhớ. Ô là `{"v": "tên nhánh hiện sẵn"}` hoặc `{"q": "câu hỏi", "a": "trả lời ngắn"}`. Số ô phải chia hết cho số cột. Cột thường dùng: Chức năng cần gì, Vì sao phải như vậy, Cấu trúc cần nhớ, Nếu không có hoặc bị hỏng. Nối tới thẻ 3D bằng `<button class="lk" data-the="id thẻ">chữ</button>`.
@@ -99,6 +103,8 @@ Trang có sẵn mô hình trong `web/mo-hinh/`, đều là bên phải cơ thể
 python3 cong-cu/doi_obj.py canh-tay.obj canh-tay --ten "Xương cánh tay" --loai xuong --nguon "BodyParts3D, © The Database Center for Life Science" --giay-phep "CC BY 4.0"
 ```
 Lệnh in ra tâm và nửa chiều cao để đặt `cam`. Mô hình thêm được tô sáng nguyên cả cấu trúc. Muốn hỏi một mốc nhỏ trên xương thì tách mốc đó thành một file riêng.
+
+Dây chằng, cân tự vẽ nằm trong `web/mo-hinh/khop.json`. Kiểu `{"k": "d", "t": bề dày, "rows": [các thớ]}` vẽ một phiến có vân sợi, mỗi thớ là dãy điểm từ nguyên ủy tới bám tận. Điểm đầu, điểm cuối lấy trên mặt xương, điểm giữa không được chìm vào xương.
 
 Chỉ dùng mô hình có giấy phép cho chia sẻ lại và ghi đủ nguồn. Nguồn gợi ý: BodyParts3D, Z-Anatomy. Không dùng mô hình lấy từ Complete Anatomy, Visible Body, Sketchfab bản thu phí hay phần mềm thương mại khác. Giữ mỗi file vừa phải, giảm lưới trước khi đổi.
 

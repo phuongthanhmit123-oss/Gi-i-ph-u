@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo nhin dauCo ben'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo nhin dauCo ben dc'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -40,6 +40,8 @@ class Doc(HTMLParser):
     def handle_decl(s, d): loi(f'{s.noi}: không dùng khai báo HTML')
 LK, VUNG = [], ['']
 def nhac_ten(v, noi):
+    if noi.endswith(', mau'): v = re.sub(r'nguyên ủy .*', '', v)
+    v = re.sub(r'<li><i class="(?:nu|bt)"></i>.*?</li>', '', v, flags=re.S)  # nguyên ủy, bám tận chép nguyên văn sách nên giữ tên trong sách
     for doan in re.split(r'<[^>]*>', v):
         # sách dùng "đốt bàn" cho chi trên (tr. 131-141), nên chữ này chỉ xét ở chi dưới
         che = doan if VUNG[0] == 'chi-duoi' else re.sub('(đ)ốt(?= bàn)', r'\1¤t', doan, flags=re.I)
@@ -107,6 +109,9 @@ def the(t, noi, M):
     for k, kho in dict(xuong='xuong', co='co', coHoi='co', coSau='co', hot='day', hotSau='day', ctx='day', da='da', khop='khop', tam='tam', them='them', themHoi='them', themSau='them').items():
         for x in t.get(k, []):
             if x not in M[kho]: loi(f'{noi}: {k} trỏ tới "{x}" không có trong mô hình')
+    for r in t.get('dc', []):
+        if not (isinstance(r, list) and len(r) in (2, 3) and r[1] in ('n', 'x', 'd') and (len(r) == 2 or so(r[2:]) and 0 < r[2] <= 1)): loi(f'{noi}: dc {r} phải là [khoá, "n", "x" hoặc "d", độ đậm nếu cần]')
+        elif r[0] != 'mang' and r[0] not in M['khop'] | M['tam'] | M['co']: loi(f'{noi}: dc trỏ tới "{r[0]}" không có trong mô hình')
     for r in t.get('rg', []):
         if len(r) != 3 or r[2] not in ('d', 'n', 'x') or r[1].split('@')[0] not in M['R'].get(r[0], ()): loi(f'{noi}: vùng tô {r} không có trong mô hình')
     for l in t.get('lab', []):

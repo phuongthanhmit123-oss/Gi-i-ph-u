@@ -26,14 +26,15 @@
   "vs": "Dây phải ra mặt sau đùi để tới các cơ gấp gối. Khe giữa ụ ngồi và mấu chuyển lớn là lối đi có xương che hai bên, có cơ mông lớn đệm phía sau. Không có lối này, dây sẽ bị đè mỗi lần ngồi. (†)",
   "ls": "Tiêm mông ở <b>vùng trên ngoài</b>, vào phần cơ mông nhỡ không bị cơ mông lớn che. Vùng <b>dưới trong</b> là vùng nguy hiểm. <br>Phân biệt: <b>khuyết ngồi lớn</b> là mốc trên xương chậu; <b>lỗ ngồi lớn</b> là khuyết đó sau khi được dây chằng cùng – gai và cùng – củ đóng lại, và là chỗ dây đi qua.",
   "s": "Sách tr. 459–460; slide 17, 18",
-  "cam": [-82, -45, 812, 180, 4, 72],
+  "cam": [-68, -45, 812, 180, 4, 72],
   "hot": ["ng_ch", "ng_mc"],
   "ctx": ["r_s1", "r_s2", "r_s3", "bds", "a_md"],
   "xuong": ["chau", "cung", "l5", "dui"],
   "co": ["c22340", "c22334", "c22324", "c22336", "c22338"],
   "coSau": ["c22328"],
   "mo": {"c22328": 0.16},
-  "lab": [["Cơ hình lê", "@c22340"], ["Cơ sinh đôi trên", "@c22334"], ["Cơ bịt trong", "@c22324", [-96, -58, 812]], ["Cơ sinh đôi dưới", "@c22336"], ["Cơ vuông đùi", "@c22338"], ["TK ngồi", "ng_mc", 0.42], ["TK đùi bì sau", "bds", 0.62], ["ĐM mông dưới", "a_md", 0.55], ["Ụ ngồi", "#", [-55, -43, 782]], ["Mấu chuyển lớn", "#", [-140, -72, 800]]]
+  "lab": [["Cơ hình lê", "@c22340"], ["Cơ sinh đôi trên", "@c22334"], ["Cơ bịt trong", "@c22324", [-96, -58, 812]], ["Cơ sinh đôi dưới", "@c22336"], ["Cơ vuông đùi", "@c22338"], ["TK ngồi", "ng_mc", 0.42], ["TK đùi bì sau", "bds", 0.62], ["ĐM mông dưới", "a_md", 0.55], ["Ụ ngồi", "#", [-55, -43, 782]], ["Mấu chuyển lớn", "#", [-140, -72, 800]], ["Dây chằng cùng – củ", "#", [-38.3, -33.2, 811.8]]],
+  "dc": [["e71", "m"], ["dc-cunggai", "m"]]
  },
  {
   "id": "ngoi-dui",

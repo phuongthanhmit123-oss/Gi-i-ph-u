@@ -488,13 +488,14 @@
   "a": "<p><b>Dây chằng cùng – củ</b></p><p>Đi từ <b>bờ bên xương cùng tới ụ ngồi</b>. Cơ mông lớn và cơ hình lê bám một phần.</p>",
   "vs": "Giữ đầu dưới xương cùng không bật ra sau khi trọng lượng đè lên đầu trên.",
   "ls": "Dây chằng này là mốc khi tiêm hoặc phẫu tích quanh thần kinh thẹn. Nó cùng dây chằng cùng gai tạo lỗ ngồi bé. (†)",
-  "s": "Sách YHN 2022 tr. 142; Netter H. 491",
+  "s": "Sách YHN 2022 tr. 142; Netter H. 491; hình Slide Cơ chi dưới tr. 4, 8",
   "go": ["day chang cung cu"],
   "mau": "Dây chằng cùng – củ",
-  "cam": [-40, -40, 825, 165, 0, 70],
+  "cam": [-45, -40, 828, 190, 0, 82],
   "xuong": ["chau", "cung"],
   "rg": [],
   "khop": ["e71"],
-  "lab": [["Dây chằng cùng – củ", "#", [-33.5, -33.3, 805]]]
+  "lab": [["Dây chằng cùng – củ", "#", [-40.1, -32.7, 814.5]]],
+  "cb": "Chữ ghi chỗ bám trên là bờ bên xương cùng. Hình trong slide Cơ chi dưới tr. 4 và tr. 8 cho thấy dây chằng còn lan lên <b>gai chậu sau trên</b> và xuống <b>xương cụt</b>. Mô hình dựng theo hình này."
  }
 ]

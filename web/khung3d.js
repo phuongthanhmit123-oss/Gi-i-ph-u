@@ -89,7 +89,7 @@ function vung(A,r){if(A.rg[r])return A.rg[r];const out=[],mk=(sd,L,bo)=>{for(con
     for(const i of C){const d=cap(p[i*3],p[i*3+1],p[i*3+2],L,w)+.9,j=nq[w[0]][1];if(d>-.4&&N3[i*3]*N3[j*3]+N3[i*3+1]*N3[j*3+1]+N3[i*3+2]*N3[j*3+2]>-.1)s[i]=Math.max(-127,Math.min(120,d*42))}
     mk(s,L,bo)});
   return A.rg[r]=out}
-const MRG={d:[.93,.2,.1],n:[1,.62,.02],x:[.13,.47,.95]};
+const MRG={d:[.93,.2,.1],n:[1,.62,.02],x:[.13,.47,.95],m:[.9,.86,.74]};
 function to(a,r,c){const A=AS[a];if(!A)return;const[n,f]=r.split('@'),F=f&&f.split(',');vung(A,n).forEach(m=>{const b=m.userData.b;if(!Q.xuong[b].visible||F&&!F.includes(b))return;const M=m.material,U=M.userData.u,k=++rk+(m.userData.line?90:0);m.visible=true;(mauRg[c]=mauRg[c]||[]).push(m);m.renderOrder=k*.001;M.polygonOffset=true;M.polygonOffsetFactor=0;M.polygonOffsetUnits=-Math.min(k,160)*2;U.hc.value.setRGB(...MRG[c]);U.tint.value=.88;U.sel.value=c=='d'?1:0})}
 function ong({p:P,w:W,t:D,a,b},mach){const n=P.length,K=mach?12:24,p=[],x=[],m=[],R0=[],c=P.map(a=>V(...a)),A=V(...a),B0=V(...b);
   for(let i=0;i<n;i++){const T=c[Math.min(n-1,i+1)].clone().sub(c[Math.max(0,i-1)]).normalize();let N=A.clone().lerp(B0,i/(n-1));N.sub(T.clone().multiplyScalar(N.dot(T)));if(N.lengthSq()<.02)N=V(T.y,-T.x,.01).cross(T);N.normalize();const B=T.clone().cross(N);
@@ -137,7 +137,7 @@ const tren=k=>/^(u_|a_u)/.test(k),dayDau=k=>/^(k_|a_k|vk_)/.test(k),day=t=>[...n
 const MTHEM={xuong:0xe9dfc8,co:0xb5483f,'than-kinh':0xffd23f,'dong-mach':0xd8332a,'tinh-mach':0x3f6fd0,khac:0xcdbba6};
 const cacThem=t=>[...(t.them||[]),...(t.themHoi||[]),...(t.themSau||[])];
 const napThem=k=>lay('them/'+k,o=>them('them',k,new THREE.Mesh(xoa(luoi(o)),phong({color:MTHEM[ND.them[k].loai],shininess:16,specular:0x222222,transparent:true})),3));
-/* dc: dây chằng, màng, sụn mà cơ bám vào: [khoá, 'n' nguyên ủy | 'x' bám tận | 'd' đang hỏi, độ đậm 0–1 nếu muốn nhìn xuyên]; khoá lấy trong khop.json, tam.json, tệp cơ, hoặc 'mang' (màng bịt) */
+/* dc: dây chằng, màng, sụn mà cơ bám vào: [khoá, 'n' nguyên ủy | 'x' bám tận | 'd' đang hỏi | 'm' màu mạc, chỉ để nhìn, độ đậm 0–1 nếu muốn nhìn xuyên]; khoá lấy trong khop.json, tam.json, tệp cơ, hoặc 'mang' (màng bịt) */
 const dcCo=k=>/^(c\d|t_|h_)/.test(k),dcTam=k=>k=='itb'||k=='mgc',cacDc=t=>(t.dc||[]).map(x=>x[0]),canKhop=t=>t.khop||cacDc(t).some(k=>!dcCo(k)&&!dcTam(k)&&k!='mang'),canTam=t=>t.tam||cacDc(t).some(dcTam);
 const nhinDu=t=>moRong(t.xuong).every(k=>Q.xuong[k])&&coCo(t).every(k=>Q.co[MAUCO[k]])&&day(t).every(f=>f=='day'?Q.day.chay:f=='day-dau'?Q.day.k_x:Q.day.u_giua)&&teDa(t).every(f=>f=='da'?Q.da.mn:Q.da.u_k)&&(!canKhop(t)||KH)&&(!canTam(t)||Q.tam.itb)&&cacThem(t).every(k=>Q.them[k]);
 function nap(t){const L=[];moRong(t.xuong).forEach(k=>L.push(napXuong(k)));coCo(t).forEach(k=>L.push(napCo(k)));day(t).forEach(f=>L.push(napDay(f)));teDa(t).forEach(f=>L.push(napDa(f)));if(canKhop(t))L.push(napKhop());if(canTam(t))L.push(napTam());cacThem(t).forEach(k=>L.push(napThem(k)));return Promise.all([...new Set(L)])}

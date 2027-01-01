@@ -23,7 +23,7 @@
   "ten": "Ống cơ khép",
   "loai": "hoi",
   "q": "Tiếp theo tam giác đùi có một ống cơ. Ba thành của ống là gì, và những gì chạy trong đó?",
-  "a": "<p><b>Ống cơ khép.</b></p><ul><li>Ngoài: <b>cơ rộng trong</b></li><li>Sau: <b>cơ khép dài</b> ở trên, <b>cơ khép lớn</b> ở dưới</li><li>Trước trong: <b>cơ may</b> và mạc</li><li>Chứa: động mạch đùi, tĩnh mạch đùi, <b>thần kinh hiển</b>, nhánh tới cơ rộng trong, phần tận thần kinh bịt</li></ul>",
+  "a": "<p><b>Ống cơ khép.</b></p><ul><li>Ngoài: <b>cơ rộng trong</b></li><li>Sau: <b>cơ khép dài</b> ở trên, <b>cơ khép lớn</b> ở dưới</li><li>Trước trong: <b>cơ may</b>, ngay dưới cơ may là <b>mạc rộng khép</b></li><li>Chứa: động mạch đùi, tĩnh mạch đùi, <b>thần kinh hiển</b>, nhánh tới cơ rộng trong, phần tận thần kinh bịt</li></ul>",
   "vs": "Mạch phải đi từ trước đùi ra sau gối. Ống này dẫn mạch chéo dần vào trong rồi chui qua <b>lỗ gân cơ khép</b>, tránh bị cơ co ép.",
   "ls": "(!!) Thần kinh hiển <b>không</b> chui qua lỗ gân cơ khép. Tiêm tê ở ống này giảm đau gối mà ít làm yếu cơ tứ đầu. (†)",
   "s": "Sách tr. 147, 291, 456; slide Cơ chi dưới 24",
@@ -34,7 +34,8 @@
   "hotSau": ["hien"],
   "ctx": ["a_dui"],
   "go": ["rong trong", "khep dai", "khep lon", "may"],
-  "lab": [["Cơ rộng trong", "@c38932", [-70, -130, 560]], ["Cơ may", "@c22354", [-50, -128, 610]], ["Cơ khép dài", "@c22456", [-43, -133, 690]], ["Cơ khép lớn", "@c22459", [-45, -80, 620]], ["TK hiển", "hien", 0.35], ["ĐM đùi", "a_dui", 0.65]]
+  "lab": [["Cơ rộng trong", "@c38932", [-70, -130, 560]], ["Cơ may", "@c22354", [-50, -128, 610]], ["Cơ khép dài", "@c22456", [-43, -133, 690]], ["Cơ khép lớn", "@c22459", [-45, -80, 620]], ["TK hiển", "hien", 0.35], ["ĐM đùi", "a_dui", 0.65], ["Mạc rộng khép", "#", [-46.6, -121.4, 583.6]]],
+  "dc": [["mac-rongkhep", "m", 0.9]]
  },
  {
   "id": "cg-khoeo",

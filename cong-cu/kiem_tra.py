@@ -110,7 +110,7 @@ def the(t, noi, M):
         for x in t.get(k, []):
             if x not in M[kho]: loi(f'{noi}: {k} trỏ tới "{x}" không có trong mô hình')
     for r in t.get('dc', []):
-        if not (isinstance(r, list) and len(r) in (2, 3) and r[1] in ('n', 'x', 'd') and (len(r) == 2 or so(r[2:]) and 0 < r[2] <= 1)): loi(f'{noi}: dc {r} phải là [khoá, "n", "x" hoặc "d", độ đậm nếu cần]')
+        if not (isinstance(r, list) and len(r) in (2, 3) and r[1] in ('n', 'x', 'd', 'm') and (len(r) == 2 or so(r[2:]) and 0 < r[2] <= 1)): loi(f'{noi}: dc {r} phải là [khoá, "n", "x", "d" hoặc "m", độ đậm nếu cần]')
         elif r[0] != 'mang' and r[0] not in M['khop'] | M['tam'] | M['co']: loi(f'{noi}: dc trỏ tới "{r[0]}" không có trong mô hình')
     for r in t.get('rg', []):
         if len(r) != 3 or r[2] not in ('d', 'n', 'x') or r[1].split('@')[0] not in M['R'].get(r[0], ()): loi(f'{noi}: vùng tô {r} không có trong mô hình')

@@ -75,7 +75,7 @@ Phần hiển thị trên mô hình, đều không bắt buộc:
 | `nhin` | Thẻ chỗ bám của cơ: góc nhìn hai khung phóng to, `{"n": [6 số như cam], "x": [...]}` cho nguyên ủy và bám tận |
 | `dauCo` | Tô màu một đầu cơ khi chỗ bám là da hoặc cân, không phải xương. Chép từ thẻ có sẵn rồi chỉnh |
 | `mauDay` | Màu riêng cho từng dây thần kinh |
-| `dc` | Dây chằng, màng, sụn mà cơ bám vào: `[khoá, "n" hoặc "x", độ đậm]`, cam là nguyên ủy, xanh là bám tận, độ đậm từ 0 tới 1 (không bắt buộc). Khoá lấy trong `khop.json`, `tam.json`, tệp cơ, hoặc `mang` (màng bịt) |
+| `dc` | Dây chằng, màng, sụn mà cơ bám vào: `[khoá, "n", "x", "d" hoặc "m", độ đậm]`, n cam là nguyên ủy, x xanh là bám tận, d đỏ là đang hỏi, m màu mạc là chỉ để nhìn, độ đậm từ 0 tới 1 (không bắt buộc). Khoá lấy trong `khop.json`, `tam.json`, tệp cơ, hoặc `mang` (màng bịt) |
 | `ben` | Thẻ hỏi xương bên trái hay phải: `["cách đặt xương", "mốc chỉ bên", "ngoài" hoặc "trong"]`. Trang tự lấy ngẫu nhiên bên và góc nhìn, hiện hai nút chọn và cách suy ra. `cam` nên đặt tâm ở giữa xương |
 | `lab` | Nhãn mặt sau: `["Tên", "#", [x,y,z]]`, `["Tên", "@khoá cơ hoặc mô hình thêm"]`, `["Tên", "khoá dây", 0.5]` (vị trí dọc dây từ 0 tới 1) |
 

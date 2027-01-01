@@ -149,6 +149,23 @@
   "lab": [["Cơ giạng ngón cái", "@c37459"], ["Cơ gấp các ngón ngắn", "@c37461"], ["Cơ giạng ngón út", "@c37463"]]
  },
  {
+  "id": "cg-cangan",
+  "ten": "Cân gan chân",
+  "loai": "hoi",
+  "q": "Tấm màu đỏ nằm ngay dưới da lòng bàn chân tên là gì? Nó gồm mấy phần, và chia gan chân thành những ô nào?",
+  "a": "<p><b>Cân gan chân</b>: phần mạc sâu gan chân dày lên.</p><ul><li>Ba phần: <b>phần giữa dày</b> (đỏ), <b>phần ngoài</b> và <b>phần trong</b> mỏng, phủ hai cơ giạng ngón út và giạng ngón cái</li><li>Phần giữa hình tam giác: đỉnh bám <b>ụ gót</b>, nền chia <b>năm trẽ</b> tới gốc các ngón</li><li>Từ hai bờ phần giữa có <b>hai vách gian cơ</b>, trong và ngoài, đi lên sâu, chia gan chân thành <b>ba ô</b>: ô mô cái, ô mô giữa, ô mô út</li></ul><p>Cơ bám vào đây: <b>cơ gấp các ngón chân ngắn</b> (cân và các vách), <b>cơ giạng ngón út</b> (cân và vách ngoài).</p>",
+  "vs": "Vòm bàn chân giống cây cung, cân gan chân là dây cung: căng từ gót tới các ngón để vòm không xẹp khi đứng. Phần giữa chịu lực kéo nhiều nhất nên dày nhất. Mất nó thì vòm dễ xẹp. (†)",
+  "ls": "Mẹo: <b>3 phần, 2 vách, 3 ô</b>. Đau gót khi bước những bước đầu buổi sáng thường là viêm cân gan chân ở chỗ bám vào ụ gót. (†)",
+  "s": "Sách YHN 2022 tr. 155; Slide Cơ chi dưới tr. 48–49",
+  "cb": "Slide chia cân gan chân làm <b>ba phần</b>. Sách chỉ gọi phần giữa dày là cân gan chân, hai bên là mạc mỏng phủ cơ. Sách in một chỗ “cơ giạng của ngón cái và ngón thứ hai”, câu sau lại viết “ngón cái và ngón út”; theo hình slide thì là <b>ngón út</b>.",
+  "go": ["can gan chan", "phan giua", "vach gian co"],
+  "mau": "Cân gan chân; ba phần: giữa (dày), ngoài, trong; hai vách gian cơ chia ba ô: mô cái, mô giữa, mô út",
+  "cam": [-90, -98, 5, 180, -80, 100],
+  "xuong": ["ban", "chay", "mac"],
+  "dc": [["can-gan-chan", "d"], ["cgc-ngoai", "m"], ["cgc-trong", "m"], ["vach-gct", "m"], ["vach-gcn", "m"]],
+  "lab": [["Phần giữa", "#", [-84.9, -88.2, -0.5]], ["Phần ngoài", "#", [-108.7, -87.1, 2.6]], ["Phần trong", "#", [-65.0, -103.6, 12.7]], ["Ụ gót", "#", [-72, -33, -2.5]]]
+ },
+ {
   "id": "cg-bamo",
   "ten": "Cơ mô cái, mô út và mô gan chân",
   "loai": "hoi",
@@ -164,7 +181,8 @@
   "moC": 0.95,
   "go": ["giang ngon cai", "gap cac ngon chan ngan", "giang ngon ut"],
   "mau": "mô cái: giạng, gấp ngắn, khép ngón cái; mô gan chân: gấp các ngón chân ngắn, vuông gan chân, giun; mô út: giạng, gấp ngắn, đối chiếu ngón út",
-  "lab": [["Mô cái", "@c37459"], ["Mô gan chân", "@c37461"], ["Mô út", "@c37463"]]
+  "lab": [["Mô cái", "@c37459"], ["Mô gan chân", "@c37461"], ["Mô út", "@c37463"], ["Vách gian cơ trong", "#", [-74.8, -119.7, 2.7]], ["Vách gian cơ ngoài", "#", [-102.3, -94.4, 0.8]]],
+  "dc": [["vach-gct", "m"], ["vach-gcn", "m"]]
  },
  {
   "id": "cg-lech1",

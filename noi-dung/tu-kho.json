@@ -717,5 +717,6 @@
  {"dang": ["cơ vai móng"], "nghia": "Cơ thuộc nhóm cơ dưới móng. Việc chính: hạ và kéo xương móng ra sau, giữ vững xương móng, căng phần dưới mạc cổ sâu.", "loai": 2},
  {"dang": ["khớp dính cằm"], "nghia": "Chỗ hai nửa xương hàm dưới dính liền nhau ở chính giữa cằm.", "loai": 0},
  {"dang": ["đường đan sợi giữa"], "nghia": "Đường sợi dọc giữa sàn miệng, từ cằm tới xương móng. Cơ hàm móng hai bên gặp nhau và bám vào đây.", "loai": 0},
- {"dang": ["dây chằng ức - đòn sau", "dây chằng ức – đòn sau"], "nghia": "Dải sợi ở mặt sau khớp ức đòn, nối đầu trong xương đòn với cán ức.", "loai": 0}
+ {"dang": ["dây chằng ức - đòn sau", "dây chằng ức – đòn sau"], "nghia": "Dải sợi ở mặt sau khớp ức đòn, nối đầu trong xương đòn với cán ức.", "loai": 0},
+ {"dang": ["mạc rộng khép"], "nghia": "Tấm mạc mỏng căng từ cơ rộng trong sang các cơ khép, nằm ngay dưới cơ may, làm mái che ống cơ khép.", "loai": 0}
 ]

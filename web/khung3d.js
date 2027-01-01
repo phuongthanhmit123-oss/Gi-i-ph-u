@@ -6,7 +6,7 @@ const troi=new THREE.HemisphereLight(0xfff8ee,0x5a5552,.5),den=new THREE.Directi
 const st={c:V(-80,-50,650),z:200,y:180,p:4},Q={xuong:{},co:{},da:{},day:{},tam:{},khop:{},them:{}},bat={co:true,da:true,nhan:true};
 let ban=true,bay=null,chay3=null,san3=null,sanMo=false,goc=null,ND=null;
 const b64=(s,T)=>new T(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer);
-function luoi(o){const q=b64(o.p||o.v,Uint16Array),p=new Float32Array(q.length),g=new THREE.BufferGeometry();for(let i=0;i<q.length;i++)p[i]=q[i]*o.sc+o.lo[i%3];g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setIndex(new THREE.BufferAttribute(b64(o.f,Uint16Array),1));return g}
+function luoi(o){const q=b64(o.p||o.v,Uint16Array),p=new Float32Array(q.length),g=new THREE.BufferGeometry();for(let i=0;i<q.length;i++)p[i]=q[i]*o.sc+o.lo[i%3];g.setAttribute('position',new THREE.BufferAttribute(p,3));g.setIndex(new THREE.BufferAttribute(b64(o.f,Uint16Array),1));if(typeof o.g=='string')g.setAttribute('gan',new THREE.BufferAttribute(b64(o.g,Uint8Array),1,true));return g}
 const xoa=g=>{g.computeVertexNormals();g.computeBoundingBox();return g};
 const N=32;
 const un=(s,n)=>{const b=b64(s,Uint8Array),o=new Int8Array(n);let i=0,k=0;const sg=x=>x>127?x-256:x;while(i<b.length){const c=b[i++];if(c<128)for(let j=0;j<=c;j++)o[k++]=sg(b[i++]);else{let m=(c-128)*256+b[i++];const v=sg(b[i++]);while(m--)o[k++]=v}}return o};
@@ -107,10 +107,10 @@ const lay=(f,xu)=>NAP[f]||(NAP[f]=(dangNap++,baoNap(),fetch('mo-hinh/'+f+'.json'
 const baoNap=()=>{$('tai').hidden=!dangNap||!san3||nhinDu(san3)};
 const napXuong=k=>k=='l5'?napTam():lay('xuong-'+TEP[k],docXuong);
 const napTam=()=>lay('tam',d=>{d.tam.forEach(o=>them('tam',o.id,new THREE.Mesh(xoa(luoi(o)),phong({color:0xe9dfc8,transparent:true,opacity:.8,shininess:10,specular:0x222222})),2));docL5(d.l5)});
-/* cơ: tô đầu bám ngay trên cơ. bd = (hướng, ngưỡng) nếu bk=0, (tâm, bán kính) nếu bk=1 */
+/* cơ: thuộc tính gan (0–1) là phần gân, tô trắng ngà. Tô đầu bám ngay trên cơ: bd = (hướng, ngưỡng) nếu bk=0, (tâm, bán kính) nếu bk=1 */
 function matCo(){const m=phong({color:0xb5483f,shininess:18,specular:0x331c1a,transparent:true,depthWrite:false}),u=m.userData.u={bd:{value:[0,1,2,3,4,5].map(()=>new THREE.Vector4())},bc:{value:[0,1,2,3,4,5].map(()=>V(0,0,0))},bk:{value:[-1,-1,-1,-1,-1,-1]}};
-  m.customProgramCacheKey=()=>'co';m.onBeforeCompile=s=>{Object.assign(s.uniforms,u);s.vertexShader='varying vec3 wB;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nwB=position;');
-    s.fragmentShader='varying vec3 wB;uniform vec4 bd[6];uniform vec3 bc[6];uniform float bk[6];\n'+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nfor(int i=0;i<6;i++){if(bk[i]<-.5)continue;float e=bk[i]<.5?dot(wB,bd[i].xyz)-bd[i].w:bd[i].w-distance(wB,bd[i].xyz);float k=smoothstep(-.25,.25,e);diffuseColor.rgb=mix(diffuseColor.rgb,bc[i],k*.92);diffuseColor.a=max(diffuseColor.a,k*.96);}')};return m}
+  m.customProgramCacheKey=()=>'co';m.onBeforeCompile=s=>{Object.assign(s.uniforms,u);s.vertexShader='varying vec3 wB;attribute float gan;varying float vG;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nwB=position;vG=gan;');
+    s.fragmentShader='varying vec3 wB;varying float vG;uniform vec4 bd[6];uniform vec3 bc[6];uniform float bk[6];\n'+s.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\ndiffuseColor.rgb=mix(diffuseColor.rgb,vec3(.95,.93,.88)*(.72+.28*vG),smoothstep(.12,.7,vG));diffuseColor.a=mix(diffuseColor.a,min(1.,diffuseColor.a+.4),vG);if(!gl_FrontFacing)diffuseColor.a*=1.-smoothstep(.15,.5,vG);\nfor(int i=0;i<6;i++){if(bk[i]<-.5)continue;float e=bk[i]<.5?dot(wB,bd[i].xyz)-bd[i].w:bd[i].w-distance(wB,bd[i].xyz);float k=smoothstep(-.25,.25,e);diffuseColor.rgb=mix(diffuseColor.rgb,bc[i],k*.92);diffuseColor.a=max(diffuseColor.a,k*.96);}')};return m}
 const napCo=tep=>lay(tep,d=>d.forEach(o=>them('co',o.id,new THREE.Mesh(xoa(luoi(o)),matCo()),5)));
 const napDa=(f='da')=>lay(f,d=>{const D=luoi({...d,f:d.g.mn||d.g.u_k});for(const k in d.g){const g=new THREE.BufferGeometry();g.setAttribute('position',D.attributes.position);g.setIndex(new THREE.BufferAttribute(b64(d.g[k],Uint16Array),1));them('da',k,new THREE.Mesh(xoa(g),phong({color:ND.mda[k]||'#cdbba6',shininess:8,specular:0x111111,transparent:true})),6)}});
 const napDay=(f='day')=>lay(f,d=>{for(const k in d){const m=/^(a_|vk_)/.test(k);them('day',k,new THREE.Mesh(ong(d[k],m),matDay(m)));Q.day[k].userData.P=d[k].p.map(a=>V(...a))}});

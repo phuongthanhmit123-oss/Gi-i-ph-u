@@ -106,6 +106,8 @@ Lệnh in ra tâm và nửa chiều cao để đặt `cam`. Mô hình thêm đư
 
 Dây chằng, cân tự vẽ nằm trong `web/mo-hinh/khop.json`. Kiểu `{"k": "d", "t": bề dày, "rows": [các thớ]}` vẽ một phiến có vân sợi, mỗi thớ là dãy điểm từ nguyên ủy tới bám tận. Điểm đầu, điểm cuối lấy trên mặt xương, điểm giữa không được chìm vào xương.
 
+Cơ nằm trong `web/mo-hinh/co.json`, `co-tren.json`, `co-dau.json`. Mỗi cơ có thể có thêm `g`: base64 của một byte cho mỗi đỉnh, 0 là thịt cơ màu đỏ, 255 là gân màu trắng ngà. Lưới cơ gốc (BodyParts3D) thường thiếu gân, nên hai đầu cơ đã được kéo tới vùng nguyên ủy, bám tận tô trên xương; chỗ cách xa thì có thêm dải gân tự dựng, hình dạng gần đúng. Sửa lưới cơ hoặc vùng bám thì kiểm tra lại cho hai phần vẫn chạm nhau.
+
 Chỉ dùng mô hình có giấy phép cho chia sẻ lại và ghi đủ nguồn. Nguồn gợi ý: BodyParts3D, Z-Anatomy. Không dùng mô hình lấy từ Complete Anatomy, Visible Body, Sketchfab bản thu phí hay phần mềm thương mại khác. Giữ mỗi file vừa phải, giảm lưới trước khi đổi.
 
 ## Khi `kiem_tra.py` đạt mà web chưa đổi

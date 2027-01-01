@@ -428,7 +428,7 @@
    },
    {
     "q": "Kiểu khớp và số trục của mỗi khớp?",
-    "a": "<button class=\"lk\" data-the=\"tx-kv\">Khớp vai</button>: chỏm cầu, ba trục. <button class=\"lk\" data-the=\"tx-kk\">khớp khuỷu</button>: bản lề, một trục."
+    "a": "<button class=\"lk\" data-the=\"tx-kv\">Khớp vai</button>: khớp xoay, ba trục. <button class=\"lk\" data-the=\"tx-kk\">khớp khuỷu</button>: bản lề, một trục."
    },
    {
     "q": "Khớp nào hay trật hơn?",

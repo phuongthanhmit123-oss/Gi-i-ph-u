@@ -95,7 +95,7 @@
  {"dang": ["gãy colles"], "nghia": "Gãy đầu dưới xương quay do ngã chống tay, mảnh gãy lệch ra phía mu tay.", "loai": 0},
  {"dang": ["tam giác bả vai"], "nghia": "Khe ba cạnh ở sau nách, giữa hai cơ tròn và đầu dài cơ tam đầu, có mạch mũ vai đi qua.", "loai": 0},
  {"dang": ["khớp yên ngựa", "khớp yên", "hình yên ngựa"], "nghia": "Khớp có hai mặt cong úp vào nhau như người ngồi trên yên ngựa, cử động được theo hai hướng, như ở gốc ngón cái.", "loai": 0},
- {"dang": ["chỏm cầu"], "nghia": "Kiểu khớp có đầu tròn nằm trong ổ lõm, cử động được mọi hướng, như khớp vai.", "loai": 0},
+ {"dang": ["khớp xoay", "khớp chỏm cầu", "chỏm cầu"], "nghia": "Kiểu khớp có đầu tròn nằm trong ổ lõm, cử động được mọi hướng, như khớp vai. Sách YHN gọi là khớp chỏm cầu.", "loai": 0},
  {"dang": ["khớp bản lề", "bản lề"], "nghia": "Kiểu khớp chỉ gấp và duỗi quanh một trục, giống bản lề cửa.", "loai": 0},
  {"dang": ["khớp trục"], "nghia": "Kiểu khớp mà một xương xoay quanh trục dọc trong một cái vòng, như chỏm xương quay khi sấp ngửa.", "loai": 0},
  {"dang": ["khớp phẳng"], "nghia": "Kiểu khớp có hai mặt gần như phẳng, chỉ trượt nhẹ lên nhau.", "loai": 0},

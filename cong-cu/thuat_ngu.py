@@ -42,7 +42,7 @@ CHI_TREN=Chung+[
  (r'hàng gần'+W,'hàng trên'),(r'hàng xa'+W,'hàng dưới'),
  (r'đầu gần( <b>| |)(?=xương (?:cánh tay|quay|trụ))',r'đầu trên\1'),(r'đầu xa( <b>| |)(?=xương (?:cánh tay|quay|trụ))',r'đầu dưới\1'),
  (r'rãnh cơ dưới đòn','rãnh dưới đòn'),(r'mặt khớp đòn','diện khớp đòn'),(r'mặt sườn','mặt trước'),(r'(?<!\w)góc ngoài','góc trên ngoài'),
- (r'bờ gian cốt','mào gian cốt'),(r'gấp ngón cái ngắn','gấp ngắn ngón cái'),(r'các khoang mạc gan tay','các khoang bàn tay'),(r'khoang giữa gan tay','ô gan tay giữa'),
+ (r'bờ gian cốt','mào gian cốt'),(r'gấp ngón cái ngắn','gấp ngắn ngón cái'),(r'các khoang mạc gan tay','các khoang bàn tay'),(r'khoang giữa gan tay','ô gan tay giữa'),(r'(?:khớp )?chỏm cầu','khớp xoay'),
 ]
 DAU_CO=[
  (r'mặt loa tai','diện nhĩ'),(r'khớp thái dương hàm dưới','khớp thái dương hàm'),(r'(?:mỏm|phần) huyệt răng','mỏm huyệt chân răng'),(r'chỏm hàm dưới','chỏm lồi cầu'),

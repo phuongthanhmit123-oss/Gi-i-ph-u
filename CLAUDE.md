@@ -104,6 +104,8 @@ python3 cong-cu/doi_obj.py canh-tay.obj canh-tay --ten "Xương cánh tay" --loa
 ```
 Lệnh in ra tâm và nửa chiều cao để đặt `cam`. Mô hình thêm được tô sáng nguyên cả cấu trúc. Muốn hỏi một mốc nhỏ trên xương thì tách mốc đó thành một file riêng.
 
+Mỗi cơ trong `co.json`, `co-tren.json`, `co-dau.json` có thêm trường `g`: độ trắng của từng đỉnh (0 là thịt, 255 là gân). Đoạn cuối cơ đã được dựng liền vào vùng bám tô trên xương. Đổi vùng bám trong `xuong-*.json` thì phải dựng lại đầu cơ tương ứng, không thì cơ lệch khỏi vùng tô.
+
 Dây chằng, cân tự vẽ nằm trong `web/mo-hinh/khop.json`. Kiểu `{"k": "d", "t": bề dày, "rows": [các thớ]}` vẽ một phiến có vân sợi, mỗi thớ là dãy điểm từ nguyên ủy tới bám tận. Điểm đầu, điểm cuối lấy trên mặt xương, điểm giữa không được chìm vào xương.
 
 Chỉ dùng mô hình có giấy phép cho chia sẻ lại và ghi đủ nguồn. Nguồn gợi ý: BodyParts3D, Z-Anatomy. Không dùng mô hình lấy từ Complete Anatomy, Visible Body, Sketchfab bản thu phí hay phần mềm thương mại khác. Giữ mỗi file vừa phải, giảm lưới trước khi đổi.

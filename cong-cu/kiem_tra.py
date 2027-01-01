@@ -11,7 +11,7 @@ LOI, NHAC = [], []
 loi = LOI.append
 THE_CHO_PHEP = {'b', 'i', 'p', 'ul', 'ol', 'li', 'table', 'tr', 'td', 'th', 'br', 'button', 'sup', 'sub'}
 BAN = 'sen got ghe chemt chemg chemn hop b1 b2 b3 b4 b5 g1 g2 g3 g4 g5 u2 u3 u4 u5 x1 x2 x3 x4 x5 vung ban'.split()
-TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo nhin dauCo'.split())
+TRUONG = set('id n ten loai q a vs ls s cb go mau cam xuong rg lab khop mang tam tamMau co coHoi coSau mo moC mauCo hot hotSau ctx da daHoi moDa tonthuong them themHoi themSau tenKhac mauR mauDay cat xuongMo nhin dauCo ben'.split())
 def doc(p):
     def kep(cap):
         d = {}
@@ -98,6 +98,10 @@ def the(t, noi, M):
         if a not in ('n', 'x') or not so(b, 6): loi(f'{noi}: nhin gồm n và x, mỗi khoá 6 số như cam')
     for x in t.get('dauCo', []):
         if len(x) != 4 or x[0] not in M['co'] or not so(x[1], 4) or x[3] not in ('n', 'x'): loi(f'{noi}: dauCo {x} sai dạng hoặc trỏ tới cơ không có')
+    if 'ben' in t:
+        b = t['ben']
+        if not (isinstance(b, list) and len(b) == 3 and b[2] in ('ngoài', 'trong') and t.get('lab')): loi(f'{noi}: ben gồm [cách đặt xương, mốc chỉ bên, "ngoài" hoặc "trong"], thẻ phải có lab')
+        else: [chu(x, f'{noi}, ben') for x in b]
     if 'cat' in t and not so(t['cat'], 4): loi(f'{noi}: cat phải là 4 số')
     if not so(t.get('cam'), 6): loi(f'{noi}: cam phải là 6 số [x, y, z, yaw, pitch, nửa chiều cao]')
     for k, kho in dict(xuong='xuong', co='co', coHoi='co', coSau='co', hot='day', hotSau='day', ctx='day', da='da', khop='khop', tam='tam', them='them', themHoi='them', themSau='them').items():

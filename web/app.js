@@ -26,18 +26,25 @@ function lap(){const o=ds[vt],L=T();ds=L.filter(t=>loc=='bo'?luu.t[t.id]=='x':lu
   const dem=f=>L.filter(t=>luu.t[t.id]!='x'&&f(t)).length,bo=L.filter(t=>luu.t[t.id]=='x').length;
   $('loc').innerHTML=`<option value="tat">Tất cả (${dem(()=>1)})</option>`+Object.entries(ND[phan.k].nhom).map(([k,v])=>`<option value="${k}">${v} (${dem(t=>t.n==k)})</option>`).join('')+`<option value="chua">Chỉ thẻ chưa thuộc (${dem(t=>luu.t[t.id]!='y')})</option>`+(bo?`<option value="bo">Thẻ đã bỏ (${bo})</option>`:'');$('loc').value=loc}
 const laSo=()=>mode=='so'||mode=='hso',laHoc=()=>mode=='hoc'||mode=='hso';
+/* thẻ có trường ben: mỗi lần hỏi lấy ngẫu nhiên xương trái hoặc phải, góc nhìn cũng ngẫu nhiên, để phải tự suy từ mốc. trai: khung3d.js lật mô hình */
+let hoiBen=null;
+function datBen(t,moi){if(!t||!t.ben||hoiBen&&hoiBen.t==t&&!moi)return;const trai=Math.random()<.5,c=[...t.cam];c[3]=Math.floor(Math.random()*360);const g={...t,cam:c,trai};hoiBen={t,trai,chon:'',truoc:{...g,rg:[],lab:[]},sau:{...g,lab:[['Xương '+(trai?'bên trái':'bên phải'),...t.lab[0].slice(1)]]}}}
+const caBen=t=>t&&t.ben&&!laHoc()&&hoiBen&&hoiBen.t==t?hoiBen[mo?'sau':'truoc']:t;
+function traLoiBen(t){const B=hoiBen,[dat,moc,huong]=t.ben,ben=B.trai?'trái':'phải',sang=(huong=='ngoài')==B.trai?'trái':'phải';
+  return(B.chon?`<p class="${B.chon==ben?'dung':'sai'}"><b>${B.chon==ben?'✓ Đúng':'✗ Chưa đúng'}</b>, bạn chọn bên ${B.chon}.</p>`:'')+`<p><b>Đây là xương bên ${ben}.</b></p><p>Cách suy ra: hình dung xương nằm trong người bạn, ${dat}. Khi đó ${moc} hướng sang bên <b>${sang}</b> của bạn. Mốc này luôn phải quay <b>${huong=='ngoài'?'ra ngoài':'vào trong'}</b>, nên xương thuộc bên <b>${ben}</b>. (†)</p>`}
 function ve(doi=true){xemL=[];veXem();const t=ds[vt],so=laSo(),H=laHoc();$('ve-so').textContent=veSd&&veSd.id?'← Về thẻ trước':'← Về sơ đồ';if(H)mo=true;document.body.className=(so?'so':mo?'hoc mo-the':'hoc')+(H?' xem':'');for(const m of['hoc','hso','lat','go','so']){$('m-'+m).setAttribute('aria-pressed',m==mode);$('m-'+m).hidden=H!=(m=='hoc'||m=='hso')}$('p-hoc').setAttribute('aria-pressed',H);$('p-kt').setAttribute('aria-pressed',!H);if(so){veSo();return}
   $('ve-so').hidden=!veSd;$('hang1').hidden=!t;$('cham').hidden=!t||H;$('kt-nhom').hidden=!H||!t;$('sau').hidden=H;$('chon').hidden=!H;$('loc').hidden=$('tron').hidden=H;$('tron').setAttribute('aria-pressed',tron);$('truoc').disabled=trongVong()&&!vt;
   const y=ds.filter(x=>luu.t[x.id]=='y').length,n=ds.filter(x=>luu.t[x.id]=='n').length;$('do').innerHTML=ds.length?`<i class="y" style="width:${y/ds.length*100}%"></i><i class="n" style="width:${n/ds.length*100}%"></i>`:'';
   if(!t){const het=xong||loc=='chua'&&T().some(x=>luu.t[x.id]=='y');$('than').innerHTML=het?`<h2>Bạn đã thuộc hết${ND[phan.k].nhom[loc]?' nhóm '+ND[phan.k].nhom[loc]:' các thẻ của phần này'}.</h2><p>${xong?`Xong sau ${vong} vòng. `:''}Bạn có thể kiểm tra lại từ đầu, hoặc chọn nhóm khác ở trên.</p><div class="nut2"><button data-lai="1">Kiểm tra lại từ đầu</button></div>`:'<h2>Không còn thẻ nào trong nhóm này.</h2><p>Chọn nhóm khác ở trên.</p>';return}
   if(H){luu.v[phan.k]=t.id;luu.h[t.id]=1}ghi();if(H){veHoc(t,doi);return}
+  if(t.ben){datBen(t,!mo&&doi);if(!mo)hoiBen.chon=''}
   const q=t.q.replace(/\{\{(.+?)\}\}/g,(m,a)=>`<u class="${mo?'lo':''}" ${mo?'':'aria-label="chỗ trống"'}>${mo?a:'&nbsp;'}</u>`);
-  $('than').innerHTML=`<p class="dau">${vong>1&&trongVong()?`<b>Vòng ${vong}</b>, làm lại thẻ chưa thuộc. `:''}Thẻ ${vt+1}/${ds.length}, ${ND[phan.k].nhom[t.n]}${mo?': <b>'+t.ten+'</b>':''}</p><h2 class="${t.q.length>150?'dai':''}">${q}</h2>`+
+  $('than').innerHTML=`<p class="dau">${vong>1&&trongVong()?`<b>Vòng ${vong}</b>, làm lại thẻ chưa thuộc. `:''}Thẻ ${vt+1}/${ds.length}, ${ND[phan.k].nhom[t.n]}${mo?': <b>'+t.ten+'</b>':''}</p><h2 class="${t.q.length>150?'dai':''}">${q}</h2>`+(t.ben&&!mo?`<div class="nut2 ben"><button data-ben="trái" aria-pressed="false">Bên trái</button><button data-ben="phải" aria-pressed="false">Bên phải</button></div><p class="dau">${mode=='go'?'Chọn bên, gõ các mốc rồi bấm Chấm.':'Kéo để xoay xương, tìm mốc rồi chọn.'}</p>`:'')+
    (mode=='go'&&!mo&&(t.loai=='khuyet'||t.go)?`<form id="go"><input id="o" autocomplete="off" placeholder="${t.loai=='khuyet'?'Các chỗ trống, cách nhau bằng dấu phẩy':'Gõ các ý, không cần dấu'}" aria-label="Đáp án của bạn"><button>Chấm</button></form>`:mode=='go'&&!mo?'<p class="dau">Thẻ này là bảng so sánh, hãy tự nói ra rồi lật để đối chiếu.</p>':'')+(mode=='go'&&mo&&kq?`<div id="kq">${kq}</div>`:'')+
-   (mo?`<div class="da">${t.a}</div>${phu(t)}`:'');
+   (mo?`<div class="da">${t.ben?traLoiBen(t):''}${t.a}</div>${phu(t)}`:'');
   if(mo)gachTu($('than').querySelector('.da'));$('lat').textContent=mo?'Úp thẻ':'Lật thẻ';$('c-x').textContent=luu.t[t.id]=='x'?'↩ Học lại':'⊘ Không học';
   if($('go'))$('go').addEventListener('submit',e=>{e.preventDefault();cham($('o').value)});
-  $('than').scrollTop=0;canh(t,mo,doi);if(!mo)setTimeout(()=>{const s=ds[vt+1];if(s&&phan)nap(s).catch(()=>{})},900)}
+  $('than').scrollTop=0;canh(caBen(t),mo,doi);if(!mo)setTimeout(()=>{const s=ds[vt+1];if(s&&phan)nap(s).catch(()=>{})},900)}
 /* giải thích từ khó cho người mới: ND.tu = [[các dạng],nghĩa,loại], loại 0 từ khó, 1 từ cơ bản, 2 tên cơ */
 let TU=null;const L1='(^|[^\\p{L}\\p{N}])',L2='(?![\\p{L}\\p{N}])',CHE=new RegExp(L1+'(cân bằng|thăng bằng|cân nặng|cân đối|cân với|vẫn cân|liệt kê|phù hợp|hầu hết|hầu như|gấp đôi|gấp ba|gấp góc|xương cả hai|xương cùng lúc|đối chiếu lại|đối chiếu với|cơ cao hơn|cơ mũi tên)'+L2,'giu');
 function nhacTu(){if(TU)return TU;const M=new Map();(ND.tu||[]).forEach(e=>e[0].forEach(f=>M.set(f,e)));const L=[...M.keys()].sort((a,b)=>b.length-a.length).map(f=>f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));return TU={M,re:L.length?new RegExp(L1+'('+L.join('|')+')'+L2,'giu'):null}}
@@ -63,7 +70,7 @@ function veXem(){const X=$('xem'),id=xemL.at(-1);X.hidden=!id;document.body.clas
   $('xem-than').innerHTML=`<p class="dau">${chu&&chu.toLowerCase()!=ten.toLowerCase()?`Bạn vừa bấm “${chu}”. `:''}Thuộc: ${ND[k].nhom[t.n].toLowerCase()}, ${PHAN[vungK(k)].vung.toLowerCase()}</p><h2 tabindex="-1">${ten}</h2>${t.loai=='khuyet'?`<p>${t.q.replace(/\{\{(.+?)\}\}/g,'<b>$1</b>')}</p>`:''}<div class="da">${bo(t,t.a)}${b?bo(b,b.a):''}</div>${khoiLq(b?{lq:[...(b.lq||[]).filter(x=>x[0]!='c'),...(t.lq||[]).filter(x=>'cl'.includes(x[0])),]}:t)}`;
   $('xem-ve').textContent='← '+(truoc?'Về: '+tenThe(truoc):'Đóng');$('xem-het').hidden=xemL.length<2;$('xem-than').scrollTop=0;$('xem-than').querySelector('h2').focus({preventScroll:true});canh(b||(t.ten.startsWith('Định hướng')?caX(t):t),true,true)}
 const cX={},caX=t=>cX[t.id]=cX[t.id]||{...t,rg:[],lab:t.lab.map((l,i)=>i?l:[tenThe(t),...l.slice(1)]).slice(0,1)};
-function xemVe(het){if(het)xemL=[];else xemL.pop();veXem();if(!xemL.length&&ds[vt])canh(ds[vt],mo,true)}
+function xemVe(het){if(het)xemL=[];else xemL.pop();veXem();if(!xemL.length&&ds[vt])canh(caBen(ds[vt]),mo,true)}
 /* ---- học: mọi thứ hiện sẵn ---- */
 function veHoc(t,doi){const N=ND[phan.k].nhom,cung=ds.filter(x=>x.n==t.n);
   $('chon').innerHTML=Object.entries(N).map(([k,v])=>{const L=ds.filter(x=>x.n==k);return L.length?`<optgroup label="${v}">${L.map(x=>`<option value="${x.id}">${x.ten}</option>`).join('')}</optgroup>`:''}).join('');$('chon').value=t.id;
@@ -78,6 +85,7 @@ function ktNhom(){const n=ds[vt].n;veSd=null;mode='lat';loc=n;xao();mo=false;kq=
 function cham(s){const t=ds[vt],kh=t.loai=='khuyet',k=kh?[...t.q.matchAll(/\{\{(.+?)\}\}/g)].map(m=>m[1]):t.go,g=khong(s);
   let r;if(kh){const p=g.split(',').map(x=>x.trim());r=k.map((a,i)=>{const e=khong(a);return[a,e.includes(',')?g.includes(e):p[i]===e]})}else r=k.map(a=>[a,g.includes(khong(a))]);
   const d=r.filter(x=>x[1]).length;kq=`<b>Đúng ${d}/${r.length} ý.</b>`+(kh?' '+r.map(x=>(x[1]?'✓ ':'✗ ')+x[0]).join(', '):d<r.length?(t.mau?' Đáp án: '+t.mau+'.':' Xem đáp án bên dưới.'):'');mo=true;ve(false)}
+function chonBen(k){if(!hoiBen||mo)return;hoiBen.chon=k;if(mode=='go'){document.querySelectorAll('[data-ben]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ben==k));return}mo=true;kq='';ve(false)}
 function lat(){if(mode=='hoc'&&phan)return di(1);if(!phan||laSo()||!ds[vt])return;mo=!mo;kq='';ve(false)}
 function di(d){if(!phan)return;if(laSo())return doiSd(d);if(!ds.length)return;if(trongVong()&&d<0&&!vt)return;if(trongVong()&&d>0&&vt==ds.length-1)hetVong(ds[vt]);else vt=(vt+d+ds.length)%ds.length;mo=false;kq='';ve()}
 function dau(k){const t=ds[vt];if(!phan||!t||laSo()||laHoc())return;if(k=='x'&&luu.t[t.id]=='x')delete luu.t[t.id];else luu.t[t.id]=k;ghi();const i=vt,giu=ds,cu=trongVong();lap();if(cu)ds=giu.filter(x=>loc=='bo'?luu.t[x.id]=='x':luu.t[x.id]!='x');const s=ds.includes(t)?ds.indexOf(t)+1:i;if(cu&&s>=ds.length)hetVong(t);else vt=s<ds.length?s:ds.includes(t)?0:Math.max(0,ds.length-1);mo=false;kq='';ve()}
@@ -104,7 +112,7 @@ $('nha-ds').addEventListener('click',e=>{const b=e.target.closest('button');if(b
 $('than').addEventListener('change',e=>{if(e.target.id=='chon-sd'){sdi=+e.target.value;hien.clear();veSo()}});
 $('xem').addEventListener('click',e=>{const a=e.target.closest('[data-xem]');if(a)xem(a.dataset.xem,a.matches('.kk')?a.textContent:'')});$('xem-ve').onclick=()=>xemVe();$('xem-het').onclick=()=>xemVe(1);$('xem-mo').onclick=()=>{const i=xemL.at(-1);moThe(i)};
 $('than').addEventListener('click',e=>{const kk=e.target.closest('[data-xem]');if(kk)return xem(kk.dataset.xem,kk.matches('.kk')?kk.textContent:'');const b=e.target.closest('button');if(!b)return;const D=b.dataset;
-  if(D.lai){if(loc=='chua')loc='tat';xao();mo=false;kq='';return ve()}if(D.the)return moThe(D.the);if(D.sd)return doiSd(+D.sd);if(D.kt)return doiMode('so');
+  if(D.ben)return chonBen(D.ben);if(D.lai){if(loc=='chua')loc='tat';xao();mo=false;kq='';return ve()}if(D.the)return moThe(D.the);if(D.sd)return doiSd(+D.sd);if(D.kt)return doiMode('so');
   if(D.tat){const s=SD()[sdi],K=s.o.filter(c=>c.q).map((c,i)=>s.id+'.'+i);if(D.tat=='2'){K.forEach(k=>delete luu.o[k]);ghi()}else{hien.clear();if(D.tat=='1')K.forEach(k=>hien.add(k))}const y=$('than').scrollTop;veSo();$('than').scrollTop=y;return}
   const o=b.closest('.o');if(!o)return;const k=o.dataset.o;
   if(D.nho){luu.o[k]?delete luu.o[k]:luu.o[k]=1;ghi();o.classList.toggle('nho',!!luu.o[k]);b.textContent=luu.o[k]?'✓ Đã nhớ':'Đánh dấu đã nhớ';const s=SD()[sdi],K=s.o.filter(c=>c.q).map((c,i)=>s.id+'.'+i);$('dem').textContent=`Đã nhớ ${K.filter(x=>luu.o[x]).length}/${K.length} ô.`;return}

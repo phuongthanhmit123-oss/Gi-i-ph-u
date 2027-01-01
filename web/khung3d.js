@@ -133,6 +133,7 @@ function canh(t,m,doi){san3=t;sanMo=m;if(!gl)return;$('loi3d').hidden=true;
   if(!nhinDu(t)){nap(t).then(()=>san3==t&&canh(t,sanMo,false)).catch(()=>{if(san3==t)$('loi3d').hidden=false});baoNap()}else $('tai').hidden=true;
   dungChay();rk=0;mauRg={};lopRg.forEach(m=>m.visible=false);for(const l in Q)for(const k in Q[l])Q[l][k].visible=false;
   gl.clippingPlanes=t.cat?[new THREE.Plane(V(t.cat[0],t.cat[1],t.cat[2]),t.cat[3])]:[];/* cat: mặt cắt để nhìn vào trong */
+  /* trai: lật thành xương bên trái, mặt gương đi qua tâm nhìn */const gx=t.trai?2*t.cam[0]:0;scene.scale.x=t.trai?-1:1;scene.position.x=gx;
   const xu=moRong(t.xuong);xu.forEach(k=>{if(Q.xuong[k])Q.xuong[k].visible=true});
   /* xuongMo: xương để mờ cho thấy cơ nằm sâu */for(const k in Q.xuong){const x=Q.xuong[k],M=x.material,o=t.xuongMo?.[k]??1,mo=o<1;if(!M||Array.isArray(M)||M.transparent==mo&&M.opacity==o)continue;M.transparent=mo;M.opacity=o;M.depthWrite=!mo;M.needsUpdate=true;x.renderOrder=mo?6:0}
   (t.rg||[]).forEach(([a,r,c])=>to(a,r,c));(t.khop||[]).forEach(k=>{if(KH)hinhKhop(k).visible=true});if(t.mang&&AS.chau)hinhMang(t.mang==1?'d':t.mang);
@@ -149,7 +150,7 @@ function canh(t,m,doi){san3=t;sanMo=m;if(!gl)return;$('loi3d').hidden=true;
   if(t.daHoi)for(const k in Q.da){if(tren(k)==(t.daHoi=='t'))da(k,1)}else if(m)(t.da||[]).forEach(k=>da(k,t.moDa??.4));
   if(!Q.tt){Q.tt={v:new THREE.Mesh(new THREE.TorusGeometry(11,1.6,12,40),phong({color:0xff4b3a,emissive:0x8a1408}))};scene.add(Q.tt.v);gl.localClippingEnabled=true}
   Q.tt.v.visible=!!t.tonthuong&&m;if(t.tonthuong)Q.tt.v.position.set(...t.tonthuong);
-  nhan=[];if(m&&bat.nhan)for(const[s,k,f,cl]of t.lab||[]){let p,c=cl||'';if(k=='#')p=V(...f);else if(k[0]=='@'){const x=Q.co[k.slice(1)]||Q.them[k.slice(1)];if(!x)continue;p=f?V(...f):giua(x)}else{const x=Q.day[k];if(!x)continue;const P=x.userData.P;p=P[Math.round(f*(P.length-1))];c=k.startsWith('a_')?'m':'d'}nhan.push([s,p,c])}
+  nhan=[];if(m&&bat.nhan)for(const[s,k,f,cl]of t.lab||[]){let p,c=cl||'';if(k=='#')p=V(...f);else if(k[0]=='@'){const x=Q.co[k.slice(1)]||Q.them[k.slice(1)];if(!x)continue;p=f?V(...f):giua(x)}else{const x=Q.day[k];if(!x)continue;const P=x.userData.P;p=P[Math.round(f*(P.length-1))];c=k.startsWith('a_')?'m':'d'}nhan.push([s,t.trai?V(gx-p.x,p.y,p.z):p,c])}
   $('nhan').innerHTML='<svg></svg>'+nhan.map(n=>`<span class="${n[2]}">${n[0]}</span>`).join('');
   $('b-da').hidden=!(m&&t.da);$('b-co').hidden=!(t.co||t.coHoi||m&&t.coSau);$('b-nhan').hidden=!m||!(t.lab||[]).length;$('b-duong').hidden=!(t.hot||[]).length;const coBam=c=>!t.mauR&&((t.rg||[]).some(r=>r[2]==c)||(t.dauCo||[]).some(r=>r[3]==c)||m&&(t.lab||[]).some(r=>r[3]==c));$('b-n').hidden=!coBam('n');$('b-x').hidden=!coBam('x');$('bao').style.display='none';
   if(doi)veGoc(t);ban=true}
@@ -169,7 +170,7 @@ for(const[c,ten,mau]of[['n','Nguyên ủy','#ff9e05'],['x','Bám tận','#3f8cff
 const coKho=()=>san3&&san3.nhin?['n','x'].filter(c=>san3.nhin[c]):[];
 const rongKho=w=>coKho().length?Math.round(Math.min(w*.32,300)):0;
 function huong(c,cm,yw,pt,z,as){const y=yw*Math.PI/180,p=pt*Math.PI/180,d=V(Math.sin(y)*Math.cos(p),-Math.cos(y)*Math.cos(p),Math.sin(p));cm.left=-z*as;cm.right=z*as;cm.top=z;cm.bottom=-z;cm.position.copy(c).addScaledVector(d,1500);if(Math.abs(pt)>80)cm.up.set(-Math.sin(y)*Math.sign(pt),Math.cos(y)*Math.sign(pt),0);else cm.up.set(0,0,1);cm.lookAt(c);cm.updateProjectionMatrix();cm.updateMatrixWorld();
-  den.position.copy(cm.position).add(V(-500,0,700).applyQuaternion(cm.quaternion));den.target.position.copy(c);den.target.updateMatrixWorld()}
+  den.position.copy(cm.position).add(V(-500,0,700).applyQuaternion(cm.quaternion));den.target.position.copy(c);/* đèn nằm trong cảnh: khi cảnh bị lật thì đổi toạ độ để sáng vẫn từ phía cũ */if(scene.scale.x<0)for(const o of[den.position,den.target.position])o.x=scene.position.x-o.x;scene.updateMatrixWorld()}
 function veKho(w,h){const C=coKho();for(const c in OPH)OPH[c].hidden=!C.includes(c);if(!C.length)return;const cw=rongKho(w)-12,ch=Math.floor((h-6*(C.length+1))/C.length),x=w-cw-6;
   gl.setScissorTest(true);gl.autoClear=false;C.forEach((c,i)=>{const t=6+i*(ch+6),D=OPH[c].style;D.top=t+'px';D.width=cw+'px';D.height=ch+'px';gl.setViewport(x,h-t-ch,cw,ch);gl.setScissor(x,h-t-ch,cw,ch);
     const q=san3.nhin[c],as=cw/ch,z=as<1?q[5]/as:q[5];huong(V(q[0],q[1],q[2]),cam2,q[3],q[4],z,as);PX.value=2*z/ch;

@@ -198,7 +198,7 @@ const pr=V(0,0,0);
 function khung(now){requestAnimationFrame(khung);
   if(bay){let k=Math.min(1,(now-bay.t)/650);const e=k<.5?4*k*k*k:1-((2-2*k)**3)/2,{a,b}=bay;st.c.lerpVectors(a.c,b.c,e);for(const q of['y','p','z'])st[q]=a[q]+(b[q]-a[q])*e;if(k==1)bay=null;ban=true}
   if(chay3){const s=(now-chay3.t)/chay3.ms*chay3.het;for(const[g,d,n]of chay3.S)g.setDrawRange(0,Math.floor(Math.max(0,Math.min(1,(s-d)/n))*g.userData.t/6)*6);if(s>chay3.het)dungChay();ban=true}
-  if(!ban)return;ban=false;const w0=san.clientWidth,h=san.clientHeight,w=w0-rongKho(w0),as=w/h,z=as<.85?st.z*.85/as:st.z;
+  if(!ban||!san.clientHeight)return;ban=false;const w0=san.clientWidth,h=san.clientHeight,w=w0-rongKho(w0),as=w/h,z=as<.85?st.z*.85/as:st.z;
   PX.value=2*z/h;huong(st.c,cam,st.y,st.p,z,as);if(Q.tt)Q.tt.v.quaternion.copy(cam.quaternion);
   if(w<w0)gl.setViewport(0,0,w,h);gl.render(scene,cam);if(w<w0){gl.setViewport(0,0,w0,h)}veKho(w0,h);$('cong').style.right=w<w0?(w0-w+4)+'px':'';if(!daThu)thuXuong();datNhan(w,h)}
 function datNhan(w,h){const E=[...$('nhan').querySelectorAll('span')];if(!E.length)return;const L=nhan.map((n,i)=>{pr.copy(n[1]).project(cam);return{e:E[i],x:(pr.x+1)*w/2,y:(1-pr.y)*h/2,w:E[i].offsetWidth,h:E[i].offsetHeight}});

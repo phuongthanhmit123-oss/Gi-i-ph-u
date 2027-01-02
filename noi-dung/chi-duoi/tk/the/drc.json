@@ -4,7 +4,7 @@
   "ten": "Đám rối cùng",
   "loai": "hoi",
   "q": "Đám rối đang sáng nằm trước cơ nào? Kể các rễ tạo nên nó và năm dây lớn đi ra.",
-  "a": "<p>Nằm trên thành sau chậu hông, <b>trước cơ hình lê</b>. Do <b>thân thắt lưng – cùng (TL4-5), Cg1, Cg2, Cg3 và một phần Cg4</b>.</p><ul><li><b>Mông trên</b>: TL4-5, Cg1</li><li><b>Mông dưới</b>: TL5, Cg1-2</li><li><b>Đùi bì sau</b>: Cg1-3</li><li><b>Ngồi</b>: TL4-Cg3</li><li><b>Thẹn</b>: Cg2-4</li></ul><p>Thêm ba nhánh nhỏ: tới cơ hình lê (Cg2); tới cơ bịt trong và sinh đôi trên (TL5, Cg1-2); tới cơ vuông đùi và sinh đôi dưới (TL4-5, Cg1).</p>",
+  "a": "<p>Nằm trên thành sau chậu hông, <b>trước cơ hình lê</b>. Do <b>thân thắt lưng – cùng (L4-5), S1, S2, S3 và một phần S4</b>.</p><ul><li><b>Mông trên</b>: L4-5, S1</li><li><b>Mông dưới</b>: L5, S1-2</li><li><b>Đùi bì sau</b>: S1-3</li><li><b>Ngồi</b>: L4-S3</li><li><b>Thẹn</b>: S2-4</li></ul><p>Thêm ba nhánh nhỏ: tới cơ hình lê (S2); tới cơ bịt trong và sinh đôi trên (L5, S1-2); tới cơ vuông đùi và sinh đôi dưới (L4-5, S1).</p>",
   "vs": "Mọi dây ra mặt sau đùi đều phải qua lỗ ngồi lớn, nên các rễ gom lại ngay trước cửa này. (†)",
   "ls": "Khối u trong chậu hông hoặc <b>đầu thai</b> có thể ép đám rối, đau lan xuống chân.",
   "s": "Sách tr. 457–459; slide 10",
@@ -15,7 +15,7 @@
   "xuong": ["chau", "cung", "l5", "l4", "dui"],
   "co": ["c22340"],
   "mo": {"c22340": 0.4},
-  "lab": [["TL4", "r_l4", 0.25], ["TL5", "r_l5", 0.2], ["Thân thắt lưng – cùng", "ttlc", 0.2], ["Cg1", "r_s1", 0.15], ["Cg2", "r_s2", 0.12], ["Cg3", "r_s3", 0.05], ["Cg4", "r_s4", 0.2], ["Mông trên", "mtr", 0.5], ["TK ngồi", "ng_ch", 0.2], ["TK thẹn", "then", 0.4], ["Cơ hình lê", "@c22340", [-48, -60, 862]]]
+  "lab": [["L4", "r_l4", 0.25], ["L5", "r_l5", 0.2], ["Thân thắt lưng – cùng", "ttlc", 0.2], ["S1", "r_s1", 0.15], ["S2", "r_s2", 0.12], ["S3", "r_s3", 0.05], ["S4", "r_s4", 0.2], ["Mông trên", "mtr", 0.5], ["TK ngồi", "ng_ch", 0.2], ["TK thẹn", "then", 0.4], ["Cơ hình lê", "@c22340", [-48, -60, 862]]]
  },
  {
   "id": "qua-le",
@@ -40,7 +40,7 @@
   "ten": "Thần kinh mông trên",
   "loai": "hoi",
   "q": "Dây đang sáng ra khỏi chậu hông ở trên cơ hình lê. Tên dây, rễ, và ba cơ nó chi phối?",
-  "a": "<p><b>Thần kinh mông trên</b> (TL4-5, Cg1), đi cùng mạch mông trên, nằm giữa cơ mông nhỡ và cơ mông bé.</p><ul><li>Nhánh trên: <b>cơ mông nhỡ, cơ mông bé</b></li><li>Nhánh dưới: mông nhỡ, mông bé và <b>cơ căng mạc đùi</b></li></ul>",
+  "a": "<p><b>Thần kinh mông trên</b> (L4-5, S1), đi cùng mạch mông trên, nằm giữa cơ mông nhỡ và cơ mông bé.</p><ul><li>Nhánh trên: <b>cơ mông nhỡ, cơ mông bé</b></li><li>Nhánh dưới: mông nhỡ, mông bé và <b>cơ căng mạc đùi</b></li></ul>",
   "cb": "Slide 11 ghi “cơ mông nhỏ”, chính là <b>cơ mông bé</b>.",
   "vs": "Khi nhấc một chân, thân người muốn đổ về phía chân nhấc. Ba cơ ở mặt bên hông của <b>chân đang chống</b> co lại, giữ chậu nằm ngang. Mất dây ở bên này, chậu sụp về bên chân nhấc.",
   "ls": "<b>Dấu Trendelenburg</b>: đứng bằng chân bị bệnh thì hông bên đối diện sụp xuống. Người bệnh đi lạch bạch. (†)",
@@ -61,7 +61,7 @@
   "ten": "Thần kinh mông dưới",
   "loai": "hoi",
   "q": "Dây đang sáng ra dưới cơ hình lê và tỏa vào mặt sâu của một cơ lớn. Tên dây, rễ, cơ nào? Hỏng thì khó làm gì?",
-  "a": "<p><b>Thần kinh mông dưới</b> (TL5, Cg1-2), chi phối <b>cơ mông lớn</b>.</p>",
+  "a": "<p><b>Thần kinh mông dưới</b> (L5, S1-2), chi phối <b>cơ mông lớn</b>.</p>",
   "vs": "Đứng dậy và leo dốc cần một cơ duỗi đùi thật khỏe ở phía sau. Cơ to như vậy cần dây riêng. Dây ra khỏi chậu hông ở ngay phía trước cơ, nên vào thẳng mặt sâu là đường ngắn nhất. (†)",
   "ls": "Mất dây: <b>khó đứng dậy từ ghế và khó lên cầu thang</b>, đi trên đường bằng vẫn gần bình thường. (†)",
   "s": "Sách tr. 458; slide 12",
@@ -81,7 +81,7 @@
   "ten": "Thần kinh đùi bì sau",
   "loai": "hoi",
   "q": "Dây đang sáng đi sát cạnh thần kinh ngồi nhưng chỉ có cảm giác. Tên dây, rễ, nằm phía nào của thần kinh ngồi, và phủ da những đâu?",
-  "a": "<p><b>Thần kinh đùi bì sau</b> (Cg1-3), ở mông nằm <b>sau và trong</b> thần kinh ngồi, dưới cơ mông lớn, xuống tới giữa bắp chân.</p><ul><li>Nhánh bì mông dưới: da <b>phần dưới mông</b></li><li>Nhánh đáy chậu: <b>bìu hoặc môi lớn</b></li><li>Các nhánh bì khác: da <b>đùi sau, khoeo</b>, phần trên bắp chân</li></ul>",
+  "a": "<p><b>Thần kinh đùi bì sau</b> (S1-3), ở mông nằm <b>sau và trong</b> thần kinh ngồi, dưới cơ mông lớn, xuống tới giữa bắp chân.</p><ul><li>Nhánh bì mông dưới: da <b>phần dưới mông</b></li><li>Nhánh đáy chậu: <b>bìu hoặc môi lớn</b></li><li>Các nhánh bì khác: da <b>đùi sau, khoeo</b>, phần trên bắp chân</li></ul>",
   "vs": "Ta ngồi lên da mông dưới và đùi sau nhiều giờ mỗi ngày. Vùng này cần cảm giác tốt để biết đổi tư thế trước khi da bị loét. (†)",
   "ls": "Gây tê hoặc tổn thương vùng dưới cơ hình lê thường làm tê cả vùng da này cùng với thần kinh ngồi. (†)",
   "s": "Sách tr. 459; slide 13",
@@ -102,7 +102,7 @@
   "id": "then",
   "ten": "Thần kinh thẹn",
   "loai": "khuyet",
-  "q": "Dây đang sáng do rễ {{Cg2, Cg3, Cg4}} tạo nên. Nó ra khỏi chậu hông dưới cơ hình lê, vòng quanh {{gai ngồi}}, rồi vào lại qua lỗ ngồi {{bé}} để tới {{đáy chậu}}.",
+  "q": "Dây đang sáng do rễ {{S2, S3, S4}} tạo nên. Nó ra khỏi chậu hông dưới cơ hình lê, vòng quanh {{gai ngồi}}, rồi vào lại qua lỗ ngồi {{bé}} để tới {{đáy chậu}}.",
   "a": "<p><b>Thần kinh thẹn</b>, đi cùng động mạch thẹn trong. Vận động <b>các cơ vùng đáy chậu</b>, trong đó có cơ thắt hậu môn ngoài và cơ thắt niệu đạo ngoài, cảm giác da <b>phần sau bìu hoặc môi lớn</b>.</p><p>Ba nhánh chính: trực tràng dưới, đáy chậu, mu dương vật hoặc âm vật. (†)</p>",
   "vs": "Đáy chậu nằm dưới sàn chậu, dây từ trong chậu không xuyên qua sàn cơ được nên phải đi vòng ra ngoài rồi vào lại phía dưới. Mất dây, cơ thắt ngoài yếu, khó giữ nước tiểu và phân. (†)",
   "ls": "<b>Gây tê thần kinh thẹn</b> khi đỡ đẻ: sờ gai ngồi qua âm đạo làm mốc để tiêm. Đạp xe lâu ép dây, gây tê đáy chậu. (†)",
@@ -113,6 +113,6 @@
   "xuong": ["chau", "cung"],
   "co": ["c22340", "c22324"],
   "mo": {"c22340": 0.45, "c22324": 0.3},
-  "lab": [["Cg2", "r_s2", 0.3], ["Cg3", "r_s3", 0.2], ["Cg4", "r_s4", 0.4], ["TK thẹn", "then", 0.6], ["Gai ngồi", "#", [-37, -50, 824]], ["Trực tràng dưới", "then_tt", 0.8], ["TK đáy chậu", "then_dc", 0.7], ["TK mu dương vật (âm vật)", "then_dv", 0.8]]
+  "lab": [["S2", "r_s2", 0.3], ["S3", "r_s3", 0.2], ["S4", "r_s4", 0.4], ["TK thẹn", "then", 0.6], ["Gai ngồi", "#", [-37, -50, 824]], ["Trực tràng dưới", "then_tt", 0.8], ["TK đáy chậu", "then_dc", 0.7], ["TK mu dương vật (âm vật)", "then_dv", 0.8]]
  }
 ]

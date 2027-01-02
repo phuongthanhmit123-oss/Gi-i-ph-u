@@ -4,18 +4,18 @@
   "ten": "Nguyên ủy",
   "loai": "hoi",
   "q": "Dây đang sáng là dây to nhất cơ thể. Những rễ nào tạo nên nó, và bên trong nó thật ra là mấy dây?",
-  "a": "<p><b>Thần kinh ngồi</b>, do <b>thân thắt lưng – cùng</b> (một phần TL4 và toàn bộ TL5) hợp với ngành trước <b>Cg1, Cg2, Cg3</b>.</p><p>Bên trong là <b>hai dây đi chung vỏ</b>:</p><ul><li><b class=\"ch\">Thần kinh chày</b>: sợi <b>trước</b> của thân thắt lưng – cùng và Cg1, Cg2, Cg3</li><li><b class=\"mc\">Thần kinh mác chung</b>: sợi <b>sau</b> của thân thắt lưng – cùng và Cg1, Cg2</li></ul>",
+  "a": "<p><b>Thần kinh ngồi</b>, do <b>thân thắt lưng – cùng</b> (một phần L4 và toàn bộ L5) hợp với ngành trước <b>S1, S2, S3</b>.</p><p>Bên trong là <b>hai dây đi chung vỏ</b>:</p><ul><li><b class=\"ch\">Thần kinh chày</b>: sợi <b>trước</b> của thân thắt lưng – cùng và S1, S2, S3</li><li><b class=\"mc\">Thần kinh mác chung</b>: sợi <b>sau</b> của thân thắt lưng – cùng và S1, S2</li></ul>",
   "vs": "Chân cần hai nhóm cơ kéo ngược chiều nhau: nhóm đạp bàn chân xuống và nhóm nhấc bàn chân lên. Mỗi nhóm có một dây riêng, hai dây chỉ đi chung đường tới đỉnh trám khoeo rồi tách. (†)",
   "ls": "Hai dây có thể tách sớm, ngay từ đám rối. Khi đó dây mác chung thường <b>xuyên qua cơ hình lê (10–12%)</b>, hiếm khi đi trên cơ này (0,5%). Dây đi <b>trên</b> cơ thì dễ trúng kim tiêm mông hơn.",
   "s": "Sách tr. 457–458; slide 18",
   "go": ["than kinh ngoi", "l4", "l5", "s1", "s2", "s3"],
-  "mau": "thần kinh ngồi: TL4, TL5, Cg1, Cg2, Cg3",
+  "mau": "thần kinh ngồi: L4, L5, S1, S2, S3",
   "cam": [-40, -70, 888, 14, 24, 82],
   "hot": ["r_l4", "r_l5", "ttlc", "r_s1", "r_s2", "r_s3", "ng_ch", "ng_mc"],
   "xuong": ["chau", "cung", "l5", "l4"],
   "co": ["c22340"],
   "mo": {"c22340": 0.35},
-  "lab": [["Cơ hình lê", "@c22340", [-48, -60, 862]], ["TL4", "r_l4", 0.25], ["TL5", "r_l5", 0.2], ["Thân thắt lưng – cùng", "ttlc", 0.2], ["Cg1", "r_s1", 0.15], ["Cg2", "r_s2", 0.12], ["Cg3", "r_s3", 0.05], ["Phần thần kinh chày", "ng_ch", 0.33], ["Phần thần kinh mác chung", "ng_mc", 0.36]]
+  "lab": [["Cơ hình lê", "@c22340", [-48, -60, 862]], ["L4", "r_l4", 0.25], ["L5", "r_l5", 0.2], ["Thân thắt lưng – cùng", "ttlc", 0.2], ["S1", "r_s1", 0.15], ["S2", "r_s2", 0.12], ["S3", "r_s3", 0.05], ["Phần thần kinh chày", "ng_ch", 0.33], ["Phần thần kinh mác chung", "ng_mc", 0.36]]
  },
  {
   "id": "ngoi-mong",

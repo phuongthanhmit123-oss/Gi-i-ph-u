@@ -152,7 +152,7 @@
  },
  {
   "vs": "Nằm sâu nhất, kéo thẳng theo trục xương đùi để duỗi gối.",
-  "ls": "Gõ dây chằng bánh chè thử phản xạ gối, cung phản xạ qua thần kinh đùi TL2-4. (†)",
+  "ls": "Gõ dây chằng bánh chè thử phản xạ gối, cung phản xạ qua thần kinh đùi L2-4. (†)",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 16",
   "cam": [-102.1, -111.7, 570.5, -10, 0, 262.6],
   "xuong": ["chau", "cung", "dui", "chay", "mac", "bche"],
@@ -170,7 +170,7 @@
  },
  {
   "vs": "Nằm sâu nhất, kéo thẳng theo trục xương đùi để duỗi gối.",
-  "ls": "Gõ dây chằng bánh chè thử phản xạ gối, cung phản xạ qua thần kinh đùi TL2-4. (†)",
+  "ls": "Gõ dây chằng bánh chè thử phản xạ gối, cung phản xạ qua thần kinh đùi L2-4. (†)",
   "s": "Sách YHN 2022 tr. 145, 456; Slide Cơ chi dưới tr. 16; nguyên ủy, bám tận: nguyên văn Sách YHN 2022 tr. 145",
   "cam": [-102.1, -111.7, 570.5, -10, 0, 262.6],
   "xuong": ["chau", "cung", "dui", "chay", "mac", "bche"],
@@ -218,13 +218,13 @@
   "ten": "Cơ thắt lưng chậu: bám ở đâu",
   "loai": "hoi",
   "q": "<b>Cơ thắt lưng chậu</b> bám từ vùng cam tới vùng xanh. Kể nguyên ủy của từng cơ và chỗ bám tận chung.",
-  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>Cơ thắt lưng lớn: Thân và mỏm ngang các đốt sống N XII - TL IV</b></li><li><i class=\"nu\"></i>Nguyên ủy: <b>Cơ chậu: Hố chậu, mào chậu và cánh xương cùng</b></li><li><i class=\"bt\"></i>Bám tận: <b>Mấu chuyển nhỏ xương đùi</b></li></ul>",
-  "go": ["ho chau", "mau chuyen be", "xii"],
-  "mau": "nguyên ủy Cơ thắt lưng lớn: Thân và mỏm ngang các đốt sống N XII - TL IV; Cơ chậu: Hố chậu, mào chậu và cánh xương cùng; bám tận Mấu chuyển nhỏ xương đùi",
+  "a": "<ul><li><i class=\"nu\"></i>Nguyên ủy: <b>Cơ thắt lưng lớn: Thân và mỏm ngang các đốt sống T12 - L4</b></li><li><i class=\"nu\"></i>Nguyên ủy: <b>Cơ chậu: Hố chậu, mào chậu và cánh xương cùng</b></li><li><i class=\"bt\"></i>Bám tận: <b>Mấu chuyển nhỏ xương đùi</b></li></ul><p>Ký hiệu đốt sống ghi theo quốc tế; sách viết: N XII - TL IV.</p>",
+  "go": ["ho chau", "mau chuyen be", "t12"],
+  "mau": "nguyên ủy Cơ thắt lưng lớn: Thân và mỏm ngang các đốt sống T12 - L4; Cơ chậu: Hố chậu, mào chậu và cánh xương cùng; bám tận Mấu chuyển nhỏ xương đùi",
   "rg": [["chau", "n_chau", "n"], ["phu", "n_chau2", "n"], ["phu", "n_tlc", "n"], ["dui", "b_tlc", "x"]],
   "coSau": ["c22342", "c22322"],
   "moC": 0.3,
-  "lab": [["Hố chậu", "#", [-93.4, -85.5, 917.2], "n"], ["Cánh xương cùng", "#", [-43.1, -72, 908.3], "n"], ["Thân và mỏm ngang N12 đến TL4", "#", [-19.4, -106.8, 1014.3], "n"], ["Mấu chuyển bé", "#", [-88.1, -71.3, 750.7], "x"]],
+  "lab": [["Hố chậu", "#", [-93.4, -85.5, 917.2], "n"], ["Cánh xương cùng", "#", [-43.1, -72, 908.3], "n"], ["Thân và mỏm ngang T12 đến L4", "#", [-19.4, -106.8, 1014.3], "n"], ["Mấu chuyển bé", "#", [-88.1, -71.3, 750.7], "x"]],
   "nhin": {"n": [-63.7, -88.7, 991.3, -20, 22, 154.1], "x": [-91.9, -73.4, 752.2, 122, 0, 21.3]}
  }
 ]

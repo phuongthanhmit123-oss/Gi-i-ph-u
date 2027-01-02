@@ -14,6 +14,7 @@ Lời nhắn commit viết ngắn, nêu phần nào đổi và nguồn. Ví dụ
 
 ## Quy tắc nội dung
 - **Thuật ngữ** theo thứ tự ưu tiên: Mẫu 2B (LAB 1 đến LAB 5) > Giải phẫu người, ĐH Y Hà Nội 2022 (YHN) > Trịnh Văn Minh > sách tiếng Việt khác > Netter > Gray (dịch sang tiếng Việt). Mẫu 2B có tên thì dùng tên đó và ghi tên sách YHN ở `tenKhac`, ví dụ `"ten": "Diện nguyệt", "tenKhac": "mặt nguyệt (sách YHN)"`. Mẫu 2B không có thì theo nguồn kế tiếp.
+- **Đốt sống và rễ thần kinh ghi theo quốc tế**: C, T, L, S kèm số thường, ví dụ C7, T12, L4, S1. Không dùng N, TL, Cg hay số La Mã, kể cả trong dòng nguyên ủy, bám tận chép từ sách; khi đó ghi cách viết của sách ở cuối `a`. Khi chấm, trang vẫn nhận cách viết cũ.
 - **Nội dung, đáp án**: nguồn chuẩn là **Giải phẫu người, ĐH Y Hà Nội 2022**. Mỗi thẻ ghi trang sách ở `s`. `kiem_tra.py` in dòng `NHẮC` khi gặp tên khác chuẩn, theo bảng `cong-cu/thuat_ngu.py`: hãy sửa, trừ khi câu đó cố ý nêu tên khác. Không có sách trong tay thì nói với người dùng, đừng bịa số trang.
 - Ý suy luận hoặc ngoài sách phải kèm dấu `(†)`.
 - Slide khác sách: đáp án theo sách, nêu cả hai trong `cb`.

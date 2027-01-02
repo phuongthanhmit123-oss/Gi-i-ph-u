@@ -20,7 +20,7 @@ M=[
  (r'đốt bàn ([1-5])(\s*(?:[–-]|và|,)\s*)([1-5])'+W,lambda m:'đốt bàn '+ro(m[1])+m[2]+ro(m[3])),(r'đốt bàn ([1-5])'+W,lambda m:'đốt bàn '+ro(m[1])),
  (r'ngón ([1-5])([–-])([1-5])'+W,lambda m:'ngón '+ro(m[1])+m[2]+ro(m[3])),(r'ngón ([1-5])'+W+r'(?!/)',lambda m:'ngón '+ro(m[1])),
  (r'xương đốt bàn I, II, 3'+W,'xương đốt bàn I, II, III'),
- (r'nhánh trước(?= của (?:<b>)?TL)','ngành trước'),
+ (r'nhánh trước(?= của (?:<b>)?L[1-5])','ngành trước'),
  (r'(?<!lồi )(?<!mấu )củ ngồi'+W,'ụ ngồi'),(r'lồi củ ngồi'+W,'ụ ngồi'),
  (r'uỷ(?!u)','ủy'),(r'([hk])oá'+W,r'\1óa'),
 ]
@@ -47,8 +47,12 @@ CHI_TREN=Chung+[
 DAU_CO=[
  (r'mặt loa tai','diện nhĩ'),(r'khớp thái dương hàm dưới','khớp thái dương hàm'),(r'(?:mỏm|phần) huyệt răng','mỏm huyệt chân răng'),(r'chỏm hàm dưới','chỏm lồi cầu'),
  (r'(?<!\w)góc hàm(?: dưới)?'+W,'góc xương hàm'),(r'đường khớp (vành|trai|lambda)',r'khớp \1'),(r'mặt khớp răng của đốt đội','diện khớp mỏm nha'),
- (r'răng của đốt trục','răng đốt trục'),(r'cơ thái dương(?! đỉnh| hàm)'+W,'cơ thái dương hàm'),(r'(?<!\w)lỗ ngang'+W,'lỗ mỏm ngang'),(r'^đốt đội C1$','đốt sống cổ 1 (đốt đội)'),
+ (r'răng của đốt trục','răng đốt trục'),(r'cơ thái dương(?! đỉnh| hàm)'+W,'cơ thái dương hàm'),(r'(?<!\w)lỗ ngang'+W,'lỗ mỏm ngang'),(r'^đốt đội C1$','đốt sống C1 (đốt đội)'),
 ]
+_R=r' ?(XII|XI|IX|IV|VIII|VII|VI|V|X|III|II|I|1[0-2]|[1-9])(?!\w)'
+_LM=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];so=lambda a:str(_LM.index(a)) if a in _LM else a
+DS=[(re.compile(r'(?<![\w.])'+a+_R),b) for a,b in(('N','T'),('TL','L'),('Cg','S'))]
+DS+=[(re.compile(r'(?<=đốt sống )'+a+_R),b) for a,b in(('cổ','C'),('ngực','T'),('thắt lưng','L'),('cùng','S'))]
 VUNG={'chi-duoi':CHI_DUOI,'chi-tren':CHI_TREN,'dau-mat-co':DAU_CO}
 C=[(re.compile(a,re.I),b) for a,b in M]
 CV={k:[(re.compile(q[0],re.I),q[1],re.compile(q[2],re.I) if len(q)>2 else None) for q in L] for k,L in VUNG.items()}
@@ -63,6 +67,8 @@ def sua(s,vung=None):
     if '<b>' not in s and 'http' in s:return s
     for c,b in C:s=c.sub(lambda m:hoa(m,b),s)
     for c,b,t in CV.get(vung,[]):s=c.sub(lambda m:m[0] if t and t.search(m.string[:m.start()]) else hoa(m,b),s)
-    # rễ và đốt sống theo cách ghi của sách: TL, Cg
-    s=re.sub(r'(?<![A-Za-z])L([1-5])(?![\w])',r'TL\1',s);s=re.sub(r'(?<![A-Za-z])S([1-5])(?![\w])',r'Cg\1',s)
+    # đốt sống và rễ thần kinh ghi theo quốc tế: C, T, L, S và số thường
+    p=re.split(r'([Ss]ách viết[^.]*)',s) # câu dẫn cách viết của sách thì giữ nguyên
+    for c,b in DS:p[::2]=[c.sub(lambda m:b+so(m[1]),x) for x in p[::2]]
+    s=''.join(p)
     return s

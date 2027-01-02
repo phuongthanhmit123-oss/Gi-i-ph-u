@@ -201,7 +201,7 @@
    },
    {
     "q": "Hai cơ nào, nguyên ủy ở đâu, cùng bám vào đâu?",
-    "a": "<button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: N XII - TL IV. <button class=\"lk\" data-the=\"c10a\">cơ chậu</button>: hố chậu, mào chậu, cánh xương cùng. Cùng tới <b>mấu chuyển bé</b>, <b>gấp đùi</b>"
+    "a": "<button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: T12 - L4. <button class=\"lk\" data-the=\"c10a\">cơ chậu</button>: hố chậu, mào chậu, cánh xương cùng. Cùng tới <b>mấu chuyển bé</b>, <b>gấp đùi</b>"
    },
    {
     "q": "Yếu nhóm này thì khó làm gì?",
@@ -246,7 +246,7 @@
    },
    {
     "q": "Dây nào, rễ nào? Cơ nào là ngoại lệ?",
-    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (TL 2-4). Riêng <button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: nhánh của đám rối thắt lưng"
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (L2-4). Riêng <button class=\"lk\" data-the=\"c10a\">cơ thắt lưng lớn</button>: nhánh của đám rối thắt lưng"
    },
    {
     "q": "Tổn thương TK đùi thì dấu nổi bật là gì?",

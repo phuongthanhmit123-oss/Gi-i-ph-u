@@ -19,7 +19,7 @@
    },
    {
     "q": "Đám rối nằm ở đâu, do những rễ nào? Các rễ chia ra những dây nào?",
-    "a": "Trong <b>cơ thắt lưng lớn</b>. <button class=\"lk\" data-the=\"drtl\">đám rối thắt lưng</button>: TL1-3 và phần lớn TL4, thêm một nhánh từ N12. <b>TL1</b>: chậu hạ vị, chậu bẹn, góp với TL2 thành sinh dục đùi. TL2-4, nhánh <b>sau</b>: bì đùi ngoài, đùi; nhánh <b>trước</b>: bịt"
+    "a": "Trong <b>cơ thắt lưng lớn</b>. <button class=\"lk\" data-the=\"drtl\">đám rối thắt lưng</button>: L1-3 và phần lớn L4, thêm một nhánh từ T12. <b>L1</b>: chậu hạ vị, chậu bẹn, góp với L2 thành sinh dục đùi. L2-4, nhánh <b>sau</b>: bì đùi ngoài, đùi; nhánh <b>trước</b>: bịt"
    },
    {
     "q": "Áp-xe hay khối u ở cơ thắt lưng chậu dọa dây nào?",
@@ -33,7 +33,7 @@
     "a": "Vòng ra trước <b>giữa các lớp cơ bụng</b>"
    },
    {
-    "q": "Hai dây từ TL1, dây nào qua ống bẹn?",
+    "q": "Hai dây từ L1, dây nào qua ống bẹn?",
     "a": "<button class=\"lk\" data-the=\"chv\">TK chậu hạ vị</button>: da trên mào chậu và trên mu. <button class=\"lk\" data-the=\"cb\">TK chậu bẹn</button>: qua <b>ống bẹn</b>, da sinh dục ngoài, phần trên mặt trong đùi"
    },
    {
@@ -49,7 +49,7 @@
    },
    {
     "q": "Mỗi dây do rễ nào, đi đâu?",
-    "a": "<button class=\"lk\" data-the=\"sdd\">TK sinh dục đùi</button> (TL1-2): nhánh sinh dục vào ống bẹn, nhánh đùi ngoài ĐM đùi. <button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button> (TL2-3): dưới dây chằng bẹn, trong gai chậu trước trên <b>1 cm</b>"
+    "a": "<button class=\"lk\" data-the=\"sdd\">TK sinh dục đùi</button> (L1-2): nhánh sinh dục vào ống bẹn, nhánh đùi ngoài ĐM đùi. <button class=\"lk\" data-the=\"bdn\">TK bì đùi ngoài</button> (L2-3): dưới dây chằng bẹn, trong gai chậu trước trên <b>1 cm</b>"
    },
    {
     "q": "Người bụng xệ tê mặt ngoài đùi là do đâu?",
@@ -64,7 +64,7 @@
    },
    {
     "q": "Dây nào, rễ nào, nằm phía nào của động mạch đùi? Cho cơ nào?",
-    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (TL2-4), <b>ngoài ĐM đùi</b>. Cơ chậu, lược, may, tứ đầu. Nhánh da dài nhất: <button class=\"lk\" data-the=\"hien\">TK hiển</button>"
+    "a": "<button class=\"lk\" data-the=\"dui\">TK đùi</button> (L2-4), <b>ngoài ĐM đùi</b>. Cơ chậu, lược, may, tứ đầu. Nhánh da dài nhất: <button class=\"lk\" data-the=\"hien\">TK hiển</button>"
    },
    {
     "q": "Hỏng dây này thì thấy gì?",
@@ -79,7 +79,7 @@
    },
    {
     "q": "Dây nào? Hai nhánh kẹp cơ nào, cho cơ gì?",
-    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button> (TL2-4). Hai nhánh kẹp <b>cơ khép ngắn</b>. Trước: khép dài, thon, khép ngắn, khớp hông, da mặt trong đùi. Sau: bịt ngoài, khép lớn, khớp gối"
+    "a": "<button class=\"lk\" data-the=\"bit\">TK bịt</button> (L2-4). Hai nhánh kẹp <b>cơ khép ngắn</b>. Trước: khép dài, thon, khép ngắn, khớp hông, da mặt trong đùi. Sau: bịt ngoài, khép lớn, khớp gối"
    },
    {
     "q": "Vì sao nạo hạch chậu dễ làm đứt dây này?",
@@ -105,12 +105,12 @@
     "v": "1. Nối phần lưng với phần cùng"
    },
    {
-    "q": "TL4 và TL5 làm sao nhập vào đám rối cùng?",
+    "q": "L4 và L5 làm sao nhập vào đám rối cùng?",
     "a": "Hợp thành <b>một thân</b> đi xuống trước khớp cùng chậu"
    },
    {
     "q": "Thân đó tên gì? Đám rối cùng gồm những rễ nào, nằm trước cơ nào?",
-    "a": "<b>Thân thắt lưng - cùng</b> (một phần TL4, toàn bộ TL5) + Cg1-3 + một phần Cg4. <button class=\"lk\" data-the=\"drc\">đám rối cùng</button> nằm <b>trước cơ hình lê</b>"
+    "a": "<b>Thân thắt lưng - cùng</b> (một phần L4, toàn bộ L5) + S1-3 + một phần S4. <button class=\"lk\" data-the=\"drc\">đám rối cùng</button> nằm <b>trước cơ hình lê</b>"
    },
    {
     "q": "Hai thứ nào trong chậu hông hay ép đám rối?",
@@ -125,7 +125,7 @@
    },
    {
     "q": "Dây nào, rễ nào, cho ba cơ nào?",
-    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button> (TL4-5, Cg1): mông nhỡ, mông bé, căng mạc đùi"
+    "a": "<button class=\"lk\" data-the=\"mtr\">TK mông trên</button> (L4-5, S1): mông nhỡ, mông bé, căng mạc đùi"
    },
    {
     "q": "Hỏng dây này thì có dấu gì?",
@@ -140,7 +140,7 @@
    },
    {
     "q": "Dây nào, rễ nào?",
-    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (TL5, Cg1-2), dưới cơ hình lê"
+    "a": "<button class=\"lk\" data-the=\"md\">TK mông dưới</button> (L5, S1-2), dưới cơ hình lê"
    },
    {
     "q": "Hỏng thì khó làm gì?",
@@ -155,7 +155,7 @@
    },
    {
     "q": "Dây nào, rễ nào, nằm phía nào của TK ngồi?",
-    "a": "<button class=\"lk\" data-the=\"bds\">TK đùi bì sau</button> (Cg1-3), ở mông nằm <b>sau và trong</b> TK ngồi, xuống tới giữa bắp chân"
+    "a": "<button class=\"lk\" data-the=\"bds\">TK đùi bì sau</button> (S1-3), ở mông nằm <b>sau và trong</b> TK ngồi, xuống tới giữa bắp chân"
    },
    {
     "q": "Tê từ mông tới giữa bắp chân mà cơ vẫn khỏe thì nghĩ dây nào?",
@@ -170,7 +170,7 @@
    },
    {
     "q": "Dây nào, rễ nào, cho gì?",
-    "a": "<button class=\"lk\" data-the=\"then\">TK thẹn</button> (Cg2-4): cơ vùng đáy chậu, da phần sau bìu hoặc môi lớn"
+    "a": "<button class=\"lk\" data-the=\"then\">TK thẹn</button> (S2-4): cơ vùng đáy chậu, da phần sau bìu hoặc môi lớn"
    },
    {
     "q": "Muốn tê đáy chậu khi đỡ đẻ thì tiêm ở mốc nào?",
@@ -178,7 +178,7 @@
    }
   ],
   "meo": [
-   "Trên cơ hình lê: bó mông trên. Dưới: mông dưới, đùi bì sau, thẹn, ngồi. Cg2-3-4 giữ sàn chậu."
+   "Trên cơ hình lê: bó mông trên. Dưới: mông dưới, đùi bì sau, thẹn, ngồi. S2-3-4 giữ sàn chậu."
   ]
  },
  {
@@ -201,11 +201,11 @@
    },
    {
     "q": "Rễ nào? Hai dây bên trong là gì?",
-    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button> (TL4-Cg3). <b>Chày</b>: sợi trước, TL4-Cg3. <b>Mác chung</b>: sợi sau, TL4-Cg2"
+    "a": "<button class=\"lk\" data-the=\"ngoi-re\">TK ngồi</button> (L4-S3). <b>Chày</b>: sợi trước, L4-S3. <b>Mác chung</b>: sợi sau, L4-S2"
    },
    {
-    "q": "Thoát vị đĩa TL5-Cg1 ép rễ nào, đau ở đâu?",
-    "a": "Ép <b>rễ Cg1</b>, đau đùi sau và vùng sau ngoài cẳng chân"
+    "q": "Thoát vị đĩa L5-S1 ép rễ nào, đau ở đâu?",
+    "a": "Ép <b>rễ S1</b>, đau đùi sau và vùng sau ngoài cẳng chân"
    },
    {
     "v": "2. Qua mông mà không bị đè"

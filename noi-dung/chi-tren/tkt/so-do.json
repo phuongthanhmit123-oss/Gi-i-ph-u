@@ -15,11 +15,11 @@
    },
    {
     "q": "Tay cần sợi từ những rễ nào?",
-    "a": "<b>C5, C6, C7, C8, N1</b>, đều là nhánh trước."
+    "a": "<b>C5, C6, C7, C8, T1</b>, đều là nhánh trước."
    },
    {
     "q": "Năm rễ hợp thành ba thân nào?",
-    "a": "<button class=\"lk\" data-the=\"tkt-re\">Ba thân</button>: trên <b>C5 + C6</b>, giữa <b>C7</b>, dưới <b>C8 + N1</b>."
+    "a": "<button class=\"lk\" data-the=\"tkt-re\">Ba thân</button>: trên <b>C5 + C6</b>, giữa <b>C7</b>, dưới <b>C8 + T1</b>."
    },
    {
     "q": "Kéo cổ xa vai thì hỏng thân nào?",

@@ -444,7 +444,7 @@
   "k_gb10": "Nhánh bì bên của thần kinh gian sườn 10",
   "k_g11": "Thần kinh gian sườn 11",
   "k_gb11": "Nhánh bì bên của thần kinh gian sườn 11",
-  "k_gct": "Thần kinh gian sườn cánh tay (N2)",
+  "k_gct": "Thần kinh gian sườn cánh tay (T2)",
   "k_g1": "Thần kinh gian sườn 1",
   "k_gc": "Thân giao cảm",
   "k_gc_ht": "Hạch giao cảm cổ trên",
@@ -481,6 +481,6 @@
   "k_xt": "Thần kinh lang thang trái (X)",
   "k_xt_qn": "Thần kinh thanh quản quặt ngược trái (X)",
   "k_s_cl": "Thần kinh chẩm lớn (nhánh sau C2)",
-  "k_g12": "Thần kinh dưới sườn (N12)"
+  "k_g12": "Thần kinh dưới sườn (T12)"
  }
 }

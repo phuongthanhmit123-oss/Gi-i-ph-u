@@ -397,7 +397,7 @@
    },
    {
     "q": "Dây nào?",
-    "a": "<button class=\"lk\" data-the=\"tkd-gs\">Các thần kinh gian sườn</button>, nhánh trước N2 tới N11, và <b>thần kinh dưới sườn</b> N12."
+    "a": "<button class=\"lk\" data-the=\"tkd-gs\">Các thần kinh gian sườn</button>, nhánh trước T2 tới T11, và <b>thần kinh dưới sườn</b> T12."
    },
    {
     "q": "Vì sao không cần đám rối?",
@@ -427,7 +427,7 @@
    },
    {
     "q": "Hệ nào, nơron ở đâu?",
-    "a": "<button class=\"lk\" data-the=\"tkd-gc\">Giao cảm</button>, tủy <b>N1 tới TL2 hoặc TL3</b>."
+    "a": "<button class=\"lk\" data-the=\"tkd-gc\">Giao cảm</button>, tủy <b>T1 tới L2 hoặc L3</b>."
    },
    {
     "q": "Vì sao có chuỗi hạch?",
@@ -442,7 +442,7 @@
    },
    {
     "q": "Hệ nào, từ đâu ra?",
-    "a": "<button class=\"lk\" data-the=\"tkd-sosanh\">Đối giao cảm</button>: III, VII, IX, X và Cg2 tới Cg4."
+    "a": "<button class=\"lk\" data-the=\"tkd-sosanh\">Đối giao cảm</button>: III, VII, IX, X và S2 tới S4."
    },
    {
     "q": "Vì sao hạch nằm sát cơ quan?",

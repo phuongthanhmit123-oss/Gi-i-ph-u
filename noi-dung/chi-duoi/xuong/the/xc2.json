@@ -455,7 +455,7 @@
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
   "a": "<p><b>Cánh xương cùng</b></p><p>Phần rộng ở <b>hai bên của nền xương cùng</b>, liền với hố chậu. Cơ chậu bám một phần.</p>",
   "vs": "Xương cùng cần hai cánh rộng để truyền lực sang hai xương chậu. (†)",
-  "ls": "Thân thắt lưng cùng chạy trước cánh này. Gãy cánh cùng có thể gây tổn thương rễ TL5. (†)",
+  "ls": "Thân thắt lưng cùng chạy trước cánh này. Gãy cánh cùng có thể gây tổn thương rễ L5. (†)",
   "s": "Sách YHN 2022 tr. 145",
   "go": ["canh xuong cung"],
   "mau": "Cánh xương cùng",
@@ -466,19 +466,19 @@
  },
  {
   "id": "x70",
-  "ten": "Đốt sống N XII – TL IV",
+  "ten": "Đốt sống T12 – L4",
   "loai": "hoi",
   "q": "Vùng màu đỏ tên là gì, nằm ở đâu?",
-  "a": "<p><b>Đốt sống N XII – TL IV</b></p><p>Thân và mỏm ngang từ đốt <b>ngực XII đến thắt lưng IV</b>. Cơ thắt lưng lớn bám.</p>",
+  "a": "<p><b>Đốt sống T12 – L4</b></p><p>Thân và mỏm ngang từ đốt sống <b>T12 đến L4</b>. Cơ thắt lưng lớn bám.</p>",
   "vs": "Gấp đùi cần một cơ dài đi từ cột sống xuống mấu chuyển bé. (†)",
   "ls": "Lao cột sống có thể tạo áp-xe chảy theo bao cơ thắt lưng xuống tận bẹn. (†)",
   "s": "Sách YHN 2022 tr. 145; Netter H. 490",
-  "go": ["dot song n xii tl iv"],
-  "mau": "Đốt sống N XII – TL IV",
+  "go": ["dot song t12 l4"],
+  "mau": "Đốt sống T12 – L4",
   "cam": [-16.8, -74.3, 1030.7, -30, 5, 140],
   "xuong": ["chau", "cung", "n12", "l1", "l2", "l3", "l4", "dui"],
   "rg": [["phu", "n_tlc", "d"]],
-  "lab": [["Đốt sống N XII – TL IV", "#", [-16.8, -74.3, 1030.7]]]
+  "lab": [["Đốt sống T12 – L4", "#", [-16.8, -74.3, 1030.7]]]
  },
  {
   "id": "x71",

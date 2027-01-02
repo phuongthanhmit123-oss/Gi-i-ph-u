@@ -19,8 +19,8 @@ main{height:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340p
 #cong{position:absolute;left:12px;right:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px}
 #cong button{background:#0b2427d9;color:#eef6f3;border-color:#ffffff3b}#cong button[aria-pressed=true]{background:var(--vang);color:#14292b;border-color:var(--vang)}
 #bao{position:absolute;top:12px;left:12px;background:#0b2427e6;padding:6px 10px;border-radius:6px;font-size:14px;display:none}
-button,select,input{font:inherit;font-size:15px;min-height:44px;border-radius:8px;border:1px solid var(--ke);background:var(--bg);color:var(--ink);padding:0 13px}
-button{cursor:pointer;font-weight:500}button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible{outline:3px solid var(--vang);outline-offset:2px}
+button,select,input,textarea{font:inherit;font-size:15px;min-height:44px;border-radius:8px;border:1px solid var(--ke);background:var(--bg);color:var(--ink);padding:0 13px}
+button{cursor:pointer;font-weight:500}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,canvas:focus-visible{outline:3px solid var(--vang);outline-offset:2px}
 #phai{display:flex;flex-direction:column;height:100%;overflow:hidden}
 header{padding:14px 20px 10px;border-bottom:1px solid var(--ke)}
 h1{font-size:19px;line-height:1.2;margin:0 0 10px}
@@ -38,7 +38,7 @@ table{border-collapse:collapse;width:100%;font-size:14.5px;margin-bottom:10px}td
 footer{padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--ke);display:grid;gap:8px}
 .h{display:flex;gap:8px}.h>*{flex:1}.h .n{flex:0 0 48px;padding:0;font-size:20px}#lat{background:var(--vang);border-color:var(--vang);color:#14292b;font-weight:600}
 #cham button{padding:0 6px}#cham .n1{color:var(--do)}#cham .y1{color:var(--ok)}
-#go{display:flex;gap:8px;margin-bottom:12px}#go input{flex:1;font-size:16px}#kq{font-size:15px;margin-bottom:10px}.ben button{flex:1;min-height:48px;font-size:16px}.ben button[aria-pressed=true]{background:var(--vang);color:#14292b}.dung b{color:var(--ok)}.sai b{color:var(--do)}
+#go{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px;margin-bottom:12px}#go textarea{flex:1;min-width:0;font-size:16px;line-height:1.4;padding:10px 13px;resize:none;max-height:40vh}#go small{flex-basis:100%;font-size:13px;opacity:.75}@media(hover:none){#go small{display:none}}#kq{font-size:15px;margin-bottom:10px}.ben button{flex:1;min-height:48px;font-size:16px}.ben button[aria-pressed=true]{background:var(--vang);color:#14292b}.dung b{color:var(--ok)}.sai b{color:var(--do)}
 details{font-size:14px;color:var(--mo);margin-top:18px}summary{cursor:pointer;min-height:32px}a{color:inherit}
 [hidden]{display:none!important}
 #nhan span.n{color:#ffbf5e}#nhan span.x{color:#9cc4ff}

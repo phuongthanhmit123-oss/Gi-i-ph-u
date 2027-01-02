@@ -3,33 +3,33 @@
   "id": "drtl",
   "ten": "Đám rối thắt lưng",
   "loai": "hoi",
-  "q": "Đám rối đang sáng nằm trong cơ nào, do những rễ nào tạo nên? TL1 cho những dây nào? Nhánh trước và nhánh sau của TL2-4 cho những dây nào?",
-  "a": "<p>Nằm <b>trong cơ thắt lưng lớn</b>, do ngành trước của <b>TL1, TL2, TL3 và phần lớn TL4</b>, thêm một nhánh từ N12.</p><ul><li><b>TL1</b>: chậu – hạ vị, chậu – bẹn; góp với TL2 thành sinh dục – đùi (TL1-2)</li><li><b>Các nhánh sau</b> của TL2 đến TL4: bì đùi ngoài (TL2-3) và <b>đùi (TL2-4)</b></li><li><b>Các nhánh trước</b> của TL2 đến TL4: <b>bịt (TL2-4)</b></li><li>Một phần TL4 xuống hợp với TL5 thành <b>thân thắt lưng – cùng</b></li></ul>",
+  "q": "Đám rối đang sáng nằm trong cơ nào, do những rễ nào tạo nên? L1 cho những dây nào? Nhánh trước và nhánh sau của L2-4 cho những dây nào?",
+  "a": "<p>Nằm <b>trong cơ thắt lưng lớn</b>, do ngành trước của <b>L1, L2, L3 và phần lớn L4</b>, thêm một nhánh từ T12.</p><ul><li><b>L1</b>: chậu – hạ vị, chậu – bẹn; góp với L2 thành sinh dục – đùi (L1-2)</li><li><b>Các nhánh sau</b> của L2 đến L4: bì đùi ngoài (L2-3) và <b>đùi (L2-4)</b></li><li><b>Các nhánh trước</b> của L2 đến L4: <b>bịt (L2-4)</b></li><li>Một phần L4 xuống hợp với L5 thành <b>thân thắt lưng – cùng</b></li></ul>",
   "cb": "Slide ghi đám rối nằm “sau cơ thắt lưng lớn”. Sách tr. 454: nằm <b>giữa</b> phần bám mỏm ngang và phần bám thân đốt sống của cơ này.",
   "vs": "Động tác nào cũng cần nhiều rễ góp sợi. Trộn rễ trước rồi mới chia dây thì hỏng một rễ, cơ chỉ yếu đi. Nằm trong lòng cơ nên đám rối được che kín. (†)",
   "ls": "Áp-xe hay khối máu tụ trong cơ thắt lưng chậu có thể ép đám rối, nhất là dây đùi.",
   "s": "Sách tr. 454; slide 3",
-  "go": ["tl1", "tl2", "tl3", "tl4"],
-  "mau": "TL1, TL2, TL3, TL4",
+  "go": ["l1", "l2", "l3", "l4"],
+  "mau": "L1, L2, L3, L4",
   "cam": [-62, -100, 945, 4, 6, 128],
   "hot": ["r_t12", "r_l1", "r_l2", "r_l3", "r_l4", "chv", "chv_t", "chv_n", "cb", "cb_2", "cb_3", "sdd", "sdd_l2", "sdd_d", "sdd_s", "bdn", "bdn_l3", "bdn_t", "bdn_s", "dui", "dui_l2", "dui_l4", "bit", "bit_l2", "bit_l4", "ttlc"],
   "xuong": ["chau", "cung", "n12", "l1", "l2", "l3", "l4", "l5", "dui"],
   "co": ["c22342"],
   "mo": {"c22342": 0.16},
-  "lab": [["TL1", "r_l1", 0.6], ["TL2", "r_l2", 0.6], ["TL3", "r_l3", 0.6], ["TL4", "r_l4", 0.2], ["Chậu – hạ vị", "chv", 0.6], ["Chậu – bẹn", "cb", 0.62], ["Sinh dục – đùi", "sdd", 0.6], ["Bì đùi ngoài", "bdn", 0.75], ["TK đùi", "dui", 0.75], ["TK bịt", "bit", 0.55], ["Thân thắt lưng – cùng", "ttlc", 0.3]]
+  "lab": [["L1", "r_l1", 0.6], ["L2", "r_l2", 0.6], ["L3", "r_l3", 0.6], ["L4", "r_l4", 0.2], ["Chậu – hạ vị", "chv", 0.6], ["Chậu – bẹn", "cb", 0.62], ["Sinh dục – đùi", "sdd", 0.6], ["Bì đùi ngoài", "bdn", 0.75], ["TK đùi", "dui", 0.75], ["TK bịt", "bit", 0.55], ["Thân thắt lưng – cùng", "ttlc", 0.3]]
  },
  {
   "id": "chv",
   "ten": "Thần kinh chậu – hạ vị",
   "loai": "hoi",
-  "q": "Dây đang sáng đi từ TL1 vòng ra trước, giữa các lớp cơ bụng. Tên dây, đường đi và vùng da của nó?",
-  "a": "<p><b>Thần kinh chậu – hạ vị</b> (TL1).</p><p>Ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, bắt chéo sau cực dưới thận, trước cơ vuông thắt lưng, xuyên cơ ngang bụng rồi đi giữa cơ này và cơ chéo bụng trong.</p><ul><li>Cơ: <b>cơ ngang bụng</b> và <b>cơ chéo bụng trong</b></li><li>Nhánh bì ngoài: da <b>trên mào chậu</b></li><li>Nhánh bì trước: da <b>trên mu</b></li></ul>",
+  "q": "Dây đang sáng đi từ L1 vòng ra trước, giữa các lớp cơ bụng. Tên dây, đường đi và vùng da của nó?",
+  "a": "<p><b>Thần kinh chậu – hạ vị</b> (L1).</p><p>Ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, bắt chéo sau cực dưới thận, trước cơ vuông thắt lưng, xuyên cơ ngang bụng rồi đi giữa cơ này và cơ chéo bụng trong.</p><ul><li>Cơ: <b>cơ ngang bụng</b> và <b>cơ chéo bụng trong</b></li><li>Nhánh bì ngoài: da <b>trên mào chậu</b></li><li>Nhánh bì trước: da <b>trên mu</b></li></ul>",
   "cb": "Slide ghi dây đi “nông ra sâu”. Thực ra dây đi <b>từ sâu ra nông</b> để tới da.",
   "vs": "Thành bụng dưới cần cơ giữ và da có cảm giác. Dây phải luồn giữa các lớp cơ thì mới vừa cho nhánh vào cơ vừa tới được da ở trước.",
   "ls": "Đường rạch <b>McBurney</b> (mổ ruột thừa) có thể làm đứt dây ở đoạn đã xuyên qua cơ chéo bụng trong, đang nằm giữa hai cơ chéo bụng. Cơ vùng ống bẹn yếu đi, dễ <b>thoát vị bẹn trực tiếp</b>.",
   "s": "Sách tr. 455; slide 4",
   "go": ["chau ha vi", "l1"],
-  "mau": "TK chậu – hạ vị, TL1; da trên mào chậu và trên mu",
+  "mau": "TK chậu – hạ vị, L1; da trên mào chậu và trên mu",
   "cam": [-84, -115, 950, -30, 5, 108],
   "hot": ["r_l1", "chv", "chv_t", "chv_n"],
   "ctx": ["cb"],
@@ -38,14 +38,14 @@
   "mo": {"c22342": 0.3},
   "da": ["chv"],
   "moDa": 0.45,
-  "lab": [["TL1", "r_l1", 0.5], ["TK chậu – hạ vị", "chv", 0.6], ["Nhánh bì ngoài", "chv_n", 0.7], ["Nhánh bì trước", "chv_t", 0.8], ["TK chậu – bẹn", "cb", 0.6], ["Cơ thắt lưng lớn", "@c22342", [-50, -100, 960]]]
+  "lab": [["L1", "r_l1", 0.5], ["TK chậu – hạ vị", "chv", 0.6], ["Nhánh bì ngoài", "chv_n", 0.7], ["Nhánh bì trước", "chv_t", 0.8], ["TK chậu – bẹn", "cb", 0.6], ["Cơ thắt lưng lớn", "@c22342", [-50, -100, 960]]]
  },
  {
   "id": "cb",
   "ten": "Thần kinh chậu – bẹn",
   "loai": "hoi",
   "q": "Dây đang sáng đi ngay dưới dây chậu – hạ vị rồi chui qua một ống ở bẹn. Tên dây, ống nào, vùng da ở đâu?",
-  "a": "<p><b>Thần kinh chậu – bẹn</b> (TL1), ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, ngay dưới dây chậu – hạ vị. Dây xuyên cơ ngang bụng và cơ chéo bụng trong, rồi đi qua <b>ống bẹn</b> tới lỗ bẹn nông.</p><p>Da <b>phần trên mặt trong đùi</b>, rễ dương vật và phần trên bìu, hoặc gò mu và phần môi lớn liền kề. Cho nhánh vào cơ chéo bụng trong.</p>",
+  "a": "<p><b>Thần kinh chậu – bẹn</b> (L1), ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, ngay dưới dây chậu – hạ vị. Dây xuyên cơ ngang bụng và cơ chéo bụng trong, rồi đi qua <b>ống bẹn</b> tới lỗ bẹn nông.</p><p>Da <b>phần trên mặt trong đùi</b>, rễ dương vật và phần trên bìu, hoặc gò mu và phần môi lớn liền kề. Cho nhánh vào cơ chéo bụng trong.</p>",
   "vs": "Ống bẹn mở ra ở lỗ bẹn nông, ngay sát da sinh dục ngoài và da phần trên trong đùi. Vì vậy dây đi nhờ con đường có sẵn này thay vì tạo thêm lỗ trên thành bụng. (†)",
   "ls": "Mổ thoát vị bẹn có thể làm tổn thương dây này, gây tê hoặc đau kéo dài ở bẹn. (†)",
   "s": "Sách tr. 455; slide 5",
@@ -59,16 +59,16 @@
   "mo": {"c21964": 0.9},
   "da": ["cb"],
   "moDa": 0.5,
-  "lab": [["TL1", "r_l1", 0.5], ["TK chậu – bẹn", "cb", 0.6], ["Dây chằng bẹn", "@c21964"], ["Đoạn trong ống bẹn", "cb_2", 0.65], ["TK chậu – hạ vị", "chv", 0.6]]
+  "lab": [["L1", "r_l1", 0.5], ["TK chậu – bẹn", "cb", 0.6], ["Dây chằng bẹn", "@c21964"], ["Đoạn trong ống bẹn", "cb_2", 0.65], ["TK chậu – hạ vị", "chv", 0.6]]
  },
  {
   "id": "sdd",
   "ten": "Thần kinh sinh dục – đùi",
   "loai": "khuyet",
-  "q": "Dây đang sáng do rễ {{TL1}} và {{TL2}} tạo nên. Nó thoát ra ở mặt {{trước}} cơ thắt lưng lớn, chia thành nhánh sinh dục đi vào {{ống bẹn}} và nhánh đùi nằm phía {{ngoài}} động mạch đùi.",
+  "q": "Dây đang sáng do rễ {{L1}} và {{L2}} tạo nên. Nó thoát ra ở mặt {{trước}} cơ thắt lưng lớn, chia thành nhánh sinh dục đi vào {{ống bẹn}} và nhánh đùi nằm phía {{ngoài}} động mạch đùi.",
   "a": "<p><b>Thần kinh sinh dục – đùi.</b></p><ul><li>Nhánh sinh dục: <b>cơ bìu</b> và da bìu, hoặc da gò mu và môi lớn</li><li>Nhánh đùi: da <b>phần trên tam giác đùi</b></li></ul>",
   "vs": "Dây này lo cho một cặp việc ở bẹn: kéo tinh hoàn lên khi lạnh hay khi da đùi bị chạm. Vì vậy một dây có cả nhánh vận động cơ bìu và nhánh cảm giác da đùi. (†)",
-  "ls": "<b>Phản xạ da bìu</b>: quệt mặt trong trên đùi, cơ bìu co kéo tinh hoàn lên. Cảm giác đi vào theo <b>nhánh đùi</b> và <b>thần kinh chậu – bẹn</b>, lệnh co cơ đi ra theo <b>nhánh sinh dục</b>. Thử rễ TL1–TL2. (†)",
+  "ls": "<b>Phản xạ da bìu</b>: quệt mặt trong trên đùi, cơ bìu co kéo tinh hoàn lên. Cảm giác đi vào theo <b>nhánh đùi</b> và <b>thần kinh chậu – bẹn</b>, lệnh co cơ đi ra theo <b>nhánh sinh dục</b>. Thử rễ L1–L2. (†)",
   "s": "Sách tr. 455; slide 8",
   "cam": [-55, -125, 900, 0, 4, 125],
   "hot": ["r_l1", "r_l2", "sdd", "sdd_l2", "sdd_d", "sdd_d2", "sdd_s"],
@@ -78,14 +78,14 @@
   "mo": {"c22342": 0.4, "c21964": 0.8},
   "da": ["sdd"],
   "moDa": 0.5,
-  "lab": [["TL1", "r_l1", 0.5], ["TL2", "r_l2", 0.5], ["TK sinh dục – đùi", "sdd", 0.6], ["Nhánh sinh dục", "sdd_s", 0.6], ["Nhánh đùi", "sdd_d", 0.7], ["ĐM đùi", "a_dui", 0.25], ["Cơ thắt lưng lớn", "@c22342", [-48, -110, 970]]]
+  "lab": [["L1", "r_l1", 0.5], ["L2", "r_l2", 0.5], ["TK sinh dục – đùi", "sdd", 0.6], ["Nhánh sinh dục", "sdd_s", 0.6], ["Nhánh đùi", "sdd_d", 0.7], ["ĐM đùi", "a_dui", 0.25], ["Cơ thắt lưng lớn", "@c22342", [-48, -110, 970]]]
  },
  {
   "id": "bdn",
   "ten": "Thần kinh bì đùi ngoài",
   "loai": "hoi",
   "q": "Dây đang sáng chỉ có cảm giác, chui dưới dây chằng bẹn rất sát một mốc xương. Tên dây, mốc nào, cách bao nhiêu, vùng da ở đâu?",
-  "a": "<p><b>Thần kinh bì đùi ngoài</b> (TL2-3), qua dây chằng bẹn ở phía trong <b>gai chậu trước trên khoảng 1 cm</b>.</p><ul><li>Nhánh trước: da mặt <b>trước ngoài đùi</b> tới gối</li><li>Nhánh sau: da <b>mặt ngoài đùi</b>, từ mấu chuyển lớn tới giữa đùi</li></ul>",
+  "a": "<p><b>Thần kinh bì đùi ngoài</b> (L2-3), qua dây chằng bẹn ở phía trong <b>gai chậu trước trên khoảng 1 cm</b>.</p><ul><li>Nhánh trước: da mặt <b>trước ngoài đùi</b> tới gối</li><li>Nhánh sau: da <b>mặt ngoài đùi</b>, từ mấu chuyển lớn tới giữa đùi</li></ul>",
   "vs": "Mặt ngoài đùi không có dây nào khác đi tới, nên cần một dây riêng vòng qua hố chậu ra phía ngoài. Nó đi ở đầu ngoài dây chằng bẹn vì đó là lối gần da đùi ngoài nhất. (†)",
   "ls": "<b>Dị cảm đau đùi</b>: dây bị ép ở dây chằng bẹn, hay gặp ở người béo bụng xệ. Tê, đau mặt ngoài đùi, <b>đỡ khi gấp đùi</b>, cơ không yếu.",
   "s": "Sách tr. 455–456; slide 6",
@@ -98,14 +98,14 @@
   "mo": {"c21964": 0.9},
   "da": ["bdn"],
   "moDa": 0.4,
-  "lab": [["TL2, TL3", "r_l3", 0.4], ["TK bì đùi ngoài", "bdn", 0.7], ["Gai chậu trước trên", "#", [-124, -146, 912]], ["Dây chằng bẹn", "@c21964"], ["Nhánh trước", "bdn_t", 0.5], ["Nhánh sau", "bdn_s", 0.7]]
+  "lab": [["L2, L3", "r_l3", 0.4], ["TK bì đùi ngoài", "bdn", 0.7], ["Gai chậu trước trên", "#", [-124, -146, 912]], ["Dây chằng bẹn", "@c21964"], ["Nhánh trước", "bdn_t", 0.5], ["Nhánh sau", "bdn_s", 0.7]]
  },
  {
   "id": "dui",
   "ten": "Thần kinh đùi",
   "loai": "hoi",
   "q": "Dây đang sáng là nhánh lớn nhất của đám rối thắt lưng. Tên dây, rễ, nằm phía nào của động mạch đùi, và chi phối những cơ nào?",
-  "a": "<p><b>Thần kinh đùi</b> (TL2-4), ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, đi giữa cơ này và cơ chậu, rồi chui dưới dây chằng bẹn, ở <b>ngoài động mạch đùi</b>.</p><ul><li>Trước khi vào đùi: <b>cơ chậu, cơ lược</b></li><li>Phần trước: <b>cơ may</b> và các nhánh bì trước</li><li>Phần sau: <b>cơ tứ đầu đùi</b> và <b>thần kinh hiển</b></li></ul>",
+  "a": "<p><b>Thần kinh đùi</b> (L2-4), ra ở <b>bờ ngoài cơ thắt lưng lớn</b>, đi giữa cơ này và cơ chậu, rồi chui dưới dây chằng bẹn, ở <b>ngoài động mạch đùi</b>.</p><ul><li>Trước khi vào đùi: <b>cơ chậu, cơ lược</b></li><li>Phần trước: <b>cơ may</b> và các nhánh bì trước</li><li>Phần sau: <b>cơ tứ đầu đùi</b> và <b>thần kinh hiển</b></li></ul>",
   "vs": "Đứng và bước cần gối không khuỵu, tức là cần cơ tứ đầu ở mặt trước đùi. Muốn tới đó, dây phải đi trước khớp hông. Mất dây, <b>gối khuỵu xuống khi đi</b>, cơ tứ đầu teo.",
   "ls": "Ở bẹn, từ ngoài vào trong là <b>Thần – Động – Tĩnh</b>. Sờ thấy mạch đập thì dây đùi nằm ngay phía ngoài, đó là chỗ gây tê. Mất phản xạ gối khi hỏng dây. (†)",
   "s": "Sách tr. 456–457; slide 7",
@@ -117,7 +117,7 @@
   "xuong": ["chau", "cung", "n12", "l1", "l2", "l3", "l4", "l5", "dui", "bche"],
   "coSau": ["c22354", "c38928", "c38930", "c38932", "c38934", "c22450"],
   "mo": {"c22354": 0.35, "c38928": 0.28, "c38930": 0.35, "c38932": 0.35, "c38934": 0.35, "c22450": 0.5},
-  "lab": [["TL2, TL3, TL4", "r_l3", 0.4], ["TK đùi", "dui", 0.86], ["ĐM đùi", "a_dui", 0.35], ["TK hiển", "hien", 0.6], ["Cơ may", "@c22354", [-95, -140, 800]], ["Cơ lược", "@c22450"], ["Cơ thẳng đùi", "@c38928", [-112, -150, 650]], ["Cơ rộng ngoài", "@c38930", [-140, -115, 620]], ["Cơ rộng trong", "@c38932", [-62, -125, 540]]]
+  "lab": [["L2, L3, L4", "r_l3", 0.4], ["TK đùi", "dui", 0.86], ["ĐM đùi", "a_dui", 0.35], ["TK hiển", "hien", 0.6], ["Cơ may", "@c22354", [-95, -140, 800]], ["Cơ lược", "@c22450"], ["Cơ thẳng đùi", "@c38928", [-112, -150, 650]], ["Cơ rộng ngoài", "@c38930", [-140, -115, 620]], ["Cơ rộng trong", "@c38932", [-62, -125, 540]]]
  },
  {
   "id": "dui-bt",
@@ -162,7 +162,7 @@
   "ten": "Thần kinh bịt",
   "loai": "hoi",
   "q": "Dây đang sáng chạy trên thành bên chậu hông rồi chui qua một lỗ xương vào đùi. Tên dây, rễ, hai nhánh kẹp cơ nào và chi phối những gì?",
-  "a": "<p><b>Thần kinh bịt</b> (TL2-4), ra ở bờ trong cơ thắt lưng lớn, qua <b>lỗ bịt</b>. Hai nhánh kẹp <b>cơ khép ngắn</b>.</p><ul><li><b>Nhánh trước</b>: cơ khép dài, cơ thon, cơ khép ngắn, khớp hông, da mặt trong đùi</li><li><b>Nhánh sau</b>: cơ bịt ngoài, <b>cơ khép lớn</b>, khớp gối</li></ul>",
+  "a": "<p><b>Thần kinh bịt</b> (L2-4), ra ở bờ trong cơ thắt lưng lớn, qua <b>lỗ bịt</b>. Hai nhánh kẹp <b>cơ khép ngắn</b>.</p><ul><li><b>Nhánh trước</b>: cơ khép dài, cơ thon, cơ khép ngắn, khớp hông, da mặt trong đùi</li><li><b>Nhánh sau</b>: cơ bịt ngoài, <b>cơ khép lớn</b>, khớp gối</li></ul>",
   "vs": "Nhóm khép nằm ở ngăn trong đùi, sát ngay dưới chậu hông. Chui qua lỗ bịt là đường ngắn nhất. Mất dây, đùi không kéo về giữa được, chân văng ra ngoài khi bước.",
   "ls": "Dễ bị cắt nhầm khi <b>nạo hạch chậu</b>. (!!) Ngoại lệ: cơ lược do TK đùi (sách tr. 144 ghi thêm một phần cơ khép dài), phần ụ ngồi cơ khép lớn do TK ngồi. Đau khớp hông có thể lan xuống gối vì cùng nhận nhánh của dây này. (†)",
   "s": "Sách tr. 456; slide 9",
@@ -176,6 +176,6 @@
   "mo": {"c22452": 0.45, "c22456": 0.22, "c43883": 0.35, "c22459": 0.35, "c43886": 0.35, "c22326": 0.5},
   "da": ["bit"],
   "moDa": 0.4,
-  "lab": [["TL2, TL3, TL4", "r_l3", 0.4], ["TK bịt trên thành chậu", "bit", 0.7], ["Qua lỗ bịt", "bit", 0.97], ["Nhánh trước", "bit_t", 0.6], ["Nhánh sau", "bit_s", 0.6], ["Cơ khép ngắn", "@c22452"], ["Cơ khép dài", "@c22456", [-43, -133, 678]], ["Cơ khép lớn", "@c22459", [-45, -80, 600]], ["Cơ thon", "@c43883", [-24, -96, 567]]]
+  "lab": [["L2, L3, L4", "r_l3", 0.4], ["TK bịt trên thành chậu", "bit", 0.7], ["Qua lỗ bịt", "bit", 0.97], ["Nhánh trước", "bit_t", 0.6], ["Nhánh sau", "bit_s", 0.6], ["Cơ khép ngắn", "@c22452"], ["Cơ khép dài", "@c22456", [-43, -133, 678]], ["Cơ khép lớn", "@c22459", [-45, -80, 600]], ["Cơ thon", "@c43883", [-24, -96, 567]]]
  }
 ]
